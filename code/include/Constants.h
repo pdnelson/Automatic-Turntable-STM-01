@@ -81,7 +81,7 @@
 // Set the H-movement speed to this, and it will get determined automatically based on the travel distance.
 #define SPEED_AUTOMATIC 100
 
-#define H_MOVEMENT_FAST 18
+#define H_MOVEMENT_FAST 17
 #define H_MOVEMENT_MEDIUM 10
 #define H_MOVEMENT_SLOW 6
 

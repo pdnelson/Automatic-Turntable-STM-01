@@ -5,7 +5,7 @@
 #ifndef CmdScanRecord_h
 #define CmdScanRecord_h
 
-#define SCAN_SPEED 18
+#define SCAN_SPEED 10
 
 class TurntableState;
 

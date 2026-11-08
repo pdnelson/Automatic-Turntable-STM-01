@@ -38,7 +38,7 @@ CmdScanRecord::CmdScanRecord(TurntableState* state) : BaseTurntableCommand(state
 }
 
 CommandId CmdScanRecord::getCommandId() {
-    return CommandId::GoToPositionH;
+    return CommandId::ScanRecord;
 }
 
 void CmdScanRecord::doInitialize() {
