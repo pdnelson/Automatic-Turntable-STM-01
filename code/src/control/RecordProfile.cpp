@@ -224,7 +224,7 @@ void RecordProfile::collectRawDataPoint() {
     uint16_t currPosition = state->azEncoder.getNormalizedPosition();
 
     // Only allow data collection within the valid bounds
-    if(currPosition >= offset && currPosition <= state->calibration.scanEndPosition) {
+    if(currPosition >= offset && currPosition <= state->calibration.scanEndPosition && profilePollCount[currPosition - offset] < MAX_PROFILE_POLL) {
         profilePollCount[currPosition - offset]++;
         profile[currPosition - offset] += state->getRecordSensorValue();
     }

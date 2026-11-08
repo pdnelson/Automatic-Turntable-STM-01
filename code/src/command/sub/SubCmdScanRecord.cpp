@@ -15,12 +15,13 @@ void SubCmdScanRecord::doInitialize() {
 }
 
 CommandResult SubCmdScanRecord::doExecute() {
-    if(state->horizontalStepper.stepBlind(state->clockMicros)) {
-        if(checkStall(AzimuthDirection::Clockwise)) {
-            return stallResult(AzimuthDirection::Clockwise);
-        } else {
-            state->recordProfile.collectRawDataPoint();
-        }
+    if(state->horizontalStepper.stepBlind(state->clockMicros) && checkStall(AzimuthDirection::Clockwise)) {
+        return stallResult(AzimuthDirection::Clockwise);
+    }
+
+    if(state->clockMicros - lastDataPointCollectedMicros > DATA_POINT_COLLECT_INTERVAL_MICROS) {
+        state->recordProfile.collectRawDataPoint();
+        lastDataPointCollectedMicros = state->clockMicros;
     }
 
     if(state->azEncoder.getNormalizedPosition() >= state->calibration.scanEndPosition) {
