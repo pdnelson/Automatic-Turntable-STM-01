@@ -5,6 +5,8 @@
 #ifndef CmdScanRecord_h
 #define CmdScanRecord_h
 
+#define SCAN_SPEED 18
+
 class TurntableState;
 
 class CmdScanRecord : public BaseTurntableCommand {
