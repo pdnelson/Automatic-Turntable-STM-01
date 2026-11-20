@@ -1,5 +1,6 @@
 #include <VerticalDirection.h>
 #include <BaseTurntableSubCommand.h>
+#include <CommandResult.h>
 
 #ifndef BaseLiftSubCommand_h
 #define BaseLiftSubCommand_h

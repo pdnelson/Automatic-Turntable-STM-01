@@ -42,8 +42,14 @@ void BaseLiftSubCommand::baseInitialize() {
     // If the destination is greater than the current position, move up. Otherwise, move down.
     if(destinationEncoderPosition > currentPosition) {
         direction = VerticalDirection::Up;
+        if(destinationEncoderPosition - currentPosition < MIN_VERTICAL_MOVE) {
+            reachedLimit = true;
+        }
     } else {
         direction = VerticalDirection::Down;
+        if(currentPosition - destinationEncoderPosition < MIN_VERTICAL_MOVE) {
+            reachedLimit = true;
+        }
     }
 
     state->verticalStepper.setDirection(direction);

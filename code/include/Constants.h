@@ -48,6 +48,9 @@
 // The number of steps the vertical stepper must reach before it is considered "stalled".
 #define VERTICAL_STALL_STEPS 100
 
+// The minimum distance the tonearm can move vertically.
+#define MIN_VERTICAL_MOVE 15
+
 // If the tonearm is hovering over the "home" position, it should go down quickly, as opposed to slowly. This threshold
 // helps determine if it's over "home".
 #define HOME_THRESHOLD 100
