@@ -82,6 +82,7 @@ void StmHStepper::wake() {
 
 void StmHStepper::sleep() {
     digitalWrite(enablePin, HorizontalStepperEnableStatus::Disabled);
+    digitalWrite(stepPin, LOW);
 }
 
 void StmHStepper::performStep() {

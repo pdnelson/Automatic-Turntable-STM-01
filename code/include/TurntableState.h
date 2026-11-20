@@ -48,6 +48,8 @@ class TurntableState {
         // Various status
         ClutchStatus clutchStatus = ClutchStatus::Disengaged;
 
+        bool headshellLEDStatus = false;
+
         void monitor();
         void executeCommand();
         void rotateSpeed();
@@ -68,6 +70,7 @@ class TurntableState {
         void homeHorizontalClutch();
         void setClutch(ClutchStatus newClutchStatus);
         uint16_t getRecordSensorValue();
+        void setHeadshellLED(bool status);
 
     private:
         unsigned long liftDebounce = 0;

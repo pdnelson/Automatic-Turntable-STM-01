@@ -6,7 +6,7 @@
 class TurntableState;
 
 #define STEPS_BETWEEN_POLLING_REF 850
-#define TICKS_PER_POLL_REF 550
+#define TICKS_PER_POLL_REF 450
 #define SPEED_REF 25
 
 class BaseHorizontalMovementSubCommand : public BaseTurntableSubCommand {

@@ -23,5 +23,6 @@ void CmdHomeAzClutch::doInitialize() {
 }
 
 void CmdHomeAzClutch::doUninitialize() {
+    state->azEncoder.zeroOutEncoder(state->calibration.azEncoderOffset);
     state->clutchStatus = ClutchStatus::Disengaged;
 }

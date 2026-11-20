@@ -367,5 +367,9 @@ void TurntableState::setClutch(ClutchStatus newClutchStatus) {
 }
 
 uint16_t TurntableState::getRecordSensorValue() {
-    return 1024 - analogRead(Pin::HeadshellPhotoDiode);
+    return 1023 - analogRead(Pin::HeadshellPhotoDiode);
+}
+
+void TurntableState::setHeadshellLED(bool status) {
+    headshellLEDStatus = status;
 }
