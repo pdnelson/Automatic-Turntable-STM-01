@@ -85,7 +85,6 @@ void StmSerial::readSerialData(Stream& stream) {
                 case ExternalCommand::SetSize:                  state->updateSize((RecordSize)stream.read());           break;
                 case ExternalCommand::SetRotateSize:            state->rotateSize();                                    break;
                 case ExternalCommand::SetClearActionCommand:    clearCommand();                                         break;
-                case ExternalCommand::SetAzEncoderZero:         processSetAzEncoderZero(stream);                        break;
                 case ExternalCommand::SetSaveSettings:          state->saveSettings();                                  break;
                 case ExternalCommand::SetClearPlaylist:         state->recordProfile.clearPlaylist();                   break;
                 case ExternalCommand::SetClearProfile:          state->recordProfile.clearProfile();                    break;
@@ -96,6 +95,7 @@ void StmSerial::readSerialData(Stream& stream) {
                 case ExternalCommand::SetRemovePlaylistTrack:   state->recordProfile.removePlaylistTrack(stream.read());break;
                 case ExternalCommand::SetPositionAtProfileIndex:processSetPositionAtProfileIndex(stream);               break;
                 case ExternalCommand::SetToggleAutoReturn:      processSetToggleAutoReturn();                           break;
+                case ExternalCommand::SetCalibrationValues:     processSetCalibrationValues(stream);                    break;
 
                 // Get Commands
                 case ExternalCommand::GetHorizontalEncoderPos:  processGetHorizontalEncoderPos(stream);                 break;
@@ -225,6 +225,22 @@ void StmSerial::processSetPositionAtProfileIndex(Stream& stream) {
 
 void StmSerial::processSetToggleAutoReturn() {
     state->recordProfile.autoReturn = !state->recordProfile.autoReturn;
+}
+
+void StmSerial::processSetCalibrationValues(Stream& stream) {
+    state->calibration.hStepperPolarity = (StmPolarity)stream.read();
+    state->calibration.polarityH = (StmPolarity)stream.read();
+    state->calibration.polarityV = (StmPolarity)stream.read();
+    state->calibration.home = readInt16(stream);
+    state->calibration.verticalUpperLimit = readInt16(stream);
+    state->calibration.verticalLowerLimit = readInt16(stream);
+    state->calibration.in7 = readInt16(stream);
+    state->calibration.in10 = readInt16(stream);
+    state->calibration.in12 = readInt16(stream);
+    state->calibration.scanEndPosition = readInt16(stream);
+    state->calibration.azEncoderOffset = readInt16(stream);
+    state->azEncoder.zeroOutEncoder(state->calibration.azEncoderOffset);
+    state->calibration.persist();
 }
 
 void StmSerial::processGetHorizontalEncoderPos(Stream& stream) {
@@ -368,7 +384,7 @@ void StmSerial::processGetAdvancedSuiteData(Stream& stream) {
 }
 
 void StmSerial::processGetCalibrationValues(Stream& stream) {
-    uint8_t dataSize = 19;
+    uint8_t dataSize = 21;
     byte data[dataSize];
 
     data[0] = SERIAL_ADVANCED_START_KEY;
@@ -405,6 +421,10 @@ void StmSerial::processGetCalibrationValues(Stream& stream) {
     // record scan end position
     data[16] = state->calibration.scanEndPosition & 0x00FF;
     data[17] = (state->calibration.scanEndPosition >> 8) & 0x00FF;
+
+    // h-encoder offset
+    data[18] = state->calibration.azEncoderOffset & 0x00FF;
+    data[19] = (state->calibration.azEncoderOffset >> 8) & 0x00FF;
 
     data[dataSize - 1] = SERIAL_ADVANCED_END_KEY;
 

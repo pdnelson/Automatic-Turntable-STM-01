@@ -1,6 +1,5 @@
 #include <CmdGoToPositionH.h>
 #include <StmShiftPin.h>
-#include <CommandResult.h>
 #include <CommandId.h>
 #include <BaseTurntableCommand.h>
 #include <SubCmdGoToPositionH.h>
@@ -8,7 +7,6 @@
 #include <SubCmdSetAzClutch.h>
 #include <TurntableState.h>
 #include <Constants.h>
-#include <memory>
 #include <SubCmdDelay.h>
 #include <SubCmdErrorCorrectHPosition.h>
 #include <SubCmdSetEncoderPollSpeed.h>

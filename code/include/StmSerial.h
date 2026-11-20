@@ -49,6 +49,7 @@ class StmSerial {
         void processSetOverwriteRecordProfile(Stream& stream);
         void processSetPositionAtProfileIndex(Stream& stream);
         void processSetToggleAutoReturn();
+        void processSetCalibrationValues(Stream& stream);
         void processGetHorizontalEncoderPos(Stream& stream);
         void processGetVerticalEncoderPos(Stream& stream);
         byte processGetCurrentCommand();

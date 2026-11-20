@@ -1,13 +1,8 @@
 #include <CmdGoToPositionV.h>
-#include <StmShiftPin.h>
-#include <CommandResult.h>
 #include <CommandId.h>
 #include <BaseTurntableCommand.h>
 #include <SubCmdGoToPositionV.h>
 #include <TurntableState.h>
-#include <Constants.h>
-#include <memory>
-#include <SubCmdDelay.h>
 
 CmdGoToPositionV::CmdGoToPositionV(TurntableState* state, uint16_t position, uint8_t speed) : BaseTurntableCommand(state) {
     this->state = state;

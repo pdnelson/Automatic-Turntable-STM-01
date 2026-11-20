@@ -28,7 +28,6 @@ enum ExternalCommand {
     SetRotateSpeed = 34,
     SetClearActionCommand = 35,
     SetRotateSize = 36,
-    SetAzEncoderZero = 37,
     SetSaveSettings = 38,
     SetClearProfile = 39,
     SetClearPlaylist = 40,
@@ -39,6 +38,7 @@ enum ExternalCommand {
     SetRemovePlaylistTrack = 45,
     SetPositionAtProfileIndex = 46,
     SetToggleAutoReturn = 47,
+    SetCalibrationValues = 48,
 
     // Data retrieval commands (100+)
     GetVerticalEncoderPos = 100,
