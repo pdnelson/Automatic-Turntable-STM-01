@@ -1,0 +1,5714 @@
+solid test
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -5.0 5.0 0.0
+vertex -0.462307945665474 0.382454393849213 0.0
+vertex -5.0 -5.0 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.462307945665474 0.382454393849213 0.0
+vertex -5.0 5.0 0.0
+vertex -0.437381176452847 0.410728263557212 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.437381176452847 0.410728263557212 0.0
+vertex -5.0 5.0 0.0
+vertex -0.410728263557214 0.437381176452846 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.410728263557214 0.437381176452846 0.0
+vertex -5.0 5.0 0.0
+vertex -0.382454393849214 0.462307945665473 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.382454393849214 0.462307945665473 0.0
+vertex -5.0 5.0 0.0
+vertex 5.0 5.0 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -5.0 -5.0 0.0
+vertex -0.462307945665474 0.382454393849213 0.0
+vertex -0.485410196624969 0.352671151375483 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -5.0 -5.0 0.0
+vertex -0.485410196624969 0.352671151375483 0.0
+vertex -0.50659675530121 0.321496076987397 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -5.0 -5.0 0.0
+vertex -0.50659675530121 0.321496076987397 0.0
+vertex -0.525784008026319 0.289052204461028 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -5.0 -5.0 0.0
+vertex -0.525784008026319 0.289052204461028 0.0
+vertex -0.542896231479612 0.255467574939043 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -5.0 -5.0 0.0
+vertex -0.542896231479612 0.255467574939043 0.0
+vertex -0.557865891532951 0.220874731610806 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -5.0 -5.0 0.0
+vertex -0.557865891532951 0.220874731610806 0.0
+vertex -0.570633909777092 0.185410196624967 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -5.0 -5.0 0.0
+vertex -0.570633909777092 0.185410196624967 0.0
+vertex -0.581149896677179 0.149213932298912 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -5.0 -5.0 0.0
+vertex -0.581149896677179 0.149213932298912 0.0
+vertex -0.589372350437213 0.112428788751433 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -5.0 -5.0 0.0
+vertex -0.589372350437213 0.112428788751433 0.0
+vertex -0.595268820788687 0.0751999401385812 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -5.0 -5.0 0.0
+vertex -0.595268820788687 0.0751999401385812 0.0
+vertex -0.598816037056963 0.0376743117175866 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -5.0 -5.0 0.0
+vertex -0.598816037056963 0.0376743117175866 0.0
+vertex -0.6 -1.46506071163621e-015 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.382454393849214 0.462307945665473 0.0
+vertex 5.0 5.0 0.0
+vertex -0.352671151375484 0.485410196624968 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.352671151375484 0.485410196624968 0.0
+vertex 5.0 5.0 0.0
+vertex -0.321496076987398 0.506596755301209 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.321496076987398 0.506596755301209 0.0
+vertex 5.0 5.0 0.0
+vertex -0.28905220446103 0.525784008026318 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.28905220446103 0.525784008026318 0.0
+vertex 5.0 5.0 0.0
+vertex -0.255467574939044 0.542896231479611 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.255467574939044 0.542896231479611 0.0
+vertex 5.0 5.0 0.0
+vertex -0.220874731610807 0.557865891532951 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.220874731610807 0.557865891532951 0.0
+vertex 5.0 5.0 0.0
+vertex -0.185410196624969 0.570633909777092 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.185410196624969 0.570633909777092 0.0
+vertex 5.0 5.0 0.0
+vertex -0.149213932298913 0.581149896677178 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.149213932298913 0.581149896677178 0.0
+vertex 5.0 5.0 0.0
+vertex -0.112428788751435 0.589372350437213 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.112428788751435 0.589372350437213 0.0
+vertex 5.0 5.0 0.0
+vertex -0.0751999401385829 0.595268820788687 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.0751999401385829 0.595268820788687 0.0
+vertex 5.0 5.0 0.0
+vertex -0.0376743117175884 0.598816037056963 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.0376743117175884 0.598816037056963 0.0
+vertex 5.0 5.0 0.0
+vertex -3.0292608699245e-016 0.6 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -3.0292608699245e-016 0.6 0.0
+vertex 5.0 5.0 0.0
+vertex 0.0376743117175878 0.598816037056963 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.0376743117175878 0.598816037056963 0.0
+vertex 5.0 5.0 0.0
+vertex 0.0751999401385823 0.595268820788687 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.0751999401385823 0.595268820788687 0.0
+vertex 5.0 5.0 0.0
+vertex 0.112428788751435 0.589372350437213 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.112428788751435 0.589372350437213 0.0
+vertex 5.0 5.0 0.0
+vertex 0.149213932298913 0.581149896677179 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.149213932298913 0.581149896677179 0.0
+vertex 5.0 5.0 0.0
+vertex 0.185410196624968 0.570633909777092 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.185410196624968 0.570633909777092 0.0
+vertex 5.0 5.0 0.0
+vertex 0.220874731610807 0.557865891532951 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.220874731610807 0.557865891532951 0.0
+vertex 5.0 5.0 0.0
+vertex 0.255467574939044 0.542896231479612 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.255467574939044 0.542896231479612 0.0
+vertex 5.0 5.0 0.0
+vertex 0.289052204461029 0.525784008026318 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.289052204461029 0.525784008026318 0.0
+vertex 5.0 5.0 0.0
+vertex 0.321496076987398 0.506596755301209 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.321496076987398 0.506596755301209 0.0
+vertex 5.0 5.0 0.0
+vertex 0.352671151375484 0.485410196624968 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.352671151375484 0.485410196624968 0.0
+vertex 5.0 5.0 0.0
+vertex 0.382454393849214 0.462307945665473 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.382454393849214 0.462307945665473 0.0
+vertex 5.0 5.0 0.0
+vertex 0.410728263557213 0.437381176452847 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.410728263557213 0.437381176452847 0.0
+vertex 5.0 5.0 0.0
+vertex 0.437381176452847 0.410728263557213 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.437381176452847 0.410728263557213 0.0
+vertex 5.0 5.0 0.0
+vertex 0.462307945665474 0.382454393849214 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.462307945665474 0.382454393849214 0.0
+vertex 5.0 5.0 0.0
+vertex 0.485410196624968 0.352671151375484 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.485410196624968 0.352671151375484 0.0
+vertex 5.0 5.0 0.0
+vertex 0.506596755301209 0.321496076987398 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.506596755301209 0.321496076987398 0.0
+vertex 5.0 5.0 0.0
+vertex 0.525784008026318 0.289052204461029 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.525784008026318 0.289052204461029 0.0
+vertex 5.0 5.0 0.0
+vertex 0.542896231479612 0.255467574939043 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.542896231479612 0.255467574939043 0.0
+vertex 5.0 5.0 0.0
+vertex 0.557865891532951 0.220874731610807 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.557865891532951 0.220874731610807 0.0
+vertex 5.0 5.0 0.0
+vertex 0.570633909777092 0.185410196624968 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.570633909777092 0.185410196624968 0.0
+vertex 5.0 5.0 0.0
+vertex 0.581149896677179 0.149213932298913 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.581149896677179 0.149213932298913 0.0
+vertex 5.0 5.0 0.0
+vertex 0.589372350437213 0.112428788751435 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.589372350437213 0.112428788751435 0.0
+vertex 5.0 5.0 0.0
+vertex 0.595268820788687 0.0751999401385825 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.595268820788687 0.0751999401385825 0.0
+vertex 5.0 5.0 0.0
+vertex 0.598816037056963 0.0376743117175826 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 0.598816037056963 0.0376743117175826 0.0
+vertex 5.0 5.0 0.0
+vertex 0.6 -5.27091391366863e-015 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -5.0 -5.0 0.0
+vertex -0.382454393849212 -0.462307945665475 0.0
+vertex 5.0 -5.0 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.382454393849212 -0.462307945665475 0.0
+vertex -5.0 -5.0 0.0
+vertex -0.410728263557212 -0.437381176452848 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.410728263557212 -0.437381176452848 0.0
+vertex -5.0 -5.0 0.0
+vertex -0.437381176452845 -0.410728263557215 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.437381176452845 -0.410728263557215 0.0
+vertex -5.0 -5.0 0.0
+vertex -0.462307945665472 -0.382454393849215 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.462307945665472 -0.382454393849215 0.0
+vertex -5.0 -5.0 0.0
+vertex -0.485410196624967 -0.352671151375485 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.485410196624967 -0.352671151375485 0.0
+vertex -5.0 -5.0 0.0
+vertex -0.506596755301208 -0.3214960769874 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.506596755301208 -0.3214960769874 0.0
+vertex -5.0 -5.0 0.0
+vertex -0.525784008026317 -0.289052204461031 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.525784008026317 -0.289052204461031 0.0
+vertex -5.0 -5.0 0.0
+vertex -0.542896231479611 -0.255467574939045 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.542896231479611 -0.255467574939045 0.0
+vertex -5.0 -5.0 0.0
+vertex -0.55786589153295 -0.220874731610808 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.55786589153295 -0.220874731610808 0.0
+vertex -5.0 -5.0 0.0
+vertex -0.570633909777092 -0.18541019662497 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.570633909777092 -0.18541019662497 0.0
+vertex -5.0 -5.0 0.0
+vertex -0.581149896677178 -0.149213932298914 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.581149896677178 -0.149213932298914 0.0
+vertex -5.0 -5.0 0.0
+vertex -0.589372350437213 -0.112428788751436 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.589372350437213 -0.112428788751436 0.0
+vertex -5.0 -5.0 0.0
+vertex -0.595268820788686 -0.0751999401385841 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.595268820788686 -0.0751999401385841 0.0
+vertex -5.0 -5.0 0.0
+vertex -0.598816037056963 -0.0376743117175895 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex -0.598816037056963 -0.0376743117175895 0.0
+vertex -5.0 -5.0 0.0
+vertex -0.6 -1.46506071163621e-015 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex -0.382454393849212 -0.462307945665475 0.0
+vertex -0.352671151375482 -0.48541019662497 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex -0.352671151375482 -0.48541019662497 0.0
+vertex -0.321496076987396 -0.50659675530121 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex -0.321496076987396 -0.50659675530121 0.0
+vertex -0.289052204461028 -0.525784008026319 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex -0.289052204461028 -0.525784008026319 0.0
+vertex -0.255467574939042 -0.542896231479612 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex -0.255467574939042 -0.542896231479612 0.0
+vertex -0.220874731610805 -0.557865891532951 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex -0.220874731610805 -0.557865891532951 0.0
+vertex -0.185410196624967 -0.570633909777092 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex -0.185410196624967 -0.570633909777092 0.0
+vertex -0.149213932298912 -0.581149896677179 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex -0.149213932298912 -0.581149896677179 0.0
+vertex -0.112428788751434 -0.589372350437213 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex -0.112428788751434 -0.589372350437213 0.0
+vertex -0.075199940138582 -0.595268820788687 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex -0.075199940138582 -0.595268820788687 0.0
+vertex -0.0376743117175877 -0.598816037056963 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex -0.0376743117175877 -0.598816037056963 0.0
+vertex 9.36316996158482e-017 -0.6 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 9.36316996158482e-017 -0.6 0.0
+vertex 0.0376743117175879 -0.598816037056963 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.0376743117175879 -0.598816037056963 0.0
+vertex 0.0751999401385822 -0.595268820788687 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.0751999401385822 -0.595268820788687 0.0
+vertex 0.112428788751434 -0.589372350437213 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.112428788751434 -0.589372350437213 0.0
+vertex 0.149213932298912 -0.581149896677179 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.149213932298912 -0.581149896677179 0.0
+vertex 0.185410196624967 -0.570633909777092 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.185410196624967 -0.570633909777092 0.0
+vertex 0.220874731610806 -0.557865891532951 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.220874731610806 -0.557865891532951 0.0
+vertex 0.255467574939042 -0.542896231479612 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.255467574939042 -0.542896231479612 0.0
+vertex 0.289052204461028 -0.525784008026319 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.289052204461028 -0.525784008026319 0.0
+vertex 0.321496076987396 -0.50659675530121 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.321496076987396 -0.50659675530121 0.0
+vertex 0.352671151375482 -0.485410196624969 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.352671151375482 -0.485410196624969 0.0
+vertex 0.382454393849212 -0.462307945665475 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.382454393849212 -0.462307945665475 0.0
+vertex 0.410728263557211 -0.437381176452849 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.410728263557211 -0.437381176452849 0.0
+vertex 0.437381176452845 -0.410728263557215 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.437381176452845 -0.410728263557215 0.0
+vertex 0.462307945665472 -0.382454393849216 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.462307945665472 -0.382454393849216 0.0
+vertex 0.485410196624967 -0.352671151375486 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.485410196624967 -0.352671151375486 0.0
+vertex 0.506596755301207 -0.321496076987401 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.506596755301207 -0.321496076987401 0.0
+vertex 0.525784008026316 -0.289052204461032 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.525784008026316 -0.289052204461032 0.0
+vertex 0.54289623147961 -0.255467574939047 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.54289623147961 -0.255467574939047 0.0
+vertex 0.557865891532949 -0.22087473161081 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.557865891532949 -0.22087473161081 0.0
+vertex 0.570633909777091 -0.185410196624972 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.570633909777091 -0.185410196624972 0.0
+vertex 0.581149896677177 -0.149213932298917 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.581149896677177 -0.149213932298917 0.0
+vertex 0.589372350437212 -0.112428788751439 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.589372350437212 -0.112428788751439 0.0
+vertex 0.595268820788686 -0.0751999401385873 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.595268820788686 -0.0751999401385873 0.0
+vertex 0.598816037056963 -0.0376743117175931 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.598816037056963 -0.0376743117175931 0.0
+vertex 0.6 -5.27091391366863e-015 0.0
+endloop
+endfacet
+facet normal 0.0 0.0 -1.0
+outer loop
+vertex 5.0 -5.0 0.0
+vertex 0.6 -5.27091391366863e-015 0.0
+vertex 5.0 5.0 0.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -5.0 -5.0 10.0
+vertex -2.51039651189828 -0.993936292248617 10.0
+vertex -5.0 5.0 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.51039651189828 -0.993936292248617 10.0
+vertex -5.0 -5.0 10.0
+vertex -2.44303304165826 -1.14960408722568 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.44303304165826 -1.14960408722568 10.0
+vertex -5.0 -5.0 10.0
+vertex -2.36602803611844 -1.30073492007462 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.36602803611844 -1.30073492007462 10.0
+vertex -5.0 -5.0 10.0
+vertex -2.27968539885545 -1.44673234644328 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.27968539885545 -1.44673234644328 10.0
+vertex -5.0 -5.0 10.0
+vertex -2.18434588481237 -1.58702018118967 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.18434588481237 -1.58702018118967 10.0
+vertex -5.0 -5.0 10.0
+vertex -2.08038575549464 -1.72104477232145 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.08038575549464 -1.72104477232145 10.0
+vertex -5.0 -5.0 10.0
+vertex -1.96821529403782 -1.84827718600745 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -1.96821529403782 -1.84827718600745 10.0
+vertex -5.0 -5.0 10.0
+vertex -1.84827718600747 -1.9682152940378 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -1.84827718600747 -1.9682152940378 10.0
+vertex -5.0 -5.0 10.0
+vertex -1.72104477232147 -2.08038575549462 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -1.72104477232147 -2.08038575549462 10.0
+vertex -5.0 -5.0 10.0
+vertex -1.58702018118969 -2.18434588481235 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -1.58702018118969 -2.18434588481235 10.0
+vertex -5.0 -5.0 10.0
+vertex -1.4467323464433 -2.27968539885543 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -1.4467323464433 -2.27968539885543 10.0
+vertex -5.0 -5.0 10.0
+vertex -1.30073492007465 -2.36602803611842 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -1.30073492007465 -2.36602803611842 10.0
+vertex -5.0 -5.0 10.0
+vertex -1.14960408722571 -2.44303304165824 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -1.14960408722571 -2.44303304165824 10.0
+vertex -5.0 -5.0 10.0
+vertex -0.993936292248649 -2.51039651189827 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -0.993936292248649 -2.51039651189827 10.0
+vertex -5.0 -5.0 10.0
+vertex 5.0 -5.0 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -5.0 5.0 10.0
+vertex -2.51039651189828 -0.993936292248617 10.0
+vertex -2.56785259399692 -0.834345884812343 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -5.0 5.0 10.0
+vertex -2.56785259399692 -0.834345884812343 10.0
+vertex -2.61517453504731 -0.671462695345093 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -5.0 5.0 10.0
+vertex -2.61517453504731 -0.671462695345093 10.0
+vertex -2.65217557696746 -0.505929549381441 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -5.0 5.0 10.0
+vertex -2.65217557696746 -0.505929549381441 10.0
+vertex -2.67870969354909 -0.338399730623606 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -5.0 5.0 10.0
+vertex -2.67870969354909 -0.338399730623606 10.0
+vertex -2.69467216675633 -0.16953440272913 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -5.0 5.0 10.0
+vertex -2.69467216675633 -0.16953440272913 10.0
+vertex -2.7 1.65893340731138e-014 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -0.993936292248649 -2.51039651189827 10.0
+vertex 5.0 -5.0 10.0
+vertex -0.834345884812377 -2.56785259399691 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -0.834345884812377 -2.56785259399691 10.0
+vertex 5.0 -5.0 10.0
+vertex -0.671462695345129 -2.6151745350473 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -0.671462695345129 -2.6151745350473 10.0
+vertex 5.0 -5.0 10.0
+vertex -0.505929549381478 -2.65217557696746 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -0.505929549381478 -2.65217557696746 10.0
+vertex 5.0 -5.0 10.0
+vertex -0.338399730623645 -2.67870969354909 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -0.338399730623645 -2.67870969354909 10.0
+vertex 5.0 -5.0 10.0
+vertex -0.16953440272917 -2.69467216675633 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -0.16953440272917 -2.69467216675633 10.0
+vertex 5.0 -5.0 10.0
+vertex -2.51373574733371e-014 -2.7 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.51373574733371e-014 -2.7 10.0
+vertex 5.0 -5.0 10.0
+vertex 0.16953440272912 -2.69467216675634 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 0.16953440272912 -2.69467216675634 10.0
+vertex 5.0 -5.0 10.0
+vertex 0.338399730623595 -2.67870969354909 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 0.338399730623595 -2.67870969354909 10.0
+vertex 5.0 -5.0 10.0
+vertex 0.505929549381429 -2.65217557696746 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 0.505929549381429 -2.65217557696746 10.0
+vertex 5.0 -5.0 10.0
+vertex 0.67146269534508 -2.61517453504731 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 0.67146269534508 -2.61517453504731 10.0
+vertex 5.0 -5.0 10.0
+vertex 0.83434588481233 -2.56785259399692 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 0.83434588481233 -2.56785259399692 10.0
+vertex 5.0 -5.0 10.0
+vertex 0.993936292248602 -2.51039651189829 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 0.993936292248602 -2.51039651189829 10.0
+vertex 5.0 -5.0 10.0
+vertex 1.14960408722567 -2.44303304165827 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 1.14960408722567 -2.44303304165827 10.0
+vertex 5.0 -5.0 10.0
+vertex 1.3007349200746 -2.36602803611845 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 1.3007349200746 -2.36602803611845 10.0
+vertex 5.0 -5.0 10.0
+vertex 1.44673234644326 -2.27968539885546 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 1.44673234644326 -2.27968539885546 10.0
+vertex 5.0 -5.0 10.0
+vertex 1.58702018118965 -2.18434588481238 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 1.58702018118965 -2.18434588481238 10.0
+vertex 5.0 -5.0 10.0
+vertex 1.72104477232143 -2.08038575549465 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 1.72104477232143 -2.08038575549465 10.0
+vertex 5.0 -5.0 10.0
+vertex 1.84827718600743 -1.96821529403784 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 1.84827718600743 -1.96821529403784 10.0
+vertex 5.0 -5.0 10.0
+vertex 1.96821529403779 -1.84827718600749 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 1.96821529403779 -1.84827718600749 10.0
+vertex 5.0 -5.0 10.0
+vertex 2.08038575549461 -1.72104477232149 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 2.08038575549461 -1.72104477232149 10.0
+vertex 5.0 -5.0 10.0
+vertex 2.18434588481233 -1.58702018118971 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 2.18434588481233 -1.58702018118971 10.0
+vertex 5.0 -5.0 10.0
+vertex 2.27968539885542 -1.44673234644333 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 2.27968539885542 -1.44673234644333 10.0
+vertex 5.0 -5.0 10.0
+vertex 2.36602803611841 -1.30073492007467 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 2.36602803611841 -1.30073492007467 10.0
+vertex 5.0 -5.0 10.0
+vertex 2.44303304165823 -1.14960408722573 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 2.44303304165823 -1.14960408722573 10.0
+vertex 5.0 -5.0 10.0
+vertex 2.51039651189826 -0.993936292248671 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 2.51039651189826 -0.993936292248671 10.0
+vertex 5.0 -5.0 10.0
+vertex 2.5678525939969 -0.8343458848124 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 2.5678525939969 -0.8343458848124 10.0
+vertex 5.0 -5.0 10.0
+vertex 2.61517453504729 -0.671462695345152 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 2.61517453504729 -0.671462695345152 10.0
+vertex 5.0 -5.0 10.0
+vertex 2.65217557696745 -0.505929549381502 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 2.65217557696745 -0.505929549381502 10.0
+vertex 5.0 -5.0 10.0
+vertex 2.67870969354908 -0.338399730623669 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 2.67870969354908 -0.338399730623669 10.0
+vertex 5.0 -5.0 10.0
+vertex 2.69467216675633 -0.169534402729194 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 2.69467216675633 -0.169534402729194 10.0
+vertex 5.0 -5.0 10.0
+vertex 2.7 -2.36833122557734e-014 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -5.0 5.0 10.0
+vertex -0.993936292248611 2.51039651189829 10.0
+vertex 5.0 5.0 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -0.993936292248611 2.51039651189829 10.0
+vertex -5.0 5.0 10.0
+vertex -1.14960408722568 2.44303304165826 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -1.14960408722568 2.44303304165826 10.0
+vertex -5.0 5.0 10.0
+vertex -1.30073492007461 2.36602803611844 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -1.30073492007461 2.36602803611844 10.0
+vertex -5.0 5.0 10.0
+vertex -1.44673234644327 2.27968539885545 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -1.44673234644327 2.27968539885545 10.0
+vertex -5.0 5.0 10.0
+vertex -1.58702018118966 2.18434588481237 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -1.58702018118966 2.18434588481237 10.0
+vertex -5.0 5.0 10.0
+vertex -1.72104477232145 2.08038575549464 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -1.72104477232145 2.08038575549464 10.0
+vertex -5.0 5.0 10.0
+vertex -1.84827718600745 1.96821529403782 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -1.84827718600745 1.96821529403782 10.0
+vertex -5.0 5.0 10.0
+vertex -1.9682152940378 1.84827718600747 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -1.9682152940378 1.84827718600747 10.0
+vertex -5.0 5.0 10.0
+vertex -2.08038575549462 1.72104477232148 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.08038575549462 1.72104477232148 10.0
+vertex -5.0 5.0 10.0
+vertex -2.18434588481235 1.58702018118969 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.18434588481235 1.58702018118969 10.0
+vertex -5.0 5.0 10.0
+vertex -2.27968539885543 1.44673234644331 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.27968539885543 1.44673234644331 10.0
+vertex -5.0 5.0 10.0
+vertex -2.36602803611842 1.30073492007465 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.36602803611842 1.30073492007465 10.0
+vertex -5.0 5.0 10.0
+vertex -2.44303304165824 1.14960408722571 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.44303304165824 1.14960408722571 10.0
+vertex -5.0 5.0 10.0
+vertex -2.51039651189827 0.993936292248647 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.51039651189827 0.993936292248647 10.0
+vertex -5.0 5.0 10.0
+vertex -2.56785259399691 0.834345884812375 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.56785259399691 0.834345884812375 10.0
+vertex -5.0 5.0 10.0
+vertex -2.6151745350473 0.671462695345125 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.6151745350473 0.671462695345125 10.0
+vertex -5.0 5.0 10.0
+vertex -2.65217557696746 0.505929549381474 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.65217557696746 0.505929549381474 10.0
+vertex -5.0 5.0 10.0
+vertex -2.67870969354909 0.338399730623638 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.67870969354909 0.338399730623638 10.0
+vertex -5.0 5.0 10.0
+vertex -2.69467216675633 0.169534402729163 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex -2.69467216675633 0.169534402729163 10.0
+vertex -5.0 5.0 10.0
+vertex -2.7 1.65893340731138e-014 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex -0.993936292248611 2.51039651189829 10.0
+vertex -0.834345884812339 2.56785259399692 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex -0.834345884812339 2.56785259399692 10.0
+vertex -0.671462695345088 2.61517453504731 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex -0.671462695345088 2.61517453504731 10.0
+vertex -0.505929549381436 2.65217557696746 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex -0.505929549381436 2.65217557696746 10.0
+vertex -0.3383997306236 2.67870969354909 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex -0.3383997306236 2.67870969354909 10.0
+vertex -0.169534402729125 2.69467216675634 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex -0.169534402729125 2.69467216675634 10.0
+vertex 2.18106782634564e-014 2.7 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 2.18106782634564e-014 2.7 10.0
+vertex 0.169534402729168 2.69467216675633 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 0.169534402729168 2.69467216675633 10.0
+vertex 0.338399730623644 2.67870969354909 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 0.338399730623644 2.67870969354909 10.0
+vertex 0.505929549381479 2.65217557696746 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 0.505929549381479 2.65217557696746 10.0
+vertex 0.67146269534513 2.6151745350473 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 0.67146269534513 2.6151745350473 10.0
+vertex 0.83434588481238 2.56785259399691 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 0.83434588481238 2.56785259399691 10.0
+vertex 0.993936292248652 2.51039651189827 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 0.993936292248652 2.51039651189827 10.0
+vertex 1.14960408722572 2.44303304165824 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 1.14960408722572 2.44303304165824 10.0
+vertex 1.30073492007465 2.36602803611842 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 1.30073492007465 2.36602803611842 10.0
+vertex 1.44673234644331 2.27968539885543 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 1.44673234644331 2.27968539885543 10.0
+vertex 1.5870201811897 2.18434588481234 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 1.5870201811897 2.18434588481234 10.0
+vertex 1.72104477232148 2.08038575549462 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 1.72104477232148 2.08038575549462 10.0
+vertex 1.84827718600748 1.96821529403779 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 1.84827718600748 1.96821529403779 10.0
+vertex 1.96821529403783 1.84827718600744 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 1.96821529403783 1.84827718600744 10.0
+vertex 2.08038575549465 1.72104477232144 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 2.08038575549465 1.72104477232144 10.0
+vertex 2.18434588481237 1.58702018118966 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 2.18434588481237 1.58702018118966 10.0
+vertex 2.27968539885545 1.44673234644327 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 2.27968539885545 1.44673234644327 10.0
+vertex 2.36602803611844 1.30073492007461 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 2.36602803611844 1.30073492007461 10.0
+vertex 2.44303304165826 1.14960408722567 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 2.44303304165826 1.14960408722567 10.0
+vertex 2.51039651189829 0.993936292248608 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 2.51039651189829 0.993936292248608 10.0
+vertex 2.56785259399692 0.834345884812335 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 2.56785259399692 0.834345884812335 10.0
+vertex 2.61517453504731 0.671462695345085 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 2.61517453504731 0.671462695345085 10.0
+vertex 2.65217557696746 0.505929549381433 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 2.65217557696746 0.505929549381433 10.0
+vertex 2.67870969354909 0.338399730623598 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 2.67870969354909 0.338399730623598 10.0
+vertex 2.69467216675633 0.169534402729123 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 2.69467216675633 0.169534402729123 10.0
+vertex 2.7 -2.36833122557734e-014 10.0
+endloop
+endfacet
+facet normal -0.0 -0.0 1.0
+outer loop
+vertex 5.0 5.0 10.0
+vertex 2.7 -2.36833122557734e-014 10.0
+vertex 5.0 -5.0 10.0
+endloop
+endfacet
+facet normal -0.0 -1.0 -0.0
+outer loop
+vertex 5.0 -5.0 10.0
+vertex -5.0 -5.0 0.0
+vertex 5.0 -5.0 0.0
+endloop
+endfacet
+facet normal -0.0 -1.0 -0.0
+outer loop
+vertex -5.0 -5.0 0.0
+vertex 5.0 -5.0 10.0
+vertex -5.0 -5.0 10.0
+endloop
+endfacet
+facet normal -1.0 0.0 0.0
+outer loop
+vertex -5.0 5.0 10.0
+vertex -5.0 -5.0 0.0
+vertex -5.0 -5.0 10.0
+endloop
+endfacet
+facet normal -1.0 0.0 0.0
+outer loop
+vertex -5.0 -5.0 0.0
+vertex -5.0 5.0 10.0
+vertex -5.0 5.0 0.0
+endloop
+endfacet
+facet normal -0.0 1.0 0.0
+outer loop
+vertex -5.0 5.0 10.0
+vertex 5.0 5.0 0.0
+vertex -5.0 5.0 0.0
+endloop
+endfacet
+facet normal -0.0 1.0 0.0
+outer loop
+vertex 5.0 5.0 0.0
+vertex -5.0 5.0 10.0
+vertex 5.0 5.0 10.0
+endloop
+endfacet
+facet normal 1.0 0.0 0.0
+outer loop
+vertex 5.0 5.0 0.0
+vertex 5.0 -5.0 10.0
+vertex 5.0 -5.0 0.0
+endloop
+endfacet
+facet normal 1.0 0.0 0.0
+outer loop
+vertex 5.0 -5.0 10.0
+vertex 5.0 5.0 0.0
+vertex 5.0 5.0 10.0
+endloop
+endfacet
+facet normal -1.0 1.01982682401354e-014 0.0
+outer loop
+vertex 2.7 -2.36833122557734e-014 10.0
+vertex 2.69467216675633 -0.169534402729194 1.0
+vertex 2.69467216675633 -0.169534402729194 10.0
+endloop
+endfacet
+facet normal -0.998026728428271 0.0627905195293288 -9.02703773825883e-036
+outer loop
+vertex 2.69467216675633 -0.169534402729194 1.0
+vertex 2.7 -2.36833122557734e-014 10.0
+vertex 2.7 -2.36833122557734e-014 1.0
+endloop
+endfacet
+facet normal -0.998026728428272 -0.0627905195293048 1.53696438709077e-033
+outer loop
+vertex 2.69467216675633 0.169534402729123 10.0
+vertex 2.7 -2.36833122557734e-014 1.0
+vertex 2.7 -2.36833122557734e-014 10.0
+endloop
+endfacet
+facet normal -1.0 1.01982682401354e-014 0.0
+outer loop
+vertex 2.7 -2.36833122557734e-014 1.0
+vertex 2.69467216675633 0.169534402729123 10.0
+vertex 2.69467216675633 0.169534402729123 1.0
+endloop
+endfacet
+facet normal -0.992114701314479 -0.125333233564295 1.53696438709077e-033
+outer loop
+vertex 2.67870969354909 0.338399730623598 10.0
+vertex 2.69467216675633 0.169534402729123 1.0
+vertex 2.69467216675633 0.169534402729123 10.0
+endloop
+endfacet
+facet normal -0.998026728428272 -0.0627905195293048 1.53696438709077e-033
+outer loop
+vertex 2.69467216675633 0.169534402729123 1.0
+vertex 2.67870969354909 0.338399730623598 10.0
+vertex 2.67870969354909 0.338399730623598 1.0
+endloop
+endfacet
+facet normal -0.98228725072869 -0.187381314585716 -9.42364255996518e-020
+outer loop
+vertex 2.65217557696746 0.505929549381433 10.0
+vertex 2.67870969354909 0.338399730623598 1.0
+vertex 2.67870969354909 0.338399730623598 10.0
+endloop
+endfacet
+facet normal -0.992114701314479 -0.125333233564295 1.53696438709077e-033
+outer loop
+vertex 2.67870969354909 0.338399730623598 1.0
+vertex 2.65217557696746 0.505929549381433 10.0
+vertex 2.65217557696746 0.505929549381433 1.0
+endloop
+endfacet
+facet normal -0.968583161128633 -0.248689887164847 -2.14758722962225e-019
+outer loop
+vertex 2.61517453504731 0.671462695345085 10.0
+vertex 2.65217557696746 0.505929549381433 1.0
+vertex 2.65217557696746 0.505929549381433 10.0
+endloop
+endfacet
+facet normal -0.98228725072869 -0.187381314585716 -9.42364255996518e-020
+outer loop
+vertex 2.65217557696746 0.505929549381433 1.0
+vertex 2.61517453504731 0.671462695345085 10.0
+vertex 2.61517453504731 0.671462695345085 1.0
+endloop
+endfacet
+facet normal -0.951056516295156 -0.309016994374939 -1.20522297362576e-019
+outer loop
+vertex 2.56785259399692 0.834345884812335 10.0
+vertex 2.61517453504731 0.671462695345085 1.0
+vertex 2.61517453504731 0.671462695345085 10.0
+endloop
+endfacet
+facet normal -0.968583161128633 -0.248689887164847 -2.14758722962225e-019
+outer loop
+vertex 2.61517453504731 0.671462695345085 1.0
+vertex 2.56785259399692 0.834345884812335 10.0
+vertex 2.56785259399692 0.834345884812335 1.0
+endloop
+endfacet
+facet normal -0.929776485888255 -0.368124552684669 -9.91159695669783e-020
+outer loop
+vertex 2.51039651189829 0.993936292248608 10.0
+vertex 2.56785259399692 0.834345884812335 1.0
+vertex 2.56785259399692 0.834345884812335 10.0
+endloop
+endfacet
+facet normal -0.951056516295156 -0.309016994374939 -1.20522297362576e-019
+outer loop
+vertex 2.56785259399692 0.834345884812335 1.0
+vertex 2.51039651189829 0.993936292248608 10.0
+vertex 2.51039651189829 0.993936292248608 1.0
+endloop
+endfacet
+facet normal -0.904827052466024 -0.425779291565064 -9.91159695669754e-020
+outer loop
+vertex 2.44303304165826 1.14960408722567 10.0
+vertex 2.51039651189829 0.993936292248608 1.0
+vertex 2.51039651189829 0.993936292248608 10.0
+endloop
+endfacet
+facet normal -0.929776485888255 -0.368124552684669 -9.91159695669783e-020
+outer loop
+vertex 2.51039651189829 0.993936292248608 1.0
+vertex 2.44303304165826 1.14960408722567 10.0
+vertex 2.44303304165826 1.14960408722567 1.0
+endloop
+endfacet
+facet normal -0.876306680043868 -0.481753674101708 0.0
+outer loop
+vertex 2.36602803611844 1.30073492007461 10.0
+vertex 2.44303304165826 1.14960408722567 1.0
+vertex 2.44303304165826 1.14960408722567 10.0
+endloop
+endfacet
+facet normal -0.904827052466024 -0.425779291565064 -9.91159695669754e-020
+outer loop
+vertex 2.44303304165826 1.14960408722567 1.0
+vertex 2.36602803611844 1.30073492007461 10.0
+vertex 2.36602803611844 1.30073492007461 1.0
+endloop
+endfacet
+facet normal -0.84432792550202 -0.535826794978988 2.42816270990838e-019
+outer loop
+vertex 2.27968539885545 1.44673234644327 10.0
+vertex 2.36602803611844 1.30073492007461 1.0
+vertex 2.36602803611844 1.30073492007461 10.0
+endloop
+endfacet
+facet normal -0.876306680043868 -0.481753674101708 0.0
+outer loop
+vertex 2.36602803611844 1.30073492007461 1.0
+vertex 2.27968539885545 1.44673234644327 10.0
+vertex 2.27968539885545 1.44673234644327 1.0
+endloop
+endfacet
+facet normal -0.809016994374953 -0.587785252292466 3.75202151000928e-019
+outer loop
+vertex 2.18434588481237 1.58702018118966 10.0
+vertex 2.27968539885545 1.44673234644327 1.0
+vertex 2.27968539885545 1.44673234644327 10.0
+endloop
+endfacet
+facet normal -0.84432792550202 -0.535826794978988 2.42816270990838e-019
+outer loop
+vertex 2.27968539885545 1.44673234644327 1.0
+vertex 2.18434588481237 1.58702018118966 10.0
+vertex 2.18434588481237 1.58702018118966 1.0
+endloop
+endfacet
+facet normal -0.770513242775794 -0.637423989748684 -1.04552779276292e-020
+outer loop
+vertex 2.08038575549465 1.72104477232144 10.0
+vertex 2.18434588481237 1.58702018118966 1.0
+vertex 2.18434588481237 1.58702018118966 10.0
+endloop
+endfacet
+facet normal -0.809016994374953 -0.587785252292466 3.75202151000928e-019
+outer loop
+vertex 2.18434588481237 1.58702018118966 1.0
+vertex 2.08038575549465 1.72104477232144 10.0
+vertex 2.08038575549465 1.72104477232144 1.0
+endloop
+endfacet
+facet normal -0.728968627421417 -0.684547105928683 -1.42841157937718e-019
+outer loop
+vertex 1.96821529403783 1.84827718600744 10.0
+vertex 2.08038575549465 1.72104477232144 1.0
+vertex 2.08038575549465 1.72104477232144 10.0
+endloop
+endfacet
+facet normal -0.770513242775794 -0.637423989748684 -1.04552779276292e-020
+outer loop
+vertex 2.08038575549465 1.72104477232144 1.0
+vertex 1.96821529403783 1.84827718600744 10.0
+vertex 1.96821529403783 1.84827718600744 1.0
+endloop
+endfacet
+facet normal -0.684547105928695 -0.728968627421405 -1.4284115793772e-019
+outer loop
+vertex 1.84827718600748 1.96821529403779 10.0
+vertex 1.96821529403783 1.84827718600744 1.0
+vertex 1.96821529403783 1.84827718600744 10.0
+endloop
+endfacet
+facet normal -0.728968627421417 -0.684547105928683 -1.42841157937718e-019
+outer loop
+vertex 1.96821529403783 1.84827718600744 1.0
+vertex 1.84827718600748 1.96821529403779 10.0
+vertex 1.84827718600748 1.96821529403779 1.0
+endloop
+endfacet
+facet normal -0.684547105928695 -0.728968627421405 -1.4284115793772e-019
+outer loop
+vertex 1.84827718600748 1.96821529403779 10.0
+vertex 1.72104477232148 2.08038575549462 1.0
+vertex 1.84827718600748 1.96821529403779 1.0
+endloop
+endfacet
+facet normal -0.637423989748697 -0.770513242775783 -4.45897886054858e-019
+outer loop
+vertex 1.72104477232148 2.08038575549462 1.0
+vertex 1.84827718600748 1.96821529403779 10.0
+vertex 1.72104477232148 2.08038575549462 10.0
+endloop
+endfacet
+facet normal -0.637423989748697 -0.770513242775783 -4.45897886054858e-019
+outer loop
+vertex 1.72104477232148 2.08038575549462 10.0
+vertex 1.5870201811897 2.18434588481234 1.0
+vertex 1.72104477232148 2.08038575549462 1.0
+endloop
+endfacet
+facet normal -0.587785252292481 -0.809016994374942 -5.45872999107982e-019
+outer loop
+vertex 1.5870201811897 2.18434588481234 1.0
+vertex 1.72104477232148 2.08038575549462 10.0
+vertex 1.5870201811897 2.18434588481234 10.0
+endloop
+endfacet
+facet normal -0.587785252292481 -0.809016994374942 -5.45872999107982e-019
+outer loop
+vertex 1.5870201811897 2.18434588481234 10.0
+vertex 1.44673234644331 2.27968539885543 1.0
+vertex 1.5870201811897 2.18434588481234 1.0
+endloop
+endfacet
+facet normal -0.535826794979005 -0.84432792550201 -2.29137739187411e-020
+outer loop
+vertex 1.44673234644331 2.27968539885543 1.0
+vertex 1.5870201811897 2.18434588481234 10.0
+vertex 1.44673234644331 2.27968539885543 10.0
+endloop
+endfacet
+facet normal -0.535826794979005 -0.84432792550201 -2.29137739187411e-020
+outer loop
+vertex 1.44673234644331 2.27968539885543 10.0
+vertex 1.30073492007465 2.36602803611842 1.0
+vertex 1.44673234644331 2.27968539885543 1.0
+endloop
+endfacet
+facet normal -0.481753674101723 -0.876306680043859 4.12356935467579e-019
+outer loop
+vertex 1.30073492007465 2.36602803611842 1.0
+vertex 1.44673234644331 2.27968539885543 10.0
+vertex 1.30073492007465 2.36602803611842 10.0
+endloop
+endfacet
+facet normal -0.481753674101723 -0.876306680043859 4.12356935467579e-019
+outer loop
+vertex 1.30073492007465 2.36602803611842 10.0
+vertex 1.14960408722572 2.44303304165824 1.0
+vertex 1.30073492007465 2.36602803611842 1.0
+endloop
+endfacet
+facet normal -0.42577929156508 -0.904827052466016 1.92454438395477e-019
+outer loop
+vertex 1.14960408722572 2.44303304165824 1.0
+vertex 1.30073492007465 2.36602803611842 10.0
+vertex 1.14960408722572 2.44303304165824 10.0
+endloop
+endfacet
+facet normal -0.42577929156508 -0.904827052466016 1.92454438395477e-019
+outer loop
+vertex 1.14960408722572 2.44303304165824 10.0
+vertex 0.993936292248652 2.51039651189827 1.0
+vertex 1.14960408722572 2.44303304165824 1.0
+endloop
+endfacet
+facet normal -0.368124552684686 -0.929776485888248 2.85253810337007e-033
+outer loop
+vertex 0.993936292248652 2.51039651189827 1.0
+vertex 1.14960408722572 2.44303304165824 10.0
+vertex 0.993936292248652 2.51039651189827 10.0
+endloop
+endfacet
+facet normal -0.368124552684686 -0.929776485888248 2.85253810337007e-033
+outer loop
+vertex 0.993936292248652 2.51039651189827 10.0
+vertex 0.83434588481238 2.56785259399691 1.0
+vertex 0.993936292248652 2.51039651189827 1.0
+endloop
+endfacet
+facet normal -0.309016994374956 -0.951056516295151 -1.39655805051209e-033
+outer loop
+vertex 0.83434588481238 2.56785259399691 1.0
+vertex 0.993936292248652 2.51039651189827 10.0
+vertex 0.83434588481238 2.56785259399691 10.0
+endloop
+endfacet
+facet normal -0.309016994374956 -0.951056516295151 -1.39655805051209e-033
+outer loop
+vertex 0.83434588481238 2.56785259399691 10.0
+vertex 0.67146269534513 2.6151745350473 1.0
+vertex 0.83434588481238 2.56785259399691 1.0
+endloop
+endfacet
+facet normal -0.248689887164862 -0.968583161128629 -1.05397383319244e-019
+outer loop
+vertex 0.67146269534513 2.6151745350473 1.0
+vertex 0.83434588481238 2.56785259399691 10.0
+vertex 0.67146269534513 2.6151745350473 10.0
+endloop
+endfacet
+facet normal -0.248689887164862 -0.968583161128629 -1.05397383319244e-019
+outer loop
+vertex 0.67146269534513 2.6151745350473 10.0
+vertex 0.505929549381479 2.65217557696746 1.0
+vertex 0.67146269534513 2.6151745350473 1.0
+endloop
+endfacet
+facet normal -0.187381314585732 -0.982287250728687 -1.72976029036658e-019
+outer loop
+vertex 0.505929549381479 2.65217557696746 1.0
+vertex 0.67146269534513 2.6151745350473 10.0
+vertex 0.505929549381479 2.65217557696746 10.0
+endloop
+endfacet
+facet normal -0.187381314585732 -0.982287250728687 -1.72976029036658e-019
+outer loop
+vertex 0.505929549381479 2.65217557696746 10.0
+vertex 0.338399730623644 2.67870969354909 1.0
+vertex 0.505929549381479 2.65217557696746 1.0
+endloop
+endfacet
+facet normal -0.125333233564313 -0.992114701314477 -6.75786457174166e-020
+outer loop
+vertex 0.338399730623644 2.67870969354909 1.0
+vertex 0.505929549381479 2.65217557696746 10.0
+vertex 0.338399730623644 2.67870969354909 10.0
+endloop
+endfacet
+facet normal -0.125333233564313 -0.992114701314477 -6.75786457174166e-020
+outer loop
+vertex 0.338399730623644 2.67870969354909 10.0
+vertex 0.169534402729168 2.69467216675633 1.0
+vertex 0.338399730623644 2.67870969354909 1.0
+endloop
+endfacet
+facet normal -0.0627905195293224 -0.998026728428271 -9.02703773825797e-036
+outer loop
+vertex 0.169534402729168 2.69467216675633 1.0
+vertex 0.338399730623644 2.67870969354909 10.0
+vertex 0.169534402729168 2.69467216675633 10.0
+endloop
+endfacet
+facet normal -0.0627905195293224 -0.998026728428271 -9.02703773825797e-036
+outer loop
+vertex 0.169534402729168 2.69467216675633 10.0
+vertex 2.18106782634564e-014 2.7 1.0
+vertex 0.169534402729168 2.69467216675633 1.0
+endloop
+endfacet
+facet normal -9.35191141760628e-015 -1.0 1.53399131224799e-033
+outer loop
+vertex 2.18106782634564e-014 2.7 1.0
+vertex 0.169534402729168 2.69467216675633 10.0
+vertex 2.18106782634564e-014 2.7 10.0
+endloop
+endfacet
+facet normal -9.35191141760628e-015 -1.0 1.53399131224799e-033
+outer loop
+vertex 2.18106782634564e-014 2.7 10.0
+vertex -0.169534402729125 2.69467216675634 1.0
+vertex 2.18106782634564e-014 2.7 1.0
+endloop
+endfacet
+facet normal 0.0627905195293057 -0.998026728428272 3.07998273707701e-033
+outer loop
+vertex -0.169534402729125 2.69467216675634 1.0
+vertex 2.18106782634564e-014 2.7 10.0
+vertex -0.169534402729125 2.69467216675634 10.0
+endloop
+endfacet
+facet normal 0.0627905195293057 -0.998026728428272 3.07998273707701e-033
+outer loop
+vertex -0.169534402729125 2.69467216675634 10.0
+vertex -0.3383997306236 2.67870969354909 1.0
+vertex -0.169534402729125 2.69467216675634 1.0
+endloop
+endfacet
+facet normal 0.125333233564298 -0.992114701314478 -6.75786457174104e-020
+outer loop
+vertex -0.3383997306236 2.67870969354909 1.0
+vertex -0.169534402729125 2.69467216675634 10.0
+vertex -0.3383997306236 2.67870969354909 10.0
+endloop
+endfacet
+facet normal 0.125333233564298 -0.992114701314478 -6.75786457174104e-020
+outer loop
+vertex -0.3383997306236 2.67870969354909 10.0
+vertex -0.505929549381436 2.65217557696746 1.0
+vertex -0.3383997306236 2.67870969354909 1.0
+endloop
+endfacet
+facet normal 0.187381314585717 -0.98228725072869 -6.75786457174121e-020
+outer loop
+vertex -0.505929549381436 2.65217557696746 1.0
+vertex -0.3383997306236 2.67870969354909 10.0
+vertex -0.505929549381436 2.65217557696746 10.0
+endloop
+endfacet
+facet normal 0.187381314585717 -0.98228725072869 -6.75786457174121e-020
+outer loop
+vertex -0.505929549381436 2.65217557696746 10.0
+vertex -0.671462695345088 2.61517453504731 1.0
+vertex -0.505929549381436 2.65217557696746 1.0
+endloop
+endfacet
+facet normal 0.248689887164846 -0.968583161128633 1.2052229736257e-019
+outer loop
+vertex -0.671462695345088 2.61517453504731 1.0
+vertex -0.505929549381436 2.65217557696746 10.0
+vertex -0.671462695345088 2.61517453504731 10.0
+endloop
+endfacet
+facet normal 0.248689887164846 -0.968583161128633 1.2052229736257e-019
+outer loop
+vertex -0.671462695345088 2.61517453504731 10.0
+vertex -0.834345884812339 2.56785259399692 1.0
+vertex -0.671462695345088 2.61517453504731 1.0
+endloop
+endfacet
+facet normal 0.309016994374939 -0.951056516295156 1.2052229736257e-019
+outer loop
+vertex -0.834345884812339 2.56785259399692 1.0
+vertex -0.671462695345088 2.61517453504731 10.0
+vertex -0.834345884812339 2.56785259399692 10.0
+endloop
+endfacet
+facet normal 0.309016994374939 -0.951056516295156 1.2052229736257e-019
+outer loop
+vertex -0.834345884812339 2.56785259399692 10.0
+vertex -0.993936292248611 2.51039651189829 1.0
+vertex -0.834345884812339 2.56785259399692 1.0
+endloop
+endfacet
+facet normal 0.368124552684672 -0.929776485888254 -9.91159695669794e-020
+outer loop
+vertex -0.993936292248611 2.51039651189829 1.0
+vertex -0.834345884812339 2.56785259399692 10.0
+vertex -0.993936292248611 2.51039651189829 10.0
+endloop
+endfacet
+facet normal 0.368124552684672 -0.929776485888254 -9.91159695669794e-020
+outer loop
+vertex -0.993936292248611 2.51039651189829 10.0
+vertex -1.14960408722568 2.44303304165826 1.0
+vertex -0.993936292248611 2.51039651189829 1.0
+endloop
+endfacet
+facet normal 0.425779291565067 -0.904827052466022 -2.91570407962458e-019
+outer loop
+vertex -1.14960408722568 2.44303304165826 1.0
+vertex -0.993936292248611 2.51039651189829 10.0
+vertex -1.14960408722568 2.44303304165826 10.0
+endloop
+endfacet
+facet normal 0.425779291565067 -0.904827052466022 -2.91570407962458e-019
+outer loop
+vertex -1.14960408722568 2.44303304165826 10.0
+vertex -1.30073492007461 2.36602803611844 1.0
+vertex -1.14960408722568 2.44303304165826 1.0
+endloop
+endfacet
+facet normal 0.481753674101708 -0.876306680043867 -1.92454438395478e-019
+outer loop
+vertex -1.30073492007461 2.36602803611844 1.0
+vertex -1.14960408722568 2.44303304165826 10.0
+vertex -1.30073492007461 2.36602803611844 10.0
+endloop
+endfacet
+facet normal 0.481753674101708 -0.876306680043867 -1.92454438395478e-019
+outer loop
+vertex -1.30073492007461 2.36602803611844 10.0
+vertex -1.44673234644327 2.27968539885545 1.0
+vertex -1.30073492007461 2.36602803611844 1.0
+endloop
+endfacet
+facet normal 0.535826794978989 -0.84432792550202 0.0
+outer loop
+vertex -1.44673234644327 2.27968539885545 1.0
+vertex -1.30073492007461 2.36602803611844 10.0
+vertex -1.44673234644327 2.27968539885545 10.0
+endloop
+endfacet
+facet normal 0.535826794978989 -0.84432792550202 0.0
+outer loop
+vertex -1.44673234644327 2.27968539885545 10.0
+vertex -1.58702018118966 2.18434588481237 1.0
+vertex -1.44673234644327 2.27968539885545 1.0
+endloop
+endfacet
+facet normal 0.587785252292467 -0.809016994374952 -1.32385880010092e-019
+outer loop
+vertex -1.58702018118966 2.18434588481237 1.0
+vertex -1.44673234644327 2.27968539885545 10.0
+vertex -1.58702018118966 2.18434588481237 10.0
+endloop
+endfacet
+facet normal 0.587785252292467 -0.809016994374952 -1.32385880010092e-019
+outer loop
+vertex -1.58702018118966 2.18434588481237 10.0
+vertex -1.72104477232145 2.08038575549464 1.0
+vertex -1.58702018118966 2.18434588481237 1.0
+endloop
+endfacet
+facet normal 0.637423989748684 -0.770513242775794 -1.32385880010092e-019
+outer loop
+vertex -1.72104477232145 2.08038575549464 1.0
+vertex -1.58702018118966 2.18434588481237 10.0
+vertex -1.72104477232145 2.08038575549464 10.0
+endloop
+endfacet
+facet normal 0.637423989748684 -0.770513242775794 -1.32385880010092e-019
+outer loop
+vertex -1.72104477232145 2.08038575549464 10.0
+vertex -1.84827718600745 1.96821529403782 1.0
+vertex -1.72104477232145 2.08038575549464 1.0
+endloop
+endfacet
+facet normal 0.684547105928683 -0.728968627421417 -1.08523115523613e-033
+outer loop
+vertex -1.84827718600745 1.96821529403782 1.0
+vertex -1.72104477232145 2.08038575549464 10.0
+vertex -1.84827718600745 1.96821529403782 10.0
+endloop
+endfacet
+facet normal 0.684547105928683 -0.728968627421417 -1.08523115523613e-033
+outer loop
+vertex -1.84827718600745 1.96821529403782 10.0
+vertex -1.9682152940378 1.84827718600747 1.0
+vertex -1.84827718600745 1.96821529403782 1.0
+endloop
+endfacet
+facet normal 0.728968627421406 -0.684547105928694 -1.42841157937724e-019
+outer loop
+vertex -1.9682152940378 1.84827718600747 1.0
+vertex -1.84827718600745 1.96821529403782 10.0
+vertex -1.9682152940378 1.84827718600747 10.0
+endloop
+endfacet
+facet normal 0.728968627421406 -0.684547105928694 -1.42841157937724e-019
+outer loop
+vertex -1.9682152940378 1.84827718600747 1.0
+vertex -2.08038575549462 1.72104477232148 10.0
+vertex -2.08038575549462 1.72104477232148 1.0
+endloop
+endfacet
+facet normal 0.770513242775785 -0.637423989748695 2.78296901693193e-020
+outer loop
+vertex -2.08038575549462 1.72104477232148 10.0
+vertex -1.9682152940378 1.84827718600747 1.0
+vertex -1.9682152940378 1.84827718600747 10.0
+endloop
+endfacet
+facet normal 0.770513242775785 -0.637423989748695 2.78296901693193e-020
+outer loop
+vertex -2.08038575549462 1.72104477232148 1.0
+vertex -2.18434588481235 1.58702018118969 10.0
+vertex -2.18434588481235 1.58702018118969 1.0
+endloop
+endfacet
+facet normal 0.809016994374944 -0.587785252292478 1.7067084810704e-019
+outer loop
+vertex -2.18434588481235 1.58702018118969 10.0
+vertex -2.08038575549462 1.72104477232148 1.0
+vertex -2.08038575549462 1.72104477232148 10.0
+endloop
+endfacet
+facet normal 0.809016994374944 -0.587785252292478 1.7067084810704e-019
+outer loop
+vertex -2.18434588481235 1.58702018118969 1.0
+vertex -2.27968539885543 1.44673234644331 10.0
+vertex -2.27968539885543 1.44673234644331 1.0
+endloop
+endfacet
+facet normal 0.844327925502012 -0.535826794979002 1.0958829040769e-035
+outer loop
+vertex -2.27968539885543 1.44673234644331 10.0
+vertex -2.18434588481235 1.58702018118969 1.0
+vertex -2.18434588481235 1.58702018118969 10.0
+endloop
+endfacet
+facet normal 0.844327925502012 -0.535826794979002 1.0958829040769e-035
+outer loop
+vertex -2.27968539885543 1.44673234644331 1.0
+vertex -2.36602803611842 1.30073492007465 10.0
+vertex -2.36602803611842 1.30073492007465 1.0
+endloop
+endfacet
+facet normal 0.876306680043861 -0.481753674101721 1.01488664903184e-033
+outer loop
+vertex -2.36602803611842 1.30073492007465 10.0
+vertex -2.27968539885543 1.44673234644331 1.0
+vertex -2.27968539885543 1.44673234644331 10.0
+endloop
+endfacet
+facet normal 0.876306680043861 -0.481753674101721 1.01488664903184e-033
+outer loop
+vertex -2.36602803611842 1.30073492007465 1.0
+vertex -2.44303304165824 1.14960408722571 10.0
+vertex -2.44303304165824 1.14960408722571 1.0
+endloop
+endfacet
+facet normal 0.904827052466017 -0.425779291565078 -2.10528393555341e-033
+outer loop
+vertex -2.44303304165824 1.14960408722571 10.0
+vertex -2.36602803611842 1.30073492007465 1.0
+vertex -2.36602803611842 1.30073492007465 10.0
+endloop
+endfacet
+facet normal 0.904827052466017 -0.425779291565078 -2.10528393555341e-033
+outer loop
+vertex -2.44303304165824 1.14960408722571 1.0
+vertex -2.51039651189827 0.993936292248647 10.0
+vertex -2.51039651189827 0.993936292248647 1.0
+endloop
+endfacet
+facet normal 0.929776485888249 -0.368124552684684 -2.85253810337008e-033
+outer loop
+vertex -2.51039651189827 0.993936292248647 10.0
+vertex -2.44303304165824 1.14960408722571 1.0
+vertex -2.44303304165824 1.14960408722571 10.0
+endloop
+endfacet
+facet normal 0.929776485888249 -0.368124552684684 -2.85253810337008e-033
+outer loop
+vertex -2.51039651189827 0.993936292248647 1.0
+vertex -2.56785259399691 0.834345884812375 10.0
+vertex -2.56785259399691 0.834345884812375 1.0
+endloop
+endfacet
+facet normal 0.951056516295151 -0.309016994374954 -1.44401545989739e-033
+outer loop
+vertex -2.56785259399691 0.834345884812375 10.0
+vertex -2.51039651189827 0.993936292248647 1.0
+vertex -2.51039651189827 0.993936292248647 10.0
+endloop
+endfacet
+facet normal 0.951056516295151 -0.309016994374954 -1.44401545989739e-033
+outer loop
+vertex -2.56785259399691 0.834345884812375 1.0
+vertex -2.6151745350473 0.671462695345125 10.0
+vertex -2.6151745350473 0.671462695345125 1.0
+endloop
+endfacet
+facet normal 0.968583161128629 -0.248689887164862 -1.05397383319241e-019
+outer loop
+vertex -2.6151745350473 0.671462695345125 10.0
+vertex -2.56785259399691 0.834345884812375 1.0
+vertex -2.56785259399691 0.834345884812375 10.0
+endloop
+endfacet
+facet normal 0.968583161128629 -0.248689887164862 -1.05397383319241e-019
+outer loop
+vertex -2.6151745350473 0.671462695345125 1.0
+vertex -2.65217557696746 0.505929549381474 10.0
+vertex -2.65217557696746 0.505929549381474 1.0
+endloop
+endfacet
+facet normal 0.982287250728688 -0.187381314585731 -1.05397383319243e-019
+outer loop
+vertex -2.65217557696746 0.505929549381474 10.0
+vertex -2.6151745350473 0.671462695345125 1.0
+vertex -2.6151745350473 0.671462695345125 10.0
+endloop
+endfacet
+facet normal 0.982287250728688 -0.187381314585731 -1.05397383319243e-019
+outer loop
+vertex -2.65217557696746 0.505929549381474 1.0
+vertex -2.67870969354909 0.338399730623638 10.0
+vertex -2.67870969354909 0.338399730623638 1.0
+endloop
+endfacet
+facet normal 0.992114701314477 -0.12533323356431 1.20840335651938e-035
+outer loop
+vertex -2.67870969354909 0.338399730623638 10.0
+vertex -2.65217557696746 0.505929549381474 1.0
+vertex -2.65217557696746 0.505929549381474 10.0
+endloop
+endfacet
+facet normal 0.992114701314477 -0.12533323356431 1.20840335651938e-035
+outer loop
+vertex -2.67870969354909 0.338399730623638 1.0
+vertex -2.69467216675633 0.169534402729163 10.0
+vertex -2.69467216675633 0.169534402729163 1.0
+endloop
+endfacet
+facet normal 0.998026728428271 -0.0627905195293203 -6.05396289547538e-036
+outer loop
+vertex -2.69467216675633 0.169534402729163 10.0
+vertex -2.67870969354909 0.338399730623638 1.0
+vertex -2.67870969354909 0.338399730623638 10.0
+endloop
+endfacet
+facet normal 0.998026728428271 -0.0627905195293203 -6.05396289547538e-036
+outer loop
+vertex -2.69467216675633 0.169534402729163 1.0
+vertex -2.7 1.65893340731138e-014 10.0
+vertex -2.7 1.65893340731138e-014 1.0
+endloop
+endfacet
+facet normal 1.0 -7.28353025340981e-015 -1.53399131224799e-033
+outer loop
+vertex -2.7 1.65893340731138e-014 10.0
+vertex -2.69467216675633 0.169534402729163 1.0
+vertex -2.69467216675633 0.169534402729163 10.0
+endloop
+endfacet
+facet normal 1.0 -7.28353025340981e-015 -1.53399131224799e-033
+outer loop
+vertex -2.7 1.65893340731138e-014 1.0
+vertex -2.69467216675633 -0.16953440272913 10.0
+vertex -2.69467216675633 -0.16953440272913 1.0
+endloop
+endfacet
+facet normal 0.998026728428272 0.0627905195293068 4.06541637942732e-020
+outer loop
+vertex -2.69467216675633 -0.16953440272913 10.0
+vertex -2.7 1.65893340731138e-014 1.0
+vertex -2.7 1.65893340731138e-014 10.0
+endloop
+endfacet
+facet normal 0.998026728428272 0.0627905195293068 4.06541637942732e-020
+outer loop
+vertex -2.69467216675633 -0.16953440272913 1.0
+vertex -2.67870969354909 -0.338399730623606 10.0
+vertex -2.67870969354909 -0.338399730623606 1.0
+endloop
+endfacet
+facet normal 0.992114701314478 0.125333233564299 -2.69244819231381e-020
+outer loop
+vertex -2.67870969354909 -0.338399730623606 10.0
+vertex -2.69467216675633 -0.16953440272913 1.0
+vertex -2.69467216675633 -0.16953440272913 10.0
+endloop
+endfacet
+facet normal 0.992114701314478 0.125333233564299 -2.69244819231381e-020
+outer loop
+vertex -2.67870969354909 -0.338399730623606 1.0
+vertex -2.65217557696746 -0.505929549381441 10.0
+vertex -2.65217557696746 -0.505929549381441 1.0
+endloop
+endfacet
+facet normal 0.98228725072869 0.18738131458572 -6.75786457174114e-020
+outer loop
+vertex -2.65217557696746 -0.505929549381441 10.0
+vertex -2.67870969354909 -0.338399730623606 1.0
+vertex -2.67870969354909 -0.338399730623606 10.0
+endloop
+endfacet
+facet normal 0.98228725072869 0.18738131458572 -6.75786457174114e-020
+outer loop
+vertex -2.65217557696746 -0.505929549381441 1.0
+vertex -2.61517453504731 -0.671462695345093 10.0
+vertex -2.61517453504731 -0.671462695345093 1.0
+endloop
+endfacet
+facet normal 0.968583161128632 0.248689887164849 -1.47380940700981e-033
+outer loop
+vertex -2.61517453504731 -0.671462695345093 10.0
+vertex -2.65217557696746 -0.505929549381441 1.0
+vertex -2.65217557696746 -0.505929549381441 10.0
+endloop
+endfacet
+facet normal 0.968583161128632 0.248689887164849 -1.47380940700981e-033
+outer loop
+vertex -2.61517453504731 -0.671462695345093 1.0
+vertex -2.56785259399692 -0.834345884812343 10.0
+vertex -2.56785259399692 -0.834345884812343 1.0
+endloop
+endfacet
+facet normal 0.951056516295156 0.309016994374941 -1.47380940700981e-033
+outer loop
+vertex -2.56785259399692 -0.834345884812343 10.0
+vertex -2.61517453504731 -0.671462695345093 1.0
+vertex -2.61517453504731 -0.671462695345093 10.0
+endloop
+endfacet
+facet normal 0.951056516295156 0.309016994374941 -1.47380940700981e-033
+outer loop
+vertex -2.56785259399692 -0.834345884812343 1.0
+vertex -2.51039651189828 -0.993936292248617 10.0
+vertex -2.51039651189828 -0.993936292248617 1.0
+endloop
+endfacet
+facet normal 0.929776485888253 0.368124552684673 2.70681209948778e-019
+outer loop
+vertex -2.51039651189828 -0.993936292248617 10.0
+vertex -2.56785259399692 -0.834345884812343 1.0
+vertex -2.56785259399692 -0.834345884812343 10.0
+endloop
+endfacet
+facet normal 0.929776485888253 0.368124552684673 2.70681209948778e-019
+outer loop
+vertex -2.51039651189828 -0.993936292248617 1.0
+vertex -2.44303304165826 -1.14960408722568 10.0
+vertex -2.44303304165826 -1.14960408722568 1.0
+endloop
+endfacet
+facet normal 0.904827052466022 0.425779291565068 2.70681209948778e-019
+outer loop
+vertex -2.44303304165826 -1.14960408722568 10.0
+vertex -2.51039651189828 -0.993936292248617 1.0
+vertex -2.51039651189828 -0.993936292248617 10.0
+endloop
+endfacet
+facet normal 0.904827052466022 0.425779291565068 2.70681209948778e-019
+outer loop
+vertex -2.44303304165826 -1.14960408722568 1.0
+vertex -2.36602803611844 -1.30073492007462 10.0
+vertex -2.36602803611844 -1.30073492007462 1.0
+endloop
+endfacet
+facet normal 0.876306680043866 0.48175367410171 -2.19902497072095e-019
+outer loop
+vertex -2.36602803611844 -1.30073492007462 10.0
+vertex -2.44303304165826 -1.14960408722568 1.0
+vertex -2.44303304165826 -1.14960408722568 10.0
+endloop
+endfacet
+facet normal 0.876306680043866 0.48175367410171 -2.19902497072095e-019
+outer loop
+vertex -2.36602803611844 -1.30073492007462 1.0
+vertex -2.27968539885545 -1.44673234644328 10.0
+vertex -2.27968539885545 -1.44673234644328 1.0
+endloop
+endfacet
+facet normal 0.844327925502018 0.535826794978992 2.29137739187433e-020
+outer loop
+vertex -2.27968539885545 -1.44673234644328 10.0
+vertex -2.36602803611844 -1.30073492007462 1.0
+vertex -2.36602803611844 -1.30073492007462 10.0
+endloop
+endfacet
+facet normal 0.844327925502018 0.535826794978992 2.29137739187433e-020
+outer loop
+vertex -2.27968539885545 -1.44673234644328 1.0
+vertex -2.18434588481237 -1.58702018118967 10.0
+vertex -2.18434588481237 -1.58702018118967 1.0
+endloop
+endfacet
+facet normal 0.80901699437495 0.587785252292469 2.42816270990839e-019
+outer loop
+vertex -2.18434588481237 -1.58702018118967 10.0
+vertex -2.27968539885545 -1.44673234644328 1.0
+vertex -2.27968539885545 -1.44673234644328 10.0
+endloop
+endfacet
+facet normal 0.80901699437495 0.587785252292469 2.42816270990839e-019
+outer loop
+vertex -2.18434588481237 -1.58702018118967 1.0
+vertex -2.08038575549464 -1.72104477232145 10.0
+vertex -2.08038575549464 -1.72104477232145 1.0
+endloop
+endfacet
+facet normal 0.770513242775792 0.637423989748686 -3.04862647927888e-019
+outer loop
+vertex -2.08038575549464 -1.72104477232145 10.0
+vertex -2.18434588481237 -1.58702018118967 1.0
+vertex -2.18434588481237 -1.58702018118967 10.0
+endloop
+endfacet
+facet normal 0.770513242775792 0.637423989748686 -3.04862647927888e-019
+outer loop
+vertex -2.08038575549464 -1.72104477232145 1.0
+vertex -1.96821529403782 -1.84827718600745 10.0
+vertex -1.96821529403782 -1.84827718600745 1.0
+endloop
+endfacet
+facet normal 0.728968627421416 0.684547105928685 -4.57595355000777e-019
+outer loop
+vertex -1.96821529403782 -1.84827718600745 10.0
+vertex -2.08038575549464 -1.72104477232145 1.0
+vertex -2.08038575549464 -1.72104477232145 10.0
+endloop
+endfacet
+facet normal 0.728968627421416 0.684547105928685 -4.57595355000777e-019
+outer loop
+vertex -1.96821529403782 -1.84827718600745 1.0
+vertex -1.84827718600747 -1.9682152940378 10.0
+vertex -1.84827718600747 -1.9682152940378 1.0
+endloop
+endfacet
+facet normal 0.684547105928692 0.728968627421408 9.28878291728234e-021
+outer loop
+vertex -1.84827718600747 -1.9682152940378 10.0
+vertex -1.96821529403782 -1.84827718600745 1.0
+vertex -1.96821529403782 -1.84827718600745 10.0
+endloop
+endfacet
+facet normal 0.684547105928692 0.728968627421408 9.28878291728234e-021
+outer loop
+vertex -1.84827718600747 -1.9682152940378 10.0
+vertex -1.72104477232147 -2.08038575549462 1.0
+vertex -1.84827718600747 -1.9682152940378 1.0
+endloop
+endfacet
+facet normal 0.637423989748693 0.770513242775786 2.96356099800786e-020
+outer loop
+vertex -1.72104477232147 -2.08038575549462 1.0
+vertex -1.84827718600747 -1.9682152940378 10.0
+vertex -1.72104477232147 -2.08038575549462 10.0
+endloop
+endfacet
+facet normal 0.637423989748693 0.770513242775786 2.96356099800786e-020
+outer loop
+vertex -1.72104477232147 -2.08038575549462 10.0
+vertex -1.58702018118969 -2.18434588481235 1.0
+vertex -1.72104477232147 -2.08038575549462 1.0
+endloop
+endfacet
+facet normal 0.587785252292477 0.809016994374944 1.10430390980752e-019
+outer loop
+vertex -1.58702018118969 -2.18434588481235 1.0
+vertex -1.72104477232147 -2.08038575549462 10.0
+vertex -1.58702018118969 -2.18434588481235 10.0
+endloop
+endfacet
+facet normal 0.587785252292477 0.809016994374944 1.10430390980752e-019
+outer loop
+vertex -1.58702018118969 -2.18434588481235 10.0
+vertex -1.4467323464433 -2.27968539885543 1.0
+vertex -1.58702018118969 -2.18434588481235 1.0
+endloop
+endfacet
+facet normal 0.535826794979002 0.844327925502012 2.42816270990844e-019
+outer loop
+vertex -1.4467323464433 -2.27968539885543 1.0
+vertex -1.58702018118969 -2.18434588481235 10.0
+vertex -1.4467323464433 -2.27968539885543 10.0
+endloop
+endfacet
+facet normal 0.535826794979002 0.844327925502012 2.42816270990844e-019
+outer loop
+vertex -1.4467323464433 -2.27968539885543 10.0
+vertex -1.30073492007465 -2.36602803611842 1.0
+vertex -1.4467323464433 -2.27968539885543 1.0
+endloop
+endfacet
+facet normal 0.48175367410172 0.876306680043861 -3.66643006583033e-021
+outer loop
+vertex -1.30073492007465 -2.36602803611842 1.0
+vertex -1.4467323464433 -2.27968539885543 10.0
+vertex -1.30073492007465 -2.36602803611842 10.0
+endloop
+endfacet
+facet normal 0.48175367410172 0.876306680043861 -3.66643006583033e-021
+outer loop
+vertex -1.30073492007465 -2.36602803611842 10.0
+vertex -1.14960408722571 -2.44303304165824 1.0
+vertex -1.30073492007465 -2.36602803611842 1.0
+endloop
+endfacet
+facet normal 0.425779291565078 0.904827052466017 1.67898810315975e-019
+outer loop
+vertex -1.14960408722571 -2.44303304165824 1.0
+vertex -1.30073492007465 -2.36602803611842 10.0
+vertex -1.14960408722571 -2.44303304165824 10.0
+endloop
+endfacet
+facet normal 0.425779291565078 0.904827052466017 1.67898810315975e-019
+outer loop
+vertex -1.14960408722571 -2.44303304165824 10.0
+vertex -0.993936292248649 -2.51039651189827 1.0
+vertex -1.14960408722571 -2.44303304165824 1.0
+endloop
+endfacet
+facet normal 0.368124552684686 0.929776485888248 1.71565240381806e-019
+outer loop
+vertex -0.993936292248649 -2.51039651189827 1.0
+vertex -1.14960408722571 -2.44303304165824 10.0
+vertex -0.993936292248649 -2.51039651189827 10.0
+endloop
+endfacet
+facet normal 0.368124552684686 0.929776485888248 1.71565240381806e-019
+outer loop
+vertex -0.993936292248649 -2.51039651189827 10.0
+vertex -0.834345884812377 -2.56785259399691 1.0
+vertex -0.993936292248649 -2.51039651189827 1.0
+endloop
+endfacet
+facet normal 0.309016994374955 0.951056516295151 -1.20522297362577e-019
+outer loop
+vertex -0.834345884812377 -2.56785259399691 1.0
+vertex -0.993936292248649 -2.51039651189827 10.0
+vertex -0.834345884812377 -2.56785259399691 10.0
+endloop
+endfacet
+facet normal 0.309016994374955 0.951056516295151 -1.20522297362577e-019
+outer loop
+vertex -0.834345884812377 -2.56785259399691 10.0
+vertex -0.671462695345129 -2.6151745350473 1.0
+vertex -0.834345884812377 -2.56785259399691 1.0
+endloop
+endfacet
+facet normal 0.248689887164862 0.968583161128629 -1.20522297362579e-019
+outer loop
+vertex -0.671462695345129 -2.6151745350473 1.0
+vertex -0.834345884812377 -2.56785259399691 10.0
+vertex -0.671462695345129 -2.6151745350473 10.0
+endloop
+endfacet
+facet normal 0.248689887164862 0.968583161128629 -1.20522297362579e-019
+outer loop
+vertex -0.671462695345129 -2.6151745350473 10.0
+vertex -0.505929549381478 -2.65217557696746 1.0
+vertex -0.671462695345129 -2.6151745350473 1.0
+endloop
+endfacet
+facet normal 0.187381314585732 0.982287250728687 6.75786457174172e-020
+outer loop
+vertex -0.505929549381478 -2.65217557696746 1.0
+vertex -0.671462695345129 -2.6151745350473 10.0
+vertex -0.505929549381478 -2.65217557696746 10.0
+endloop
+endfacet
+facet normal 0.187381314585732 0.982287250728687 6.75786457174172e-020
+outer loop
+vertex -0.505929549381478 -2.65217557696746 10.0
+vertex -0.338399730623645 -2.67870969354909 1.0
+vertex -0.505929549381478 -2.65217557696746 1.0
+endloop
+endfacet
+facet normal 0.125333233564313 0.992114701314477 6.75786457174172e-020
+outer loop
+vertex -0.338399730623645 -2.67870969354909 1.0
+vertex -0.505929549381478 -2.65217557696746 10.0
+vertex -0.338399730623645 -2.67870969354909 10.0
+endloop
+endfacet
+facet normal 0.125333233564313 0.992114701314477 6.75786457174172e-020
+outer loop
+vertex -0.338399730623645 -2.67870969354909 10.0
+vertex -0.16953440272917 -2.69467216675633 1.0
+vertex -0.338399730623645 -2.67870969354909 1.0
+endloop
+endfacet
+facet normal 0.0627905195293228 0.998026728428271 -9.02703773825803e-036
+outer loop
+vertex -0.16953440272917 -2.69467216675633 1.0
+vertex -0.338399730623645 -2.67870969354909 10.0
+vertex -0.16953440272917 -2.69467216675633 10.0
+endloop
+endfacet
+facet normal 0.0627905195293228 0.998026728428271 -9.02703773825803e-036
+outer loop
+vertex -0.16953440272917 -2.69467216675633 10.0
+vertex -2.51373574733371e-014 -2.7 1.0
+vertex -0.16953440272917 -2.69467216675633 1.0
+endloop
+endfacet
+facet normal 9.34970160867018e-015 1.0 1.53700428844092e-033
+outer loop
+vertex -2.51373574733371e-014 -2.7 1.0
+vertex -0.16953440272917 -2.69467216675633 10.0
+vertex -2.51373574733371e-014 -2.7 10.0
+endloop
+endfacet
+facet normal 9.34970160867018e-015 1.0 1.53700428844092e-033
+outer loop
+vertex -2.51373574733371e-014 -2.7 10.0
+vertex 0.16953440272912 -2.69467216675634 1.0
+vertex -2.51373574733371e-014 -2.7 1.0
+endloop
+endfacet
+facet normal -0.0627905195293041 0.998026728428272 9.06693908840414e-036
+outer loop
+vertex 0.16953440272912 -2.69467216675634 1.0
+vertex -2.51373574733371e-014 -2.7 10.0
+vertex 0.16953440272912 -2.69467216675634 10.0
+endloop
+endfacet
+facet normal -0.0627905195293041 0.998026728428272 9.06693908840414e-036
+outer loop
+vertex 0.16953440272912 -2.69467216675634 10.0
+vertex 0.338399730623595 -2.67870969354909 1.0
+vertex 0.16953440272912 -2.69467216675634 1.0
+endloop
+endfacet
+facet normal -0.125333233564295 0.992114701314479 1.79269138141892e-035
+outer loop
+vertex 0.338399730623595 -2.67870969354909 1.0
+vertex 0.16953440272912 -2.69467216675634 10.0
+vertex 0.338399730623595 -2.67870969354909 10.0
+endloop
+endfacet
+facet normal -0.125333233564295 0.992114701314479 1.79269138141892e-035
+outer loop
+vertex 0.338399730623595 -2.67870969354909 10.0
+vertex 0.505929549381429 -2.65217557696746 1.0
+vertex 0.338399730623595 -2.67870969354909 1.0
+endloop
+endfacet
+facet normal -0.187381314585714 0.982287250728691 9.42364255996492e-020
+outer loop
+vertex 0.505929549381429 -2.65217557696746 1.0
+vertex 0.338399730623595 -2.67870969354909 10.0
+vertex 0.505929549381429 -2.65217557696746 10.0
+endloop
+endfacet
+facet normal -0.187381314585714 0.982287250728691 9.42364255996492e-020
+outer loop
+vertex 0.505929549381429 -2.65217557696746 10.0
+vertex 0.67146269534508 -2.61517453504731 1.0
+vertex 0.505929549381429 -2.65217557696746 1.0
+endloop
+endfacet
+facet normal -0.248689887164845 0.968583161128634 2.14758722962222e-019
+outer loop
+vertex 0.67146269534508 -2.61517453504731 1.0
+vertex 0.505929549381429 -2.65217557696746 10.0
+vertex 0.67146269534508 -2.61517453504731 10.0
+endloop
+endfacet
+facet normal -0.248689887164845 0.968583161128634 2.14758722962222e-019
+outer loop
+vertex 0.67146269534508 -2.61517453504731 10.0
+vertex 0.83434588481233 -2.56785259399692 1.0
+vertex 0.67146269534508 -2.61517453504731 1.0
+endloop
+endfacet
+facet normal -0.309016994374937 0.951056516295157 1.20522297362576e-019
+outer loop
+vertex 0.83434588481233 -2.56785259399692 1.0
+vertex 0.67146269534508 -2.61517453504731 10.0
+vertex 0.83434588481233 -2.56785259399692 10.0
+endloop
+endfacet
+facet normal -0.309016994374937 0.951056516295157 1.20522297362576e-019
+outer loop
+vertex 0.83434588481233 -2.56785259399692 10.0
+vertex 0.993936292248602 -2.51039651189829 1.0
+vertex 0.83434588481233 -2.56785259399692 1.0
+endloop
+endfacet
+facet normal -0.368124552684666 0.929776485888256 2.95431593912613e-034
+outer loop
+vertex 0.993936292248602 -2.51039651189829 1.0
+vertex 0.83434588481233 -2.56785259399692 10.0
+vertex 0.993936292248602 -2.51039651189829 10.0
+endloop
+endfacet
+facet normal -0.368124552684666 0.929776485888256 2.95431593912613e-034
+outer loop
+vertex 0.993936292248602 -2.51039651189829 10.0
+vertex 1.14960408722567 -2.44303304165827 1.0
+vertex 0.993936292248602 -2.51039651189829 1.0
+endloop
+endfacet
+facet normal -0.425779291565062 0.904827052466024 -1.06014199743234e-033
+outer loop
+vertex 1.14960408722567 -2.44303304165827 1.0
+vertex 0.993936292248602 -2.51039651189829 10.0
+vertex 1.14960408722567 -2.44303304165827 10.0
+endloop
+endfacet
+facet normal -0.425779291565062 0.904827052466024 -1.06014199743234e-033
+outer loop
+vertex 1.14960408722567 -2.44303304165827 10.0
+vertex 1.3007349200746 -2.36602803611845 1.0
+vertex 1.14960408722567 -2.44303304165827 1.0
+endloop
+endfacet
+facet normal -0.481753674101705 0.876306680043869 1.66940328247772e-033
+outer loop
+vertex 1.3007349200746 -2.36602803611845 1.0
+vertex 1.14960408722567 -2.44303304165827 10.0
+vertex 1.3007349200746 -2.36602803611845 10.0
+endloop
+endfacet
+facet normal -0.481753674101705 0.876306680043869 1.66940328247772e-033
+outer loop
+vertex 1.3007349200746 -2.36602803611845 10.0
+vertex 1.44673234644326 -2.27968539885546 1.0
+vertex 1.3007349200746 -2.36602803611845 1.0
+endloop
+endfacet
+facet normal -0.535826794978987 0.844327925502021 2.59038340481693e-033
+outer loop
+vertex 1.44673234644326 -2.27968539885546 1.0
+vertex 1.3007349200746 -2.36602803611845 10.0
+vertex 1.44673234644326 -2.27968539885546 10.0
+endloop
+endfacet
+facet normal -0.535826794978987 0.844327925502021 2.59038340481693e-033
+outer loop
+vertex 1.44673234644326 -2.27968539885546 10.0
+vertex 1.58702018118965 -2.18434588481238 1.0
+vertex 1.44673234644326 -2.27968539885546 1.0
+endloop
+endfacet
+facet normal -0.587785252292463 0.809016994374955 1.26936076837957e-033
+outer loop
+vertex 1.58702018118965 -2.18434588481238 1.0
+vertex 1.44673234644326 -2.27968539885546 10.0
+vertex 1.58702018118965 -2.18434588481238 10.0
+endloop
+endfacet
+facet normal -0.587785252292463 0.809016994374955 1.26936076837957e-033
+outer loop
+vertex 1.58702018118965 -2.18434588481238 10.0
+vertex 1.72104477232143 -2.08038575549465 1.0
+vertex 1.58702018118965 -2.18434588481238 1.0
+endloop
+endfacet
+facet normal -0.637423989748679 0.770513242775798 0.0
+outer loop
+vertex 1.72104477232143 -2.08038575549465 1.0
+vertex 1.58702018118965 -2.18434588481238 10.0
+vertex 1.72104477232143 -2.08038575549465 10.0
+endloop
+endfacet
+facet normal -0.637423989748679 0.770513242775798 0.0
+outer loop
+vertex 1.72104477232143 -2.08038575549465 10.0
+vertex 1.84827718600743 -1.96821529403784 1.0
+vertex 1.72104477232143 -2.08038575549465 1.0
+endloop
+endfacet
+facet normal -0.684547105928678 0.728968627421421 -1.52732707072888e-019
+outer loop
+vertex 1.84827718600743 -1.96821529403784 1.0
+vertex 1.72104477232143 -2.08038575549465 10.0
+vertex 1.84827718600743 -1.96821529403784 10.0
+endloop
+endfacet
+facet normal -0.684547105928678 0.728968627421421 -1.52732707072888e-019
+outer loop
+vertex 1.84827718600743 -1.96821529403784 10.0
+vertex 1.96821529403779 -1.84827718600749 1.0
+vertex 1.84827718600743 -1.96821529403784 1.0
+endloop
+endfacet
+facet normal -0.728968627421402 0.684547105928698 -1.52732707072889e-019
+outer loop
+vertex 1.96821529403779 -1.84827718600749 1.0
+vertex 1.84827718600743 -1.96821529403784 10.0
+vertex 1.96821529403779 -1.84827718600749 10.0
+endloop
+endfacet
+facet normal -0.77051324277578 0.637423989748701 -1.0149474714021e-033
+outer loop
+vertex 2.08038575549461 -1.72104477232149 10.0
+vertex 1.96821529403779 -1.84827718600749 1.0
+vertex 1.96821529403779 -1.84827718600749 10.0
+endloop
+endfacet
+facet normal -0.728968627421402 0.684547105928698 -1.52732707072889e-019
+outer loop
+vertex 1.96821529403779 -1.84827718600749 1.0
+vertex 2.08038575549461 -1.72104477232149 10.0
+vertex 2.08038575549461 -1.72104477232149 1.0
+endloop
+endfacet
+facet normal -0.809016994374938 0.587785252292486 8.62656687384513e-034
+outer loop
+vertex 2.18434588481233 -1.58702018118971 10.0
+vertex 2.08038575549461 -1.72104477232149 1.0
+vertex 2.08038575549461 -1.72104477232149 10.0
+endloop
+endfacet
+facet normal -0.77051324277578 0.637423989748701 -1.0149474714021e-033
+outer loop
+vertex 2.08038575549461 -1.72104477232149 1.0
+vertex 2.18434588481233 -1.58702018118971 10.0
+vertex 2.18434588481233 -1.58702018118971 1.0
+endloop
+endfacet
+facet normal -0.844327925502007 0.535826794979009 2.18367932382186e-033
+outer loop
+vertex 2.27968539885542 -1.44673234644333 10.0
+vertex 2.18434588481233 -1.58702018118971 1.0
+vertex 2.18434588481233 -1.58702018118971 10.0
+endloop
+endfacet
+facet normal -0.809016994374938 0.587785252292486 8.62656687384513e-034
+outer loop
+vertex 2.18434588481233 -1.58702018118971 1.0
+vertex 2.27968539885542 -1.44673234644333 10.0
+vertex 2.27968539885542 -1.44673234644333 1.0
+endloop
+endfacet
+facet normal -0.876306680043857 0.481753674101727 3.01932250810756e-034
+outer loop
+vertex 2.36602803611841 -1.30073492007467 10.0
+vertex 2.27968539885542 -1.44673234644333 1.0
+vertex 2.27968539885542 -1.44673234644333 10.0
+endloop
+endfacet
+facet normal -0.844327925502007 0.535826794979009 2.18367932382186e-033
+outer loop
+vertex 2.27968539885542 -1.44673234644333 1.0
+vertex 2.36602803611841 -1.30073492007467 10.0
+vertex 2.36602803611841 -1.30073492007467 1.0
+endloop
+endfacet
+facet normal -0.904827052466013 0.425779291565087 -1.32385147378216e-033
+outer loop
+vertex 2.44303304165823 -1.14960408722573 10.0
+vertex 2.36602803611841 -1.30073492007467 1.0
+vertex 2.36602803611841 -1.30073492007467 10.0
+endloop
+endfacet
+facet normal -0.876306680043857 0.481753674101727 3.01932250810756e-034
+outer loop
+vertex 2.36602803611841 -1.30073492007467 1.0
+vertex 2.44303304165823 -1.14960408722573 10.0
+vertex 2.44303304165823 -1.14960408722573 1.0
+endloop
+endfacet
+facet normal -0.929776485888245 0.368124552684694 -2.00871532554089e-033
+outer loop
+vertex 2.51039651189826 -0.993936292248671 10.0
+vertex 2.44303304165823 -1.14960408722573 1.0
+vertex 2.44303304165823 -1.14960408722573 10.0
+endloop
+endfacet
+facet normal -0.904827052466013 0.425779291565087 -1.32385147378216e-033
+outer loop
+vertex 2.44303304165823 -1.14960408722573 1.0
+vertex 2.51039651189826 -0.993936292248671 10.0
+vertex 2.51039651189826 -0.993936292248671 1.0
+endloop
+endfacet
+facet normal -0.951056516295148 0.309016994374963 -2.30144830375512e-034
+outer loop
+vertex 2.5678525939969 -0.8343458848124 10.0
+vertex 2.51039651189826 -0.993936292248671 1.0
+vertex 2.51039651189826 -0.993936292248671 10.0
+endloop
+endfacet
+facet normal -0.929776485888245 0.368124552684694 -2.00871532554089e-033
+outer loop
+vertex 2.51039651189826 -0.993936292248671 1.0
+vertex 2.5678525939969 -0.8343458848124 10.0
+vertex 2.5678525939969 -0.8343458848124 1.0
+endloop
+endfacet
+facet normal -0.968583161128627 0.248689887164871 9.42364255996624e-020
+outer loop
+vertex 2.61517453504729 -0.671462695345152 10.0
+vertex 2.5678525939969 -0.8343458848124 1.0
+vertex 2.5678525939969 -0.8343458848124 10.0
+endloop
+endfacet
+facet normal -0.951056516295148 0.309016994374963 -2.30144830375512e-034
+outer loop
+vertex 2.5678525939969 -0.8343458848124 1.0
+vertex 2.61517453504729 -0.671462695345152 10.0
+vertex 2.61517453504729 -0.671462695345152 1.0
+endloop
+endfacet
+facet normal -0.982287250728686 0.187381314585741 9.4236425599661e-020
+outer loop
+vertex 2.65217557696745 -0.505929549381502 10.0
+vertex 2.61517453504729 -0.671462695345152 1.0
+vertex 2.61517453504729 -0.671462695345152 10.0
+endloop
+endfacet
+facet normal -0.968583161128627 0.248689887164871 9.42364255996624e-020
+outer loop
+vertex 2.61517453504729 -0.671462695345152 1.0
+vertex 2.65217557696745 -0.505929549381502 10.0
+vertex 2.65217557696745 -0.505929549381502 1.0
+endloop
+endfacet
+facet normal -0.992114701314476 0.125333233564322 2.09839096411279e-035
+outer loop
+vertex 2.67870969354908 -0.338399730623669 10.0
+vertex 2.65217557696745 -0.505929549381502 1.0
+vertex 2.65217557696745 -0.505929549381502 10.0
+endloop
+endfacet
+facet normal -0.982287250728686 0.187381314585741 9.4236425599661e-020
+outer loop
+vertex 2.65217557696745 -0.505929549381502 1.0
+vertex 2.67870969354908 -0.338399730623669 10.0
+vertex 2.67870969354908 -0.338399730623669 1.0
+endloop
+endfacet
+facet normal -0.998026728428271 0.0627905195293288 -9.02703773825883e-036
+outer loop
+vertex 2.69467216675633 -0.169534402729194 10.0
+vertex 2.67870969354908 -0.338399730623669 1.0
+vertex 2.67870969354908 -0.338399730623669 10.0
+endloop
+endfacet
+facet normal -0.992114701314476 0.125333233564322 2.09839096411279e-035
+outer loop
+vertex 2.67870969354908 -0.338399730623669 1.0
+vertex 2.69467216675633 -0.169534402729194 10.0
+vertex 2.69467216675633 -0.169534402729194 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.69467216675633 -0.16953440272913 1.0
+vertex -2.69467216675633 0.169534402729163 1.0
+vertex -2.7 1.65893340731138e-014 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.69467216675633 0.169534402729163 1.0
+vertex -2.69467216675633 -0.16953440272913 1.0
+vertex -2.67870969354909 -0.338399730623606 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.69467216675633 0.169534402729163 1.0
+vertex -2.67870969354909 -0.338399730623606 1.0
+vertex -2.67870969354909 0.338399730623638 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.67870969354909 0.338399730623638 1.0
+vertex -2.67870969354909 -0.338399730623606 1.0
+vertex -2.65217557696746 -0.505929549381441 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.67870969354909 0.338399730623638 1.0
+vertex -2.65217557696746 -0.505929549381441 1.0
+vertex -2.65217557696746 0.505929549381474 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.65217557696746 0.505929549381474 1.0
+vertex -2.65217557696746 -0.505929549381441 1.0
+vertex -2.61517453504731 -0.671462695345093 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.65217557696746 0.505929549381474 1.0
+vertex -2.61517453504731 -0.671462695345093 1.0
+vertex -2.6151745350473 0.671462695345125 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.6151745350473 0.671462695345125 1.0
+vertex -2.61517453504731 -0.671462695345093 1.0
+vertex -2.56785259399692 -0.834345884812343 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.6151745350473 0.671462695345125 1.0
+vertex -2.56785259399692 -0.834345884812343 1.0
+vertex -2.56785259399691 0.834345884812375 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.56785259399691 0.834345884812375 1.0
+vertex -2.56785259399692 -0.834345884812343 1.0
+vertex -2.51039651189828 -0.993936292248617 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.56785259399691 0.834345884812375 1.0
+vertex -2.51039651189828 -0.993936292248617 1.0
+vertex -2.51039651189827 0.993936292248647 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.51039651189827 0.993936292248647 1.0
+vertex -2.51039651189828 -0.993936292248617 1.0
+vertex -2.44303304165826 -1.14960408722568 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.51039651189827 0.993936292248647 1.0
+vertex -2.44303304165826 -1.14960408722568 1.0
+vertex -2.44303304165824 1.14960408722571 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.44303304165824 1.14960408722571 1.0
+vertex -2.44303304165826 -1.14960408722568 1.0
+vertex -2.36602803611844 -1.30073492007462 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.44303304165824 1.14960408722571 1.0
+vertex -2.36602803611844 -1.30073492007462 1.0
+vertex -2.36602803611842 1.30073492007465 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.36602803611842 1.30073492007465 1.0
+vertex -2.36602803611844 -1.30073492007462 1.0
+vertex -2.27968539885545 -1.44673234644328 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.36602803611842 1.30073492007465 1.0
+vertex -2.27968539885545 -1.44673234644328 1.0
+vertex -2.27968539885543 1.44673234644331 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.27968539885543 1.44673234644331 1.0
+vertex -2.27968539885545 -1.44673234644328 1.0
+vertex -2.18434588481237 -1.58702018118967 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.27968539885543 1.44673234644331 1.0
+vertex -2.18434588481237 -1.58702018118967 1.0
+vertex -2.18434588481235 1.58702018118969 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.18434588481235 1.58702018118969 1.0
+vertex -2.18434588481237 -1.58702018118967 1.0
+vertex -2.08038575549464 -1.72104477232145 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.18434588481235 1.58702018118969 1.0
+vertex -2.08038575549464 -1.72104477232145 1.0
+vertex -2.08038575549462 1.72104477232148 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.08038575549462 1.72104477232148 1.0
+vertex -2.08038575549464 -1.72104477232145 1.0
+vertex -1.96821529403782 -1.84827718600745 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -2.08038575549462 1.72104477232148 1.0
+vertex -1.96821529403782 -1.84827718600745 1.0
+vertex -1.9682152940378 1.84827718600747 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -1.9682152940378 1.84827718600747 1.0
+vertex -1.96821529403782 -1.84827718600745 1.0
+vertex -1.84827718600747 -1.9682152940378 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -1.9682152940378 1.84827718600747 1.0
+vertex -1.84827718600747 -1.9682152940378 1.0
+vertex -1.84827718600745 1.96821529403782 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -1.84827718600745 1.96821529403782 1.0
+vertex -1.84827718600747 -1.9682152940378 1.0
+vertex -1.72104477232147 -2.08038575549462 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -1.84827718600745 1.96821529403782 1.0
+vertex -1.72104477232147 -2.08038575549462 1.0
+vertex -1.72104477232145 2.08038575549464 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -1.72104477232145 2.08038575549464 1.0
+vertex -1.72104477232147 -2.08038575549462 1.0
+vertex -1.58702018118969 -2.18434588481235 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -1.72104477232145 2.08038575549464 1.0
+vertex -1.58702018118969 -2.18434588481235 1.0
+vertex -1.58702018118966 2.18434588481237 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -1.58702018118966 2.18434588481237 1.0
+vertex -1.58702018118969 -2.18434588481235 1.0
+vertex -1.4467323464433 -2.27968539885543 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -1.58702018118966 2.18434588481237 1.0
+vertex -1.4467323464433 -2.27968539885543 1.0
+vertex -1.44673234644327 2.27968539885545 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -1.44673234644327 2.27968539885545 1.0
+vertex -1.4467323464433 -2.27968539885543 1.0
+vertex -1.30073492007465 -2.36602803611842 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -1.44673234644327 2.27968539885545 1.0
+vertex -1.30073492007465 -2.36602803611842 1.0
+vertex -1.30073492007461 2.36602803611844 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -1.30073492007461 2.36602803611844 1.0
+vertex -1.30073492007465 -2.36602803611842 1.0
+vertex -1.14960408722571 -2.44303304165824 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -1.30073492007461 2.36602803611844 1.0
+vertex -1.14960408722571 -2.44303304165824 1.0
+vertex -1.14960408722568 2.44303304165826 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -1.14960408722568 2.44303304165826 1.0
+vertex -1.14960408722571 -2.44303304165824 1.0
+vertex -0.993936292248649 -2.51039651189827 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -1.14960408722568 2.44303304165826 1.0
+vertex -0.993936292248649 -2.51039651189827 1.0
+vertex -0.993936292248611 2.51039651189829 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.993936292248611 2.51039651189829 1.0
+vertex -0.993936292248649 -2.51039651189827 1.0
+vertex -0.834345884812377 -2.56785259399691 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.993936292248611 2.51039651189829 1.0
+vertex -0.834345884812377 -2.56785259399691 1.0
+vertex -0.834345884812339 2.56785259399692 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.834345884812339 2.56785259399692 1.0
+vertex -0.834345884812377 -2.56785259399691 1.0
+vertex -0.671462695345129 -2.6151745350473 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.834345884812339 2.56785259399692 1.0
+vertex -0.671462695345129 -2.6151745350473 1.0
+vertex -0.671462695345088 2.61517453504731 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.671462695345088 2.61517453504731 1.0
+vertex -0.671462695345129 -2.6151745350473 1.0
+vertex -0.6 -1.38795225312904e-015 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.6 -1.38795225312904e-015 1.0
+vertex -0.671462695345129 -2.6151745350473 1.0
+vertex -0.598816037056963 -0.0376743117175894 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.598816037056963 -0.0376743117175894 1.0
+vertex -0.671462695345129 -2.6151745350473 1.0
+vertex -0.505929549381478 -2.65217557696746 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.598816037056963 -0.0376743117175894 1.0
+vertex -0.505929549381478 -2.65217557696746 1.0
+vertex -0.595268820788686 -0.075199940138584 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.595268820788686 -0.075199940138584 1.0
+vertex -0.505929549381478 -2.65217557696746 1.0
+vertex -0.589372350437213 -0.112428788751436 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.589372350437213 -0.112428788751436 1.0
+vertex -0.505929549381478 -2.65217557696746 1.0
+vertex -0.581149896677178 -0.149213932298914 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.581149896677178 -0.149213932298914 1.0
+vertex -0.505929549381478 -2.65217557696746 1.0
+vertex -0.570633909777092 -0.18541019662497 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.570633909777092 -0.18541019662497 1.0
+vertex -0.505929549381478 -2.65217557696746 1.0
+vertex -0.55786589153295 -0.220874731610808 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.55786589153295 -0.220874731610808 1.0
+vertex -0.505929549381478 -2.65217557696746 1.0
+vertex -0.542896231479611 -0.255467574939045 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.542896231479611 -0.255467574939045 1.0
+vertex -0.505929549381478 -2.65217557696746 1.0
+vertex -0.525784008026317 -0.289052204461031 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.525784008026317 -0.289052204461031 1.0
+vertex -0.505929549381478 -2.65217557696746 1.0
+vertex -0.506596755301208 -0.321496076987399 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.506596755301208 -0.321496076987399 1.0
+vertex -0.505929549381478 -2.65217557696746 1.0
+vertex -0.485410196624967 -0.352671151375485 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.485410196624967 -0.352671151375485 1.0
+vertex -0.505929549381478 -2.65217557696746 1.0
+vertex -0.338399730623645 -2.67870969354909 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.485410196624967 -0.352671151375485 1.0
+vertex -0.338399730623645 -2.67870969354909 1.0
+vertex -0.462307945665472 -0.382454393849215 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.462307945665472 -0.382454393849215 1.0
+vertex -0.338399730623645 -2.67870969354909 1.0
+vertex -0.437381176452845 -0.410728263557215 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.437381176452845 -0.410728263557215 1.0
+vertex -0.338399730623645 -2.67870969354909 1.0
+vertex -0.410728263557212 -0.437381176452848 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.410728263557212 -0.437381176452848 1.0
+vertex -0.338399730623645 -2.67870969354909 1.0
+vertex -0.382454393849212 -0.462307945665475 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.382454393849212 -0.462307945665475 1.0
+vertex -0.338399730623645 -2.67870969354909 1.0
+vertex -0.352671151375482 -0.48541019662497 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.352671151375482 -0.48541019662497 1.0
+vertex -0.338399730623645 -2.67870969354909 1.0
+vertex -0.321496076987396 -0.50659675530121 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.321496076987396 -0.50659675530121 1.0
+vertex -0.338399730623645 -2.67870969354909 1.0
+vertex -0.16953440272917 -2.69467216675633 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.321496076987396 -0.50659675530121 1.0
+vertex -0.16953440272917 -2.69467216675633 1.0
+vertex -0.289052204461027 -0.525784008026319 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.289052204461027 -0.525784008026319 1.0
+vertex -0.16953440272917 -2.69467216675633 1.0
+vertex -0.255467574939042 -0.542896231479613 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.255467574939042 -0.542896231479613 1.0
+vertex -0.16953440272917 -2.69467216675633 1.0
+vertex -0.220874731610805 -0.557865891532951 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.220874731610805 -0.557865891532951 1.0
+vertex -0.16953440272917 -2.69467216675633 1.0
+vertex -0.185410196624967 -0.570633909777093 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.185410196624967 -0.570633909777093 1.0
+vertex -0.16953440272917 -2.69467216675633 1.0
+vertex -0.149213932298911 -0.581149896677179 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.149213932298911 -0.581149896677179 1.0
+vertex -0.16953440272917 -2.69467216675633 1.0
+vertex -2.51373574733371e-014 -2.7 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.149213932298911 -0.581149896677179 1.0
+vertex -2.51373574733371e-014 -2.7 1.0
+vertex -0.112428788751434 -0.589372350437213 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.112428788751434 -0.589372350437213 1.0
+vertex -2.51373574733371e-014 -2.7 1.0
+vertex -0.0751999401385816 -0.595268820788687 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.0751999401385816 -0.595268820788687 1.0
+vertex -2.51373574733371e-014 -2.7 1.0
+vertex -0.0376743117175873 -0.598816037056963 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.0376743117175873 -0.598816037056963 1.0
+vertex -2.51373574733371e-014 -2.7 1.0
+vertex 5.28743715477731e-016 -0.6 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 5.28743715477731e-016 -0.6 1.0
+vertex -2.51373574733371e-014 -2.7 1.0
+vertex 0.16953440272912 -2.69467216675634 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 5.28743715477731e-016 -0.6 1.0
+vertex 0.16953440272912 -2.69467216675634 1.0
+vertex 0.0376743117175883 -0.598816037056963 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.0376743117175883 -0.598816037056963 1.0
+vertex 0.16953440272912 -2.69467216675634 1.0
+vertex 0.0751999401385826 -0.595268820788687 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.0751999401385826 -0.595268820788687 1.0
+vertex 0.16953440272912 -2.69467216675634 1.0
+vertex 0.112428788751435 -0.589372350437213 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.112428788751435 -0.589372350437213 1.0
+vertex 0.16953440272912 -2.69467216675634 1.0
+vertex 0.149213932298913 -0.581149896677179 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.149213932298913 -0.581149896677179 1.0
+vertex 0.16953440272912 -2.69467216675634 1.0
+vertex 0.185410196624968 -0.570633909777092 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.185410196624968 -0.570633909777092 1.0
+vertex 0.16953440272912 -2.69467216675634 1.0
+vertex 0.338399730623595 -2.67870969354909 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.185410196624968 -0.570633909777092 1.0
+vertex 0.338399730623595 -2.67870969354909 1.0
+vertex 0.220874731610806 -0.557865891532951 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.220874731610806 -0.557865891532951 1.0
+vertex 0.338399730623595 -2.67870969354909 1.0
+vertex 0.255467574939043 -0.542896231479612 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.255467574939043 -0.542896231479612 1.0
+vertex 0.338399730623595 -2.67870969354909 1.0
+vertex 0.289052204461028 -0.525784008026319 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.289052204461028 -0.525784008026319 1.0
+vertex 0.338399730623595 -2.67870969354909 1.0
+vertex 0.321496076987397 -0.50659675530121 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.321496076987397 -0.50659675530121 1.0
+vertex 0.338399730623595 -2.67870969354909 1.0
+vertex 0.352671151375483 -0.485410196624969 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.352671151375483 -0.485410196624969 1.0
+vertex 0.338399730623595 -2.67870969354909 1.0
+vertex 0.505929549381429 -2.65217557696746 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.352671151375483 -0.485410196624969 1.0
+vertex 0.505929549381429 -2.65217557696746 1.0
+vertex 0.382454393849212 -0.462307945665475 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.382454393849212 -0.462307945665475 1.0
+vertex 0.505929549381429 -2.65217557696746 1.0
+vertex 0.410728263557212 -0.437381176452848 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.410728263557212 -0.437381176452848 1.0
+vertex 0.505929549381429 -2.65217557696746 1.0
+vertex 0.437381176452845 -0.410728263557215 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.437381176452845 -0.410728263557215 1.0
+vertex 0.505929549381429 -2.65217557696746 1.0
+vertex 0.462307945665472 -0.382454393849216 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.462307945665472 -0.382454393849216 1.0
+vertex 0.505929549381429 -2.65217557696746 1.0
+vertex 0.485410196624967 -0.352671151375486 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.485410196624967 -0.352671151375486 1.0
+vertex 0.505929549381429 -2.65217557696746 1.0
+vertex 0.506596755301207 -0.3214960769874 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.506596755301207 -0.3214960769874 1.0
+vertex 0.505929549381429 -2.65217557696746 1.0
+vertex 0.67146269534508 -2.61517453504731 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.506596755301207 -0.3214960769874 1.0
+vertex 0.67146269534508 -2.61517453504731 1.0
+vertex 0.525784008026317 -0.289052204461032 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.525784008026317 -0.289052204461032 1.0
+vertex 0.67146269534508 -2.61517453504731 1.0
+vertex 0.54289623147961 -0.255467574939047 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.54289623147961 -0.255467574939047 1.0
+vertex 0.67146269534508 -2.61517453504731 1.0
+vertex 0.55786589153295 -0.22087473161081 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.55786589153295 -0.22087473161081 1.0
+vertex 0.67146269534508 -2.61517453504731 1.0
+vertex 0.570633909777091 -0.185410196624972 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.570633909777091 -0.185410196624972 1.0
+vertex 0.67146269534508 -2.61517453504731 1.0
+vertex 0.581149896677178 -0.149213932298917 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.581149896677178 -0.149213932298917 1.0
+vertex 0.67146269534508 -2.61517453504731 1.0
+vertex 0.589372350437212 -0.112428788751439 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.589372350437212 -0.112428788751439 1.0
+vertex 0.67146269534508 -2.61517453504731 1.0
+vertex 0.595268820788686 -0.0751999401385869 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.595268820788686 -0.0751999401385869 1.0
+vertex 0.67146269534508 -2.61517453504731 1.0
+vertex 0.598816037056963 -0.0376743117175926 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.598816037056963 -0.0376743117175926 1.0
+vertex 0.67146269534508 -2.61517453504731 1.0
+vertex 0.6 -4.82478640373429e-015 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.671462695345088 2.61517453504731 1.0
+vertex -0.598816037056963 0.0376743117175867 1.0
+vertex -0.505929549381436 2.65217557696746 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.598816037056963 0.0376743117175867 1.0
+vertex -0.671462695345088 2.61517453504731 1.0
+vertex -0.6 -1.38795225312904e-015 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.505929549381436 2.65217557696746 1.0
+vertex -0.598816037056963 0.0376743117175867 1.0
+vertex -0.595268820788687 0.0751999401385813 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.505929549381436 2.65217557696746 1.0
+vertex -0.595268820788687 0.0751999401385813 1.0
+vertex -0.589372350437213 0.112428788751434 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.505929549381436 2.65217557696746 1.0
+vertex -0.589372350437213 0.112428788751434 1.0
+vertex -0.581149896677179 0.149213932298912 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.505929549381436 2.65217557696746 1.0
+vertex -0.581149896677179 0.149213932298912 1.0
+vertex -0.570633909777093 0.185410196624967 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.505929549381436 2.65217557696746 1.0
+vertex -0.570633909777093 0.185410196624967 1.0
+vertex -0.557865891532951 0.220874731610806 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.505929549381436 2.65217557696746 1.0
+vertex -0.557865891532951 0.220874731610806 1.0
+vertex -0.542896231479612 0.255467574939043 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.505929549381436 2.65217557696746 1.0
+vertex -0.542896231479612 0.255467574939043 1.0
+vertex -0.525784008026319 0.289052204461028 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.505929549381436 2.65217557696746 1.0
+vertex -0.525784008026319 0.289052204461028 1.0
+vertex -0.50659675530121 0.321496076987397 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.505929549381436 2.65217557696746 1.0
+vertex -0.50659675530121 0.321496076987397 1.0
+vertex -0.485410196624969 0.352671151375483 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.505929549381436 2.65217557696746 1.0
+vertex -0.485410196624969 0.352671151375483 1.0
+vertex -0.3383997306236 2.67870969354909 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.3383997306236 2.67870969354909 1.0
+vertex -0.485410196624969 0.352671151375483 1.0
+vertex -0.462307945665474 0.382454393849213 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.3383997306236 2.67870969354909 1.0
+vertex -0.462307945665474 0.382454393849213 1.0
+vertex -0.437381176452847 0.410728263557213 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.3383997306236 2.67870969354909 1.0
+vertex -0.437381176452847 0.410728263557213 1.0
+vertex -0.410728263557214 0.437381176452846 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.3383997306236 2.67870969354909 1.0
+vertex -0.410728263557214 0.437381176452846 1.0
+vertex -0.382454393849214 0.462307945665473 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.3383997306236 2.67870969354909 1.0
+vertex -0.382454393849214 0.462307945665473 1.0
+vertex -0.352671151375484 0.485410196624968 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.3383997306236 2.67870969354909 1.0
+vertex -0.352671151375484 0.485410196624968 1.0
+vertex -0.321496076987399 0.506596755301209 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.3383997306236 2.67870969354909 1.0
+vertex -0.321496076987399 0.506596755301209 1.0
+vertex -0.169534402729125 2.69467216675634 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.169534402729125 2.69467216675634 1.0
+vertex -0.321496076987399 0.506596755301209 1.0
+vertex -0.28905220446103 0.525784008026318 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.169534402729125 2.69467216675634 1.0
+vertex -0.28905220446103 0.525784008026318 1.0
+vertex -0.255467574939044 0.542896231479611 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.169534402729125 2.69467216675634 1.0
+vertex -0.255467574939044 0.542896231479611 1.0
+vertex -0.220874731610807 0.557865891532951 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.169534402729125 2.69467216675634 1.0
+vertex -0.220874731610807 0.557865891532951 1.0
+vertex -0.185410196624969 0.570633909777092 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.169534402729125 2.69467216675634 1.0
+vertex -0.185410196624969 0.570633909777092 1.0
+vertex -0.149213932298913 0.581149896677179 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex -0.169534402729125 2.69467216675634 1.0
+vertex -0.149213932298913 0.581149896677179 1.0
+vertex 2.18106782634564e-014 2.7 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.18106782634564e-014 2.7 1.0
+vertex -0.149213932298913 0.581149896677179 1.0
+vertex -0.112428788751435 0.589372350437213 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.18106782634564e-014 2.7 1.0
+vertex -0.112428788751435 0.589372350437213 1.0
+vertex -0.0751999401385829 0.595268820788687 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.18106782634564e-014 2.7 1.0
+vertex -0.0751999401385829 0.595268820788687 1.0
+vertex -0.0376743117175883 0.598816037056963 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.18106782634564e-014 2.7 1.0
+vertex -0.0376743117175883 0.598816037056963 1.0
+vertex -1.98278893304149e-016 0.6 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.18106782634564e-014 2.7 1.0
+vertex -1.98278893304149e-016 0.6 1.0
+vertex 0.0376743117175879 0.598816037056963 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.18106782634564e-014 2.7 1.0
+vertex 0.0376743117175879 0.598816037056963 1.0
+vertex 0.169534402729168 2.69467216675633 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.169534402729168 2.69467216675633 1.0
+vertex 0.0376743117175879 0.598816037056963 1.0
+vertex 0.0751999401385824 0.595268820788687 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.169534402729168 2.69467216675633 1.0
+vertex 0.0751999401385824 0.595268820788687 1.0
+vertex 0.112428788751435 0.589372350437213 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.169534402729168 2.69467216675633 1.0
+vertex 0.112428788751435 0.589372350437213 1.0
+vertex 0.149213932298913 0.581149896677179 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.169534402729168 2.69467216675633 1.0
+vertex 0.149213932298913 0.581149896677179 1.0
+vertex 0.185410196624968 0.570633909777092 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.169534402729168 2.69467216675633 1.0
+vertex 0.185410196624968 0.570633909777092 1.0
+vertex 0.338399730623644 2.67870969354909 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.338399730623644 2.67870969354909 1.0
+vertex 0.185410196624968 0.570633909777092 1.0
+vertex 0.220874731610807 0.557865891532951 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.338399730623644 2.67870969354909 1.0
+vertex 0.220874731610807 0.557865891532951 1.0
+vertex 0.255467574939044 0.542896231479612 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.338399730623644 2.67870969354909 1.0
+vertex 0.255467574939044 0.542896231479612 1.0
+vertex 0.289052204461029 0.525784008026318 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.338399730623644 2.67870969354909 1.0
+vertex 0.289052204461029 0.525784008026318 1.0
+vertex 0.321496076987398 0.506596755301209 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.338399730623644 2.67870969354909 1.0
+vertex 0.321496076987398 0.506596755301209 1.0
+vertex 0.352671151375484 0.485410196624968 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.338399730623644 2.67870969354909 1.0
+vertex 0.352671151375484 0.485410196624968 1.0
+vertex 0.505929549381479 2.65217557696746 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.505929549381479 2.65217557696746 1.0
+vertex 0.352671151375484 0.485410196624968 1.0
+vertex 0.382454393849214 0.462307945665474 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.505929549381479 2.65217557696746 1.0
+vertex 0.382454393849214 0.462307945665474 1.0
+vertex 0.410728263557213 0.437381176452847 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.505929549381479 2.65217557696746 1.0
+vertex 0.410728263557213 0.437381176452847 1.0
+vertex 0.437381176452847 0.410728263557213 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.505929549381479 2.65217557696746 1.0
+vertex 0.437381176452847 0.410728263557213 1.0
+vertex 0.462307945665474 0.382454393849214 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.505929549381479 2.65217557696746 1.0
+vertex 0.462307945665474 0.382454393849214 1.0
+vertex 0.485410196624968 0.352671151375484 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.505929549381479 2.65217557696746 1.0
+vertex 0.485410196624968 0.352671151375484 1.0
+vertex 0.506596755301209 0.321496076987398 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.505929549381479 2.65217557696746 1.0
+vertex 0.506596755301209 0.321496076987398 1.0
+vertex 0.67146269534513 2.6151745350473 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.67146269534513 2.6151745350473 1.0
+vertex 0.506596755301209 0.321496076987398 1.0
+vertex 0.525784008026318 0.289052204461029 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.67146269534513 2.6151745350473 1.0
+vertex 0.525784008026318 0.289052204461029 1.0
+vertex 0.542896231479612 0.255467574939044 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.67146269534513 2.6151745350473 1.0
+vertex 0.542896231479612 0.255467574939044 1.0
+vertex 0.557865891532951 0.220874731610807 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.67146269534513 2.6151745350473 1.0
+vertex 0.557865891532951 0.220874731610807 1.0
+vertex 0.570633909777092 0.185410196624968 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.67146269534513 2.6151745350473 1.0
+vertex 0.570633909777092 0.185410196624968 1.0
+vertex 0.581149896677179 0.149213932298913 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.67146269534513 2.6151745350473 1.0
+vertex 0.581149896677179 0.149213932298913 1.0
+vertex 0.589372350437214 0.112428788751429 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.67146269534513 2.6151745350473 1.0
+vertex 0.589372350437214 0.112428788751429 1.0
+vertex 0.595268820788687 0.0751999401385773 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.67146269534513 2.6151745350473 1.0
+vertex 0.595268820788687 0.0751999401385773 1.0
+vertex 0.598816037056963 0.037674311717583 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.67146269534513 2.6151745350473 1.0
+vertex 0.598816037056963 0.037674311717583 1.0
+vertex 0.6 -4.82478640373429e-015 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.67146269534513 2.6151745350473 1.0
+vertex 0.6 -4.82478640373429e-015 1.0
+vertex 0.67146269534508 -2.61517453504731 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.67146269534513 2.6151745350473 1.0
+vertex 0.67146269534508 -2.61517453504731 1.0
+vertex 0.83434588481233 -2.56785259399692 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.67146269534513 2.6151745350473 1.0
+vertex 0.83434588481233 -2.56785259399692 1.0
+vertex 0.83434588481238 2.56785259399691 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.83434588481238 2.56785259399691 1.0
+vertex 0.83434588481233 -2.56785259399692 1.0
+vertex 0.993936292248602 -2.51039651189829 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.83434588481238 2.56785259399691 1.0
+vertex 0.993936292248602 -2.51039651189829 1.0
+vertex 0.993936292248652 2.51039651189827 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.993936292248652 2.51039651189827 1.0
+vertex 0.993936292248602 -2.51039651189829 1.0
+vertex 1.14960408722567 -2.44303304165827 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 0.993936292248652 2.51039651189827 1.0
+vertex 1.14960408722567 -2.44303304165827 1.0
+vertex 1.14960408722572 2.44303304165824 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 1.14960408722572 2.44303304165824 1.0
+vertex 1.14960408722567 -2.44303304165827 1.0
+vertex 1.3007349200746 -2.36602803611845 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 1.14960408722572 2.44303304165824 1.0
+vertex 1.3007349200746 -2.36602803611845 1.0
+vertex 1.30073492007465 2.36602803611842 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 1.30073492007465 2.36602803611842 1.0
+vertex 1.3007349200746 -2.36602803611845 1.0
+vertex 1.44673234644326 -2.27968539885546 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 1.30073492007465 2.36602803611842 1.0
+vertex 1.44673234644326 -2.27968539885546 1.0
+vertex 1.44673234644331 2.27968539885543 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 1.44673234644331 2.27968539885543 1.0
+vertex 1.44673234644326 -2.27968539885546 1.0
+vertex 1.58702018118965 -2.18434588481238 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 1.44673234644331 2.27968539885543 1.0
+vertex 1.58702018118965 -2.18434588481238 1.0
+vertex 1.5870201811897 2.18434588481234 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 1.5870201811897 2.18434588481234 1.0
+vertex 1.58702018118965 -2.18434588481238 1.0
+vertex 1.72104477232143 -2.08038575549465 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 1.5870201811897 2.18434588481234 1.0
+vertex 1.72104477232143 -2.08038575549465 1.0
+vertex 1.72104477232148 2.08038575549462 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 1.72104477232148 2.08038575549462 1.0
+vertex 1.72104477232143 -2.08038575549465 1.0
+vertex 1.84827718600743 -1.96821529403784 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 1.72104477232148 2.08038575549462 1.0
+vertex 1.84827718600743 -1.96821529403784 1.0
+vertex 1.84827718600748 1.96821529403779 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 1.84827718600748 1.96821529403779 1.0
+vertex 1.84827718600743 -1.96821529403784 1.0
+vertex 1.96821529403779 -1.84827718600749 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 1.84827718600748 1.96821529403779 1.0
+vertex 1.96821529403779 -1.84827718600749 1.0
+vertex 1.96821529403783 1.84827718600744 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 1.96821529403783 1.84827718600744 1.0
+vertex 1.96821529403779 -1.84827718600749 1.0
+vertex 2.08038575549461 -1.72104477232149 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 1.96821529403783 1.84827718600744 1.0
+vertex 2.08038575549461 -1.72104477232149 1.0
+vertex 2.08038575549465 1.72104477232144 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.08038575549465 1.72104477232144 1.0
+vertex 2.08038575549461 -1.72104477232149 1.0
+vertex 2.18434588481233 -1.58702018118971 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.08038575549465 1.72104477232144 1.0
+vertex 2.18434588481233 -1.58702018118971 1.0
+vertex 2.18434588481237 1.58702018118966 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.18434588481237 1.58702018118966 1.0
+vertex 2.18434588481233 -1.58702018118971 1.0
+vertex 2.27968539885542 -1.44673234644333 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.18434588481237 1.58702018118966 1.0
+vertex 2.27968539885542 -1.44673234644333 1.0
+vertex 2.27968539885545 1.44673234644327 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.27968539885545 1.44673234644327 1.0
+vertex 2.27968539885542 -1.44673234644333 1.0
+vertex 2.36602803611841 -1.30073492007467 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.27968539885545 1.44673234644327 1.0
+vertex 2.36602803611841 -1.30073492007467 1.0
+vertex 2.36602803611844 1.30073492007461 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.36602803611844 1.30073492007461 1.0
+vertex 2.36602803611841 -1.30073492007467 1.0
+vertex 2.44303304165823 -1.14960408722573 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.36602803611844 1.30073492007461 1.0
+vertex 2.44303304165823 -1.14960408722573 1.0
+vertex 2.44303304165826 1.14960408722567 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.44303304165826 1.14960408722567 1.0
+vertex 2.44303304165823 -1.14960408722573 1.0
+vertex 2.51039651189826 -0.993936292248671 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.44303304165826 1.14960408722567 1.0
+vertex 2.51039651189826 -0.993936292248671 1.0
+vertex 2.51039651189829 0.993936292248608 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.51039651189829 0.993936292248608 1.0
+vertex 2.51039651189826 -0.993936292248671 1.0
+vertex 2.5678525939969 -0.8343458848124 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.51039651189829 0.993936292248608 1.0
+vertex 2.5678525939969 -0.8343458848124 1.0
+vertex 2.56785259399692 0.834345884812335 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.56785259399692 0.834345884812335 1.0
+vertex 2.5678525939969 -0.8343458848124 1.0
+vertex 2.61517453504729 -0.671462695345152 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.56785259399692 0.834345884812335 1.0
+vertex 2.61517453504729 -0.671462695345152 1.0
+vertex 2.61517453504731 0.671462695345085 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.61517453504731 0.671462695345085 1.0
+vertex 2.61517453504729 -0.671462695345152 1.0
+vertex 2.65217557696745 -0.505929549381502 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.61517453504731 0.671462695345085 1.0
+vertex 2.65217557696745 -0.505929549381502 1.0
+vertex 2.65217557696746 0.505929549381433 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.65217557696746 0.505929549381433 1.0
+vertex 2.65217557696745 -0.505929549381502 1.0
+vertex 2.67870969354908 -0.338399730623669 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.65217557696746 0.505929549381433 1.0
+vertex 2.67870969354908 -0.338399730623669 1.0
+vertex 2.67870969354909 0.338399730623598 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.67870969354909 0.338399730623598 1.0
+vertex 2.67870969354908 -0.338399730623669 1.0
+vertex 2.69467216675633 -0.169534402729194 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.67870969354909 0.338399730623598 1.0
+vertex 2.69467216675633 -0.169534402729194 1.0
+vertex 2.69467216675633 0.169534402729123 1.0
+endloop
+endfacet
+facet normal 8.55626265276101e-032 1.47838412717899e-031 1.0
+outer loop
+vertex 2.69467216675633 0.169534402729123 1.0
+vertex 2.69467216675633 -0.169534402729194 1.0
+vertex 2.7 -2.36833122557734e-014 1.0
+endloop
+endfacet
+facet normal -0.968583161128631 -0.248689887164854 1.70437020564222e-017
+outer loop
+vertex 0.581149896677179 0.149213932298913 1.0
+vertex 0.589372350437213 0.112428788751435 0.0
+vertex 0.589372350437214 0.112428788751429 1.0
+endloop
+endfacet
+facet normal -0.982287250728689 -0.187381314585721 -9.1371845238791e-018
+outer loop
+vertex 0.589372350437213 0.112428788751435 0.0
+vertex 0.581149896677179 0.149213932298913 1.0
+vertex 0.581149896677179 0.149213932298913 0.0
+endloop
+endfacet
+facet normal -0.968583161128631 -0.248689887164854 1.70437020564222e-017
+outer loop
+vertex 0.581149896677179 0.149213932298913 1.0
+vertex 0.570633909777092 0.185410196624968 0.0
+vertex 0.581149896677179 0.149213932298913 0.0
+endloop
+endfacet
+facet normal -0.951056516295154 -0.309016994374947 1.18281808139523e-016
+outer loop
+vertex 0.570633909777092 0.185410196624968 0.0
+vertex 0.581149896677179 0.149213932298913 1.0
+vertex 0.570633909777092 0.185410196624968 1.0
+endloop
+endfacet
+facet normal -0.951056516295154 -0.309016994374947 1.18281808139523e-016
+outer loop
+vertex 0.570633909777092 0.185410196624968 1.0
+vertex 0.557865891532951 0.220874731610807 0.0
+vertex 0.570633909777092 0.185410196624968 0.0
+endloop
+endfacet
+facet normal -0.929776485888251 -0.368124552684677 1.03002843507306e-016
+outer loop
+vertex 0.557865891532951 0.220874731610807 0.0
+vertex 0.570633909777092 0.185410196624968 1.0
+vertex 0.557865891532951 0.220874731610807 1.0
+endloop
+endfacet
+facet normal -0.929776485888251 -0.368124552684677 1.03002843507306e-016
+outer loop
+vertex 0.557865891532951 0.220874731610807 1.0
+vertex 0.542896231479612 0.255467574939043 0.0
+vertex 0.557865891532951 0.220874731610807 0.0
+endloop
+endfacet
+facet normal -0.904827052466019 -0.425779291565073 2.87570231380106e-017
+outer loop
+vertex 0.542896231479612 0.255467574939043 0.0
+vertex 0.557865891532951 0.220874731610807 1.0
+vertex 0.542896231479612 0.255467574939044 1.0
+endloop
+endfacet
+facet normal -0.904827052466019 -0.425779291565073 2.87570231380106e-017
+outer loop
+vertex 0.542896231479612 0.255467574939044 1.0
+vertex 0.525784008026318 0.289052204461029 0.0
+vertex 0.542896231479612 0.255467574939043 0.0
+endloop
+endfacet
+facet normal -0.876306680043863 -0.481753674101716 1.2105762432651e-017
+outer loop
+vertex 0.525784008026318 0.289052204461029 0.0
+vertex 0.542896231479612 0.255467574939044 1.0
+vertex 0.525784008026318 0.289052204461029 1.0
+endloop
+endfacet
+facet normal -0.876306680043863 -0.481753674101716 1.2105762432651e-017
+outer loop
+vertex 0.525784008026318 0.289052204461029 1.0
+vertex 0.506596755301209 0.321496076987398 0.0
+vertex 0.525784008026318 0.289052204461029 0.0
+endloop
+endfacet
+facet normal -0.844327925502015 -0.535826794978997 5.93719662530362e-017
+outer loop
+vertex 0.506596755301209 0.321496076987398 0.0
+vertex 0.525784008026318 0.289052204461029 1.0
+vertex 0.506596755301209 0.321496076987398 1.0
+endloop
+endfacet
+facet normal -0.844327925502015 -0.535826794978997 5.93719662530362e-017
+outer loop
+vertex 0.506596755301209 0.321496076987398 1.0
+vertex 0.485410196624968 0.352671151375484 0.0
+vertex 0.506596755301209 0.321496076987398 0.0
+endloop
+endfacet
+facet normal -0.809016994374947 -0.587785252292473 6.94812610836675e-017
+outer loop
+vertex 0.485410196624968 0.352671151375484 0.0
+vertex 0.506596755301209 0.321496076987398 1.0
+vertex 0.485410196624968 0.352671151375484 1.0
+endloop
+endfacet
+facet normal -0.809016994374947 -0.587785252292473 6.94812610836675e-017
+outer loop
+vertex 0.485410196624968 0.352671151375484 1.0
+vertex 0.462307945665474 0.382454393849214 0.0
+vertex 0.485410196624968 0.352671151375484 0.0
+endloop
+endfacet
+facet normal -0.77051324277579 -0.637423989748689 4.16323746242678e-017
+outer loop
+vertex 0.462307945665474 0.382454393849214 0.0
+vertex 0.485410196624968 0.352671151375484 1.0
+vertex 0.462307945665474 0.382454393849214 1.0
+endloop
+endfacet
+facet normal -0.77051324277579 -0.637423989748689 4.16323746242678e-017
+outer loop
+vertex 0.462307945665474 0.382454393849214 1.0
+vertex 0.437381176452847 0.410728263557213 0.0
+vertex 0.462307945665474 0.382454393849214 0.0
+endloop
+endfacet
+facet normal -0.728968627421412 -0.684547105928689 1.4824233922224e-017
+outer loop
+vertex 0.437381176452847 0.410728263557213 0.0
+vertex 0.462307945665474 0.382454393849214 1.0
+vertex 0.437381176452847 0.410728263557213 1.0
+endloop
+endfacet
+facet normal -0.728968627421412 -0.684547105928689 1.4824233922224e-017
+outer loop
+vertex 0.437381176452847 0.410728263557213 1.0
+vertex 0.410728263557213 0.437381176452847 0.0
+vertex 0.437381176452847 0.410728263557213 0.0
+endloop
+endfacet
+facet normal -0.684547105928688 -0.728968627421412 3.28093517230094e-017
+outer loop
+vertex 0.410728263557213 0.437381176452847 0.0
+vertex 0.437381176452847 0.410728263557213 1.0
+vertex 0.410728263557213 0.437381176452847 1.0
+endloop
+endfacet
+facet normal -0.684547105928688 -0.728968627421412 3.28093517230094e-017
+outer loop
+vertex 0.410728263557213 0.437381176452847 1.0
+vertex 0.382454393849214 0.462307945665473 0.0
+vertex 0.410728263557213 0.437381176452847 0.0
+endloop
+endfacet
+facet normal -0.63742398974869 -0.770513242775789 9.13526570110342e-017
+outer loop
+vertex 0.382454393849214 0.462307945665473 0.0
+vertex 0.410728263557213 0.437381176452847 1.0
+vertex 0.382454393849214 0.462307945665474 1.0
+endloop
+endfacet
+facet normal -0.63742398974869 -0.770513242775789 9.13526570110342e-017
+outer loop
+vertex 0.382454393849214 0.462307945665474 1.0
+vertex 0.352671151375484 0.485410196624968 0.0
+vertex 0.382454393849214 0.462307945665473 0.0
+endloop
+endfacet
+facet normal -0.587785252292473 -0.809016994374947 1.00865538035082e-016
+outer loop
+vertex 0.352671151375484 0.485410196624968 0.0
+vertex 0.382454393849214 0.462307945665474 1.0
+vertex 0.352671151375484 0.485410196624968 1.0
+endloop
+endfacet
+facet normal -0.587785252292473 -0.809016994374947 1.00865538035082e-016
+outer loop
+vertex 0.352671151375484 0.485410196624968 1.0
+vertex 0.321496076987398 0.506596755301209 0.0
+vertex 0.352671151375484 0.485410196624968 0.0
+endloop
+endfacet
+facet normal -0.535826794978997 -0.844327925502015 6.69479539747483e-017
+outer loop
+vertex 0.321496076987398 0.506596755301209 0.0
+vertex 0.352671151375484 0.485410196624968 1.0
+vertex 0.321496076987398 0.506596755301209 1.0
+endloop
+endfacet
+facet normal -0.535826794978997 -0.844327925502015 6.69479539747483e-017
+outer loop
+vertex 0.321496076987398 0.506596755301209 1.0
+vertex 0.289052204461029 0.525784008026318 0.0
+vertex 0.321496076987398 0.506596755301209 0.0
+endloop
+endfacet
+facet normal -0.481753674101715 -0.876306680043864 2.99658970803348e-017
+outer loop
+vertex 0.289052204461029 0.525784008026318 0.0
+vertex 0.321496076987398 0.506596755301209 1.0
+vertex 0.289052204461029 0.525784008026318 1.0
+endloop
+endfacet
+facet normal -0.481753674101715 -0.876306680043864 2.99658970803348e-017
+outer loop
+vertex 0.289052204461029 0.525784008026318 1.0
+vertex 0.255467574939044 0.542896231479612 0.0
+vertex 0.289052204461029 0.525784008026318 0.0
+endloop
+endfacet
+facet normal -0.425779291565072 -0.904827052466019 1.13256628983176e-017
+outer loop
+vertex 0.255467574939044 0.542896231479612 0.0
+vertex 0.289052204461029 0.525784008026318 1.0
+vertex 0.255467574939044 0.542896231479612 1.0
+endloop
+endfacet
+facet normal -0.425779291565072 -0.904827052466019 1.13256628983176e-017
+outer loop
+vertex 0.255467574939044 0.542896231479612 1.0
+vertex 0.220874731610807 0.557865891532951 0.0
+vertex 0.255467574939044 0.542896231479612 0.0
+endloop
+endfacet
+facet normal -0.368124552684679 -0.929776485888251 2.26536759571025e-017
+outer loop
+vertex 0.220874731610807 0.557865891532951 0.0
+vertex 0.255467574939044 0.542896231479612 1.0
+vertex 0.220874731610807 0.557865891532951 1.0
+endloop
+endfacet
+facet normal -0.368124552684679 -0.929776485888251 2.26536759571025e-017
+outer loop
+vertex 0.220874731610807 0.557865891532951 1.0
+vertex 0.185410196624968 0.570633909777092 0.0
+vertex 0.220874731610807 0.557865891532951 0.0
+endloop
+endfacet
+facet normal -0.309016994374948 -0.951056516295154 3.0396431845385e-017
+outer loop
+vertex 0.185410196624968 0.570633909777092 0.0
+vertex 0.220874731610807 0.557865891532951 1.0
+vertex 0.185410196624968 0.570633909777092 1.0
+endloop
+endfacet
+facet normal -0.309016994374948 -0.951056516295154 3.0396431845385e-017
+outer loop
+vertex 0.185410196624968 0.570633909777092 1.0
+vertex 0.149213932298913 0.581149896677179 0.0
+vertex 0.185410196624968 0.570633909777092 0.0
+endloop
+endfacet
+facet normal -0.248689887164854 -0.968583161128631 2.20770012644252e-017
+outer loop
+vertex 0.149213932298913 0.581149896677179 0.0
+vertex 0.185410196624968 0.570633909777092 1.0
+vertex 0.149213932298913 0.581149896677179 1.0
+endloop
+endfacet
+facet normal -0.248689887164854 -0.968583161128631 2.20770012644252e-017
+outer loop
+vertex 0.149213932298913 0.581149896677179 1.0
+vertex 0.112428788751435 0.589372350437213 0.0
+vertex 0.149213932298913 0.581149896677179 0.0
+endloop
+endfacet
+facet normal -0.187381314585725 -0.982287250728689 3.64988632313844e-017
+outer loop
+vertex 0.112428788751435 0.589372350437213 0.0
+vertex 0.149213932298913 0.581149896677179 1.0
+vertex 0.112428788751435 0.589372350437213 1.0
+endloop
+endfacet
+facet normal -0.187381314585725 -0.982287250728689 3.64988632313844e-017
+outer loop
+vertex 0.112428788751435 0.589372350437213 1.0
+vertex 0.0751999401385823 0.595268820788687 0.0
+vertex 0.112428788751435 0.589372350437213 0.0
+endloop
+endfacet
+facet normal -0.125333233564303 -0.992114701314478 5.46032317029859e-017
+outer loop
+vertex 0.0751999401385823 0.595268820788687 0.0
+vertex 0.112428788751435 0.589372350437213 1.0
+vertex 0.0751999401385824 0.595268820788687 1.0
+endloop
+endfacet
+facet normal -0.125333233564303 -0.992114701314478 5.46032317029859e-017
+outer loop
+vertex 0.0751999401385824 0.595268820788687 1.0
+vertex 0.0376743117175878 0.598816037056963 0.0
+vertex 0.0751999401385823 0.595268820788687 0.0
+endloop
+endfacet
+facet normal -0.0627905195293132 -0.998026728428271 2.80159214378034e-017
+outer loop
+vertex 0.0376743117175878 0.598816037056963 0.0
+vertex 0.0751999401385824 0.595268820788687 1.0
+vertex 0.0376743117175879 0.598816037056963 1.0
+endloop
+endfacet
+facet normal -0.0627905195293132 -0.998026728428271 2.80159214378034e-017
+outer loop
+vertex 0.0376743117175879 0.598816037056963 1.0
+vertex -3.0292608699245e-016 0.6 0.0
+vertex 0.0376743117175878 0.598816037056963 0.0
+endloop
+endfacet
+facet normal -5.87809177004554e-016 -1.0 2.20811641823786e-017
+outer loop
+vertex -3.0292608699245e-016 0.6 0.0
+vertex 0.0376743117175879 0.598816037056963 1.0
+vertex -1.98278893304149e-016 0.6 1.0
+endloop
+endfacet
+facet normal -5.92228794876768e-016 -1.0 2.20811641823786e-017
+outer loop
+vertex -1.98278893304149e-016 0.6 1.0
+vertex -0.0376743117175884 0.598816037056963 0.0
+vertex -3.0292608699245e-016 0.6 0.0
+endloop
+endfacet
+facet normal 0.0627905195293138 -0.998026728428271 3.83108183102851e-017
+outer loop
+vertex -0.0376743117175884 0.598816037056963 0.0
+vertex -1.98278893304149e-016 0.6 1.0
+vertex -0.0376743117175883 0.598816037056963 1.0
+endloop
+endfacet
+facet normal 0.0627905195293139 -0.998026728428271 3.83108183102851e-017
+outer loop
+vertex -0.0376743117175883 0.598816037056963 1.0
+vertex -0.0751999401385829 0.595268820788687 0.0
+vertex -0.0376743117175884 0.598816037056963 0.0
+endloop
+endfacet
+facet normal 0.125333233564306 -0.992114701314478 3.35408162590696e-017
+outer loop
+vertex -0.0751999401385829 0.595268820788687 0.0
+vertex -0.0376743117175883 0.598816037056963 1.0
+vertex -0.0751999401385829 0.595268820788687 1.0
+endloop
+endfacet
+facet normal 0.125333233564306 -0.992114701314478 3.35408162590696e-017
+outer loop
+vertex -0.0751999401385829 0.595268820788687 1.0
+vertex -0.112428788751435 0.589372350437213 0.0
+vertex -0.0751999401385829 0.595268820788687 0.0
+endloop
+endfacet
+facet normal 0.187381314585725 -0.982287250728689 7.20954873477186e-017
+outer loop
+vertex -0.112428788751435 0.589372350437213 0.0
+vertex -0.0751999401385829 0.595268820788687 1.0
+vertex -0.112428788751435 0.589372350437213 1.0
+endloop
+endfacet
+facet normal 0.187381314585725 -0.982287250728689 7.20954873477186e-017
+outer loop
+vertex -0.112428788751435 0.589372350437213 1.0
+vertex -0.149213932298913 0.581149896677178 0.0
+vertex -0.112428788751435 0.589372350437213 0.0
+endloop
+endfacet
+facet normal 0.248689887164854 -0.968583161128631 1.0793568210184e-016
+outer loop
+vertex -0.149213932298913 0.581149896677178 0.0
+vertex -0.112428788751435 0.589372350437213 1.0
+vertex -0.149213932298913 0.581149896677179 1.0
+endloop
+endfacet
+facet normal 0.248689887164854 -0.968583161128631 1.0793568210184e-016
+outer loop
+vertex -0.149213932298913 0.581149896677179 1.0
+vertex -0.185410196624969 0.570633909777092 0.0
+vertex -0.149213932298913 0.581149896677178 0.0
+endloop
+endfacet
+facet normal 0.309016994374949 -0.951056516295153 8.18871351852675e-017
+outer loop
+vertex -0.185410196624969 0.570633909777092 0.0
+vertex -0.149213932298913 0.581149896677179 1.0
+vertex -0.185410196624969 0.570633909777092 1.0
+endloop
+endfacet
+facet normal 0.309016994374949 -0.951056516295153 8.18871351852675e-017
+outer loop
+vertex -0.185410196624969 0.570633909777092 1.0
+vertex -0.220874731610807 0.557865891532951 0.0
+vertex -0.185410196624969 0.570633909777092 0.0
+endloop
+endfacet
+facet normal 0.36812455268468 -0.929776485888251 3.7341321331535e-017
+outer loop
+vertex -0.220874731610807 0.557865891532951 0.0
+vertex -0.185410196624969 0.570633909777092 1.0
+vertex -0.220874731610807 0.557865891532951 1.0
+endloop
+endfacet
+facet normal 0.36812455268468 -0.929776485888251 3.7341321331535e-017
+outer loop
+vertex -0.220874731610807 0.557865891532951 1.0
+vertex -0.255467574939044 0.542896231479611 0.0
+vertex -0.220874731610807 0.557865891532951 0.0
+endloop
+endfacet
+facet normal 0.425779291565073 -0.904827052466019 7.04274839581958e-018
+outer loop
+vertex -0.255467574939044 0.542896231479611 0.0
+vertex -0.220874731610807 0.557865891532951 1.0
+vertex -0.255467574939044 0.542896231479611 1.0
+endloop
+endfacet
+facet normal 0.425779291565073 -0.904827052466019 7.04274839581958e-018
+outer loop
+vertex -0.255467574939044 0.542896231479611 1.0
+vertex -0.28905220446103 0.525784008026318 0.0
+vertex -0.255467574939044 0.542896231479611 0.0
+endloop
+endfacet
+facet normal 0.481753674101716 -0.876306680043863 2.22651278285501e-017
+outer loop
+vertex -0.28905220446103 0.525784008026318 0.0
+vertex -0.255467574939044 0.542896231479611 1.0
+vertex -0.28905220446103 0.525784008026318 1.0
+endloop
+endfacet
+facet normal 0.481753674101716 -0.876306680043863 2.22651278285501e-017
+outer loop
+vertex -0.28905220446103 0.525784008026318 1.0
+vertex -0.321496076987398 0.506596755301209 0.0
+vertex -0.28905220446103 0.525784008026318 0.0
+endloop
+endfacet
+facet normal 0.535826794978997 -0.844327925502014 5.26456744912625e-017
+outer loop
+vertex -0.321496076987398 0.506596755301209 0.0
+vertex -0.28905220446103 0.525784008026318 1.0
+vertex -0.321496076987399 0.506596755301209 1.0
+endloop
+endfacet
+facet normal 0.535826794978997 -0.844327925502015 5.26456744912625e-017
+outer loop
+vertex -0.321496076987399 0.506596755301209 1.0
+vertex -0.352671151375484 0.485410196624968 0.0
+vertex -0.321496076987398 0.506596755301209 0.0
+endloop
+endfacet
+facet normal 0.587785252292474 -0.809016994374947 5.19693336376372e-017
+outer loop
+vertex -0.352671151375484 0.485410196624968 0.0
+vertex -0.321496076987399 0.506596755301209 1.0
+vertex -0.352671151375484 0.485410196624968 1.0
+endloop
+endfacet
+facet normal 0.587785252292474 -0.809016994374947 5.19693336376372e-017
+outer loop
+vertex -0.352671151375484 0.485410196624968 1.0
+vertex -0.382454393849214 0.462307945665473 0.0
+vertex -0.352671151375484 0.485410196624968 0.0
+endloop
+endfacet
+facet normal 0.63742398974869 -0.770513242775789 2.51112375345161e-017
+outer loop
+vertex -0.382454393849214 0.462307945665473 0.0
+vertex -0.352671151375484 0.485410196624968 1.0
+vertex -0.382454393849214 0.462307945665473 1.0
+endloop
+endfacet
+facet normal 0.63742398974869 -0.770513242775789 2.51112375345161e-017
+outer loop
+vertex -0.382454393849214 0.462307945665473 1.0
+vertex -0.410728263557214 0.437381176452846 0.0
+vertex -0.382454393849214 0.462307945665473 0.0
+endloop
+endfacet
+facet normal 0.684547105928689 -0.728968627421411 3.44508237418504e-017
+outer loop
+vertex -0.410728263557214 0.437381176452846 0.0
+vertex -0.382454393849214 0.462307945665473 1.0
+vertex -0.410728263557214 0.437381176452846 1.0
+endloop
+endfacet
+facet normal 0.684547105928689 -0.728968627421411 3.44508237418504e-017
+outer loop
+vertex -0.410728263557214 0.437381176452846 0.0
+vertex -0.437381176452847 0.410728263557213 1.0
+vertex -0.437381176452847 0.410728263557212 0.0
+endloop
+endfacet
+facet normal 0.728968627421413 -0.684547105928687 6.02152743456773e-017
+outer loop
+vertex -0.437381176452847 0.410728263557213 1.0
+vertex -0.410728263557214 0.437381176452846 0.0
+vertex -0.410728263557214 0.437381176452846 1.0
+endloop
+endfacet
+facet normal 0.728968627421413 -0.684547105928687 6.02152743456773e-017
+outer loop
+vertex -0.437381176452847 0.410728263557212 0.0
+vertex -0.462307945665474 0.382454393849213 1.0
+vertex -0.462307945665474 0.382454393849213 0.0
+endloop
+endfacet
+facet normal 0.77051324277579 -0.637423989748689 3.59889363389291e-017
+outer loop
+vertex -0.462307945665474 0.382454393849213 1.0
+vertex -0.437381176452847 0.410728263557212 0.0
+vertex -0.437381176452847 0.410728263557213 1.0
+endloop
+endfacet
+facet normal 0.77051324277579 -0.637423989748689 3.59889363389291e-017
+outer loop
+vertex -0.462307945665474 0.382454393849213 0.0
+vertex -0.485410196624969 0.352671151375483 1.0
+vertex -0.485410196624969 0.352671151375483 0.0
+endloop
+endfacet
+facet normal 0.809016994374948 -0.587785252292472 4.93751555571346e-017
+outer loop
+vertex -0.485410196624969 0.352671151375483 1.0
+vertex -0.462307945665474 0.382454393849213 0.0
+vertex -0.462307945665474 0.382454393849213 1.0
+endloop
+endfacet
+facet normal 0.809016994374948 -0.587785252292472 4.93751555571346e-017
+outer loop
+vertex -0.485410196624969 0.352671151375483 0.0
+vertex -0.50659675530121 0.321496076987397 1.0
+vertex -0.50659675530121 0.321496076987397 0.0
+endloop
+endfacet
+facet normal 0.844327925502016 -0.535826794978995 9.54085654928587e-017
+outer loop
+vertex -0.50659675530121 0.321496076987397 1.0
+vertex -0.485410196624969 0.352671151375483 0.0
+vertex -0.485410196624969 0.352671151375483 1.0
+endloop
+endfacet
+facet normal 0.844327925502016 -0.535826794978995 9.54085654928587e-017
+outer loop
+vertex -0.50659675530121 0.321496076987397 0.0
+vertex -0.525784008026319 0.289052204461028 1.0
+vertex -0.525784008026319 0.289052204461028 0.0
+endloop
+endfacet
+facet normal 0.876306680043865 -0.481753674101713 7.78052080000155e-017
+outer loop
+vertex -0.525784008026319 0.289052204461028 1.0
+vertex -0.50659675530121 0.321496076987397 0.0
+vertex -0.50659675530121 0.321496076987397 1.0
+endloop
+endfacet
+facet normal 0.876306680043865 -0.481753674101713 7.78052080000155e-017
+outer loop
+vertex -0.525784008026319 0.289052204461028 0.0
+vertex -0.542896231479612 0.255467574939043 1.0
+vertex -0.542896231479612 0.255467574939043 0.0
+endloop
+endfacet
+facet normal 0.90482705246602 -0.425779291565071 3.80979983302736e-017
+outer loop
+vertex -0.542896231479612 0.255467574939043 1.0
+vertex -0.525784008026319 0.289052204461028 0.0
+vertex -0.525784008026319 0.289052204461028 1.0
+endloop
+endfacet
+facet normal 0.90482705246602 -0.425779291565071 3.80979983302736e-017
+outer loop
+vertex -0.542896231479612 0.255467574939043 0.0
+vertex -0.557865891532951 0.220874731610806 1.0
+vertex -0.557865891532951 0.220874731610806 0.0
+endloop
+endfacet
+facet normal 0.929776485888252 -0.368124552684676 4.47171061658833e-017
+outer loop
+vertex -0.557865891532951 0.220874731610806 1.0
+vertex -0.542896231479612 0.255467574939043 0.0
+vertex -0.542896231479612 0.255467574939043 1.0
+endloop
+endfacet
+facet normal 0.929776485888252 -0.368124552684676 4.47171061658833e-017
+outer loop
+vertex -0.557865891532951 0.220874731610806 0.0
+vertex -0.570633909777093 0.185410196624967 1.0
+vertex -0.570633909777092 0.185410196624967 0.0
+endloop
+endfacet
+facet normal 0.951056516295154 -0.309016994374946 8.65719192699593e-017
+outer loop
+vertex -0.570633909777093 0.185410196624967 1.0
+vertex -0.557865891532951 0.220874731610806 0.0
+vertex -0.557865891532951 0.220874731610806 1.0
+endloop
+endfacet
+facet normal 0.951056516295154 -0.309016994374946 8.65719192699593e-017
+outer loop
+vertex -0.570633909777092 0.185410196624967 0.0
+vertex -0.581149896677179 0.149213932298912 1.0
+vertex -0.581149896677179 0.149213932298912 0.0
+endloop
+endfacet
+facet normal 0.968583161128631 -0.248689887164853 1.07510607571617e-016
+outer loop
+vertex -0.581149896677179 0.149213932298912 1.0
+vertex -0.570633909777092 0.185410196624967 0.0
+vertex -0.570633909777093 0.185410196624967 1.0
+endloop
+endfacet
+facet normal 0.968583161128631 -0.248689887164853 1.07510607571617e-016
+outer loop
+vertex -0.581149896677179 0.149213932298912 0.0
+vertex -0.589372350437213 0.112428788751434 1.0
+vertex -0.589372350437213 0.112428788751433 0.0
+endloop
+endfacet
+facet normal 0.982287250728689 -0.187381314585722 8.12053100443941e-017
+outer loop
+vertex -0.589372350437213 0.112428788751434 1.0
+vertex -0.581149896677179 0.149213932298912 0.0
+vertex -0.581149896677179 0.149213932298912 1.0
+endloop
+endfacet
+facet normal 0.982287250728689 -0.187381314585722 8.12053100443941e-017
+outer loop
+vertex -0.589372350437213 0.112428788751433 0.0
+vertex -0.595268820788687 0.0751999401385813 1.0
+vertex -0.595268820788687 0.0751999401385812 0.0
+endloop
+endfacet
+facet normal 0.992114701314478 -0.125333233564302 3.29512497327764e-017
+outer loop
+vertex -0.595268820788687 0.0751999401385813 1.0
+vertex -0.589372350437213 0.112428788751433 0.0
+vertex -0.589372350437213 0.112428788751434 1.0
+endloop
+endfacet
+facet normal 0.992114701314478 -0.125333233564302 3.29512497327764e-017
+outer loop
+vertex -0.595268820788687 0.0751999401385812 0.0
+vertex -0.598816037056963 0.0376743117175867 1.0
+vertex -0.598816037056963 0.0376743117175866 0.0
+endloop
+endfacet
+facet normal 0.998026728428272 -0.0627905195293103 5.74738410848131e-018
+outer loop
+vertex -0.598816037056963 0.0376743117175867 1.0
+vertex -0.595268820788687 0.0751999401385812 0.0
+vertex -0.595268820788687 0.0751999401385813 1.0
+endloop
+endfacet
+facet normal 0.998026728428272 -0.0627905195293103 5.74738410848131e-018
+outer loop
+vertex -0.598816037056963 0.0376743117175866 0.0
+vertex -0.6 -1.38795225312904e-015 1.0
+vertex -0.6 -1.46506071163621e-015 0.0
+endloop
+endfacet
+facet normal 1.0 2.34018766333768e-015 8.58678371279663e-020
+outer loop
+vertex -0.6 -1.38795225312904e-015 1.0
+vertex -0.598816037056963 0.0376743117175866 0.0
+vertex -0.598816037056963 0.0376743117175867 1.0
+endloop
+endfacet
+facet normal 1.0 2.34460728120989e-015 8.58678371279658e-020
+outer loop
+vertex -0.6 -1.46506071163621e-015 0.0
+vertex -0.598816037056963 -0.0376743117175894 1.0
+vertex -0.598816037056963 -0.0376743117175895 0.0
+endloop
+endfacet
+facet normal 0.998026728428271 0.0627905195293156 -2.70556698586417e-017
+outer loop
+vertex -0.598816037056963 -0.0376743117175894 1.0
+vertex -0.6 -1.46506071163621e-015 0.0
+vertex -0.6 -1.38795225312904e-015 1.0
+endloop
+endfacet
+facet normal 0.998026728428271 0.0627905195293156 -2.70556698586417e-017
+outer loop
+vertex -0.598816037056963 -0.0376743117175895 0.0
+vertex -0.595268820788686 -0.075199940138584 1.0
+vertex -0.595268820788686 -0.0751999401385841 0.0
+endloop
+endfacet
+facet normal 0.992114701314478 0.125333233564306 -5.39177572026344e-017
+outer loop
+vertex -0.595268820788686 -0.075199940138584 1.0
+vertex -0.598816037056963 -0.0376743117175895 0.0
+vertex -0.598816037056963 -0.0376743117175894 1.0
+endloop
+endfacet
+facet normal 0.992114701314478 0.125333233564306 -5.39177572026344e-017
+outer loop
+vertex -0.595268820788686 -0.0751999401385841 0.0
+vertex -0.589372350437213 -0.112428788751436 1.0
+vertex -0.589372350437213 -0.112428788751436 0.0
+endloop
+endfacet
+facet normal 0.982287250728688 0.187381314585727 -1.36964262212154e-017
+outer loop
+vertex -0.589372350437213 -0.112428788751436 1.0
+vertex -0.595268820788686 -0.0751999401385841 0.0
+vertex -0.595268820788686 -0.075199940138584 1.0
+endloop
+endfacet
+facet normal 0.982287250728688 0.187381314585727 -1.36964262212154e-017
+outer loop
+vertex -0.589372350437213 -0.112428788751436 0.0
+vertex -0.581149896677178 -0.149213932298914 1.0
+vertex -0.581149896677178 -0.149213932298914 0.0
+endloop
+endfacet
+facet normal 0.96858316112863 0.248689887164858 2.96160523282236e-017
+outer loop
+vertex -0.581149896677178 -0.149213932298914 1.0
+vertex -0.589372350437213 -0.112428788751436 0.0
+vertex -0.589372350437213 -0.112428788751436 1.0
+endloop
+endfacet
+facet normal 0.96858316112863 0.248689887164858 2.96160523282236e-017
+outer loop
+vertex -0.581149896677178 -0.149213932298914 0.0
+vertex -0.570633909777092 -0.18541019662497 1.0
+vertex -0.570633909777092 -0.18541019662497 0.0
+endloop
+endfacet
+facet normal 0.951056516295152 0.30901699437495 7.75428968788865e-018
+outer loop
+vertex -0.570633909777092 -0.18541019662497 1.0
+vertex -0.581149896677178 -0.149213932298914 0.0
+vertex -0.581149896677178 -0.149213932298914 1.0
+endloop
+endfacet
+facet normal 0.951056516295152 0.30901699437495 7.75428968788865e-018
+outer loop
+vertex -0.570633909777092 -0.18541019662497 0.0
+vertex -0.55786589153295 -0.220874731610808 1.0
+vertex -0.55786589153295 -0.220874731610808 0.0
+endloop
+endfacet
+facet normal 0.92977648588825 0.368124552684681 8.32015472951312e-018
+outer loop
+vertex -0.55786589153295 -0.220874731610808 1.0
+vertex -0.570633909777092 -0.18541019662497 0.0
+vertex -0.570633909777092 -0.18541019662497 1.0
+endloop
+endfacet
+facet normal 0.92977648588825 0.368124552684681 8.32015472951312e-018
+outer loop
+vertex -0.55786589153295 -0.220874731610808 0.0
+vertex -0.542896231479611 -0.255467574939045 1.0
+vertex -0.542896231479611 -0.255467574939045 0.0
+endloop
+endfacet
+facet normal 0.904827052466018 0.425779291565076 4.52587937965673e-017
+outer loop
+vertex -0.542896231479611 -0.255467574939045 1.0
+vertex -0.55786589153295 -0.220874731610808 0.0
+vertex -0.55786589153295 -0.220874731610808 1.0
+endloop
+endfacet
+facet normal 0.904827052466018 0.425779291565076 4.52587937965673e-017
+outer loop
+vertex -0.542896231479611 -0.255467574939045 0.0
+vertex -0.525784008026317 -0.289052204461031 1.0
+vertex -0.525784008026317 -0.289052204461031 0.0
+endloop
+endfacet
+facet normal 0.876306680043862 0.481753674101718 3.16558467861701e-017
+outer loop
+vertex -0.525784008026317 -0.289052204461031 1.0
+vertex -0.542896231479611 -0.255467574939045 0.0
+vertex -0.542896231479611 -0.255467574939045 1.0
+endloop
+endfacet
+facet normal 0.876306680043862 0.481753674101718 3.16558467861701e-017
+outer loop
+vertex -0.525784008026317 -0.289052204461031 0.0
+vertex -0.506596755301208 -0.321496076987399 1.0
+vertex -0.506596755301208 -0.3214960769874 0.0
+endloop
+endfacet
+facet normal 0.844327925502014 0.535826794978999 1.45191770876912e-017
+outer loop
+vertex -0.506596755301208 -0.321496076987399 1.0
+vertex -0.525784008026317 -0.289052204461031 0.0
+vertex -0.525784008026317 -0.289052204461031 1.0
+endloop
+endfacet
+facet normal 0.844327925502014 0.535826794978999 1.45191770876912e-017
+outer loop
+vertex -0.506596755301208 -0.3214960769874 0.0
+vertex -0.485410196624967 -0.352671151375485 1.0
+vertex -0.485410196624967 -0.352671151375485 0.0
+endloop
+endfacet
+facet normal 0.809016994374946 0.587785252292476 4.0684707558376e-017
+outer loop
+vertex -0.485410196624967 -0.352671151375485 1.0
+vertex -0.506596755301208 -0.3214960769874 0.0
+vertex -0.506596755301208 -0.321496076987399 1.0
+endloop
+endfacet
+facet normal 0.809016994374946 0.587785252292476 4.0684707558376e-017
+outer loop
+vertex -0.485410196624967 -0.352671151375485 0.0
+vertex -0.462307945665472 -0.382454393849215 1.0
+vertex -0.462307945665472 -0.382454393849215 0.0
+endloop
+endfacet
+facet normal 0.770513242775787 0.637423989748692 2.22783637880894e-017
+outer loop
+vertex -0.462307945665472 -0.382454393849215 1.0
+vertex -0.485410196624967 -0.352671151375485 0.0
+vertex -0.485410196624967 -0.352671151375485 1.0
+endloop
+endfacet
+facet normal 0.770513242775787 0.637423989748692 2.22783637880894e-017
+outer loop
+vertex -0.462307945665472 -0.382454393849215 0.0
+vertex -0.437381176452845 -0.410728263557215 1.0
+vertex -0.437381176452845 -0.410728263557215 0.0
+endloop
+endfacet
+facet normal 0.728968627421409 0.684547105928691 -3.77140408741622e-017
+outer loop
+vertex -0.437381176452845 -0.410728263557215 1.0
+vertex -0.462307945665472 -0.382454393849215 0.0
+vertex -0.462307945665472 -0.382454393849215 1.0
+endloop
+endfacet
+facet normal 0.728968627421409 0.684547105928691 -3.77140408741622e-017
+outer loop
+vertex -0.437381176452845 -0.410728263557215 1.0
+vertex -0.410728263557212 -0.437381176452848 0.0
+vertex -0.437381176452845 -0.410728263557215 0.0
+endloop
+endfacet
+facet normal 0.684547105928686 0.728968627421414 -9.23589807245717e-018
+outer loop
+vertex -0.410728263557212 -0.437381176452848 0.0
+vertex -0.437381176452845 -0.410728263557215 1.0
+vertex -0.410728263557212 -0.437381176452848 1.0
+endloop
+endfacet
+facet normal 0.684547105928686 0.728968627421414 -9.23589807245718e-018
+outer loop
+vertex -0.410728263557212 -0.437381176452848 1.0
+vertex -0.382454393849212 -0.462307945665475 0.0
+vertex -0.410728263557212 -0.437381176452848 0.0
+endloop
+endfacet
+facet normal 0.637423989748687 0.770513242775791 6.30129972511997e-017
+outer loop
+vertex -0.382454393849212 -0.462307945665475 0.0
+vertex -0.410728263557212 -0.437381176452848 1.0
+vertex -0.382454393849212 -0.462307945665475 1.0
+endloop
+endfacet
+facet normal 0.637423989748687 0.770513242775791 6.30129972511997e-017
+outer loop
+vertex -0.382454393849212 -0.462307945665475 1.0
+vertex -0.352671151375482 -0.48541019662497 0.0
+vertex -0.382454393849212 -0.462307945665475 0.0
+endloop
+endfacet
+facet normal 0.587785252292469 0.80901699437495 2.86056267274956e-017
+outer loop
+vertex -0.352671151375482 -0.48541019662497 0.0
+vertex -0.382454393849212 -0.462307945665475 1.0
+vertex -0.352671151375482 -0.48541019662497 1.0
+endloop
+endfacet
+facet normal 0.587785252292469 0.80901699437495 2.86056267274956e-017
+outer loop
+vertex -0.352671151375482 -0.48541019662497 1.0
+vertex -0.321496076987396 -0.50659675530121 0.0
+vertex -0.352671151375482 -0.48541019662497 0.0
+endloop
+endfacet
+facet normal 0.535826794978994 0.844327925502017 -3.5565524888998e-017
+outer loop
+vertex -0.321496076987396 -0.50659675530121 0.0
+vertex -0.352671151375482 -0.48541019662497 1.0
+vertex -0.321496076987396 -0.50659675530121 1.0
+endloop
+endfacet
+facet normal 0.535826794978994 0.844327925502017 -3.5565524888998e-017
+outer loop
+vertex -0.321496076987396 -0.50659675530121 1.0
+vertex -0.289052204461028 -0.525784008026319 0.0
+vertex -0.321496076987396 -0.50659675530121 0.0
+endloop
+endfacet
+facet normal 0.481753674101713 0.876306680043865 -1.58134865104269e-017
+outer loop
+vertex -0.289052204461028 -0.525784008026319 0.0
+vertex -0.321496076987396 -0.50659675530121 1.0
+vertex -0.289052204461027 -0.525784008026319 1.0
+endloop
+endfacet
+facet normal 0.481753674101713 0.876306680043865 -1.58134865104268e-017
+outer loop
+vertex -0.289052204461027 -0.525784008026319 1.0
+vertex -0.255467574939042 -0.542896231479612 0.0
+vertex -0.289052204461028 -0.525784008026319 0.0
+endloop
+endfacet
+facet normal 0.425779291565069 0.904827052466021 5.49788624934579e-017
+outer loop
+vertex -0.255467574939042 -0.542896231479612 0.0
+vertex -0.289052204461027 -0.525784008026319 1.0
+vertex -0.255467574939042 -0.542896231479613 1.0
+endloop
+endfacet
+facet normal 0.425779291565069 0.904827052466021 5.4978862493458e-017
+outer loop
+vertex -0.255467574939042 -0.542896231479613 1.0
+vertex -0.220874731610805 -0.557865891532951 0.0
+vertex -0.255467574939042 -0.542896231479612 0.0
+endloop
+endfacet
+facet normal 0.368124552684675 0.929776485888252 1.06281475186425e-016
+outer loop
+vertex -0.220874731610805 -0.557865891532951 0.0
+vertex -0.255467574939042 -0.542896231479613 1.0
+vertex -0.220874731610805 -0.557865891532951 1.0
+endloop
+endfacet
+facet normal 0.368124552684675 0.929776485888252 1.06281475186426e-016
+outer loop
+vertex -0.220874731610805 -0.557865891532951 1.0
+vertex -0.185410196624967 -0.570633909777092 0.0
+vertex -0.220874731610805 -0.557865891532951 0.0
+endloop
+endfacet
+facet normal 0.309016994374945 0.951056516295154 8.3543995485041e-017
+outer loop
+vertex -0.185410196624967 -0.570633909777092 0.0
+vertex -0.220874731610805 -0.557865891532951 1.0
+vertex -0.185410196624967 -0.570633909777093 1.0
+endloop
+endfacet
+facet normal 0.309016994374945 0.951056516295154 8.3543995485041e-017
+outer loop
+vertex -0.185410196624967 -0.570633909777093 1.0
+vertex -0.149213932298912 -0.581149896677179 0.0
+vertex -0.185410196624967 -0.570633909777092 0.0
+endloop
+endfacet
+facet normal 0.248689887164853 0.968583161128632 6.37309577392382e-017
+outer loop
+vertex -0.149213932298912 -0.581149896677179 0.0
+vertex -0.185410196624967 -0.570633909777093 1.0
+vertex -0.149213932298911 -0.581149896677179 1.0
+endloop
+endfacet
+facet normal 0.248689887164853 0.968583161128632 6.37309577392382e-017
+outer loop
+vertex -0.149213932298911 -0.581149896677179 1.0
+vertex -0.112428788751434 -0.589372350437213 0.0
+vertex -0.149213932298912 -0.581149896677179 0.0
+endloop
+endfacet
+facet normal 0.187381314585724 0.982287250728689 1.14413481451239e-016
+outer loop
+vertex -0.112428788751434 -0.589372350437213 0.0
+vertex -0.149213932298911 -0.581149896677179 1.0
+vertex -0.112428788751434 -0.589372350437213 1.0
+endloop
+endfacet
+facet normal 0.187381314585724 0.982287250728689 1.14413481451239e-016
+outer loop
+vertex -0.112428788751434 -0.589372350437213 1.0
+vertex -0.075199940138582 -0.595268820788687 0.0
+vertex -0.112428788751434 -0.589372350437213 0.0
+endloop
+endfacet
+facet normal 0.125333233564303 0.992114701314478 1.19879981847356e-016
+outer loop
+vertex -0.075199940138582 -0.595268820788687 0.0
+vertex -0.112428788751434 -0.589372350437213 1.0
+vertex -0.0751999401385816 -0.595268820788687 1.0
+endloop
+endfacet
+facet normal 0.125333233564303 0.992114701314478 1.19879981847356e-016
+outer loop
+vertex -0.0751999401385816 -0.595268820788687 1.0
+vertex -0.0376743117175877 -0.598816037056963 0.0
+vertex -0.075199940138582 -0.595268820788687 0.0
+endloop
+endfacet
+facet normal 0.0627905195293131 0.998026728428272 5.97720820405256e-017
+outer loop
+vertex -0.0376743117175877 -0.598816037056963 0.0
+vertex -0.0751999401385816 -0.595268820788687 1.0
+vertex -0.0376743117175873 -0.598816037056963 1.0
+endloop
+endfacet
+facet normal 0.0627905195293131 0.998026728428272 5.97720820405256e-017
+outer loop
+vertex -0.0376743117175873 -0.598816037056963 1.0
+vertex 9.36316996158482e-017 -0.6 0.0
+vertex -0.0376743117175877 -0.598816037056963 0.0
+endloop
+endfacet
+facet normal 1.32588536166441e-017 1.0 4.39047248533726e-017
+outer loop
+vertex 9.36316996158482e-017 -0.6 0.0
+vertex -0.0376743117175873 -0.598816037056963 1.0
+vertex 5.28743715477731e-016 -0.6 1.0
+endloop
+endfacet
+facet normal -4.41961787221469e-018 1.0 4.39047248533727e-017
+outer loop
+vertex 5.28743715477731e-016 -0.6 1.0
+vertex 0.0376743117175879 -0.598816037056963 0.0
+vertex 9.36316996158482e-017 -0.6 0.0
+endloop
+endfacet
+facet normal -0.0627905195293143 0.998026728428272 7.15432824971726e-017
+outer loop
+vertex 0.0376743117175879 -0.598816037056963 0.0
+vertex 5.28743715477731e-016 -0.6 1.0
+vertex 0.0376743117175883 -0.598816037056963 1.0
+endloop
+endfacet
+facet normal -0.0627905195293143 0.998026728428272 7.15432824971726e-017
+outer loop
+vertex 0.0376743117175883 -0.598816037056963 1.0
+vertex 0.0751999401385822 -0.595268820788687 0.0
+vertex 0.0376743117175879 -0.598816037056963 0.0
+endloop
+endfacet
+facet normal -0.125333233564304 0.992114701314478 5.54626051957444e-017
+outer loop
+vertex 0.0751999401385822 -0.595268820788687 0.0
+vertex 0.0376743117175883 -0.598816037056963 1.0
+vertex 0.0751999401385826 -0.595268820788687 1.0
+endloop
+endfacet
+facet normal -0.125333233564304 0.992114701314478 5.54626051957444e-017
+outer loop
+vertex 0.0751999401385826 -0.595268820788687 1.0
+vertex 0.112428788751434 -0.589372350437213 0.0
+vertex 0.0751999401385822 -0.595268820788687 0.0
+endloop
+endfacet
+facet normal -0.187381314585724 0.982287250728689 1.79165345792653e-017
+outer loop
+vertex 0.112428788751434 -0.589372350437213 0.0
+vertex 0.0751999401385826 -0.595268820788687 1.0
+vertex 0.112428788751435 -0.589372350437213 1.0
+endloop
+endfacet
+facet normal -0.187381314585724 0.982287250728689 1.79165345792653e-017
+outer loop
+vertex 0.112428788751435 -0.589372350437213 1.0
+vertex 0.149213932298912 -0.581149896677179 0.0
+vertex 0.112428788751434 -0.589372350437213 0.0
+endloop
+endfacet
+facet normal -0.248689887164854 0.968583161128631 2.59829452555086e-017
+outer loop
+vertex 0.149213932298912 -0.581149896677179 0.0
+vertex 0.112428788751435 -0.589372350437213 1.0
+vertex 0.149213932298913 -0.581149896677179 1.0
+endloop
+endfacet
+facet normal -0.248689887164854 0.968583161128631 2.59829452555086e-017
+outer loop
+vertex 0.149213932298913 -0.581149896677179 1.0
+vertex 0.185410196624967 -0.570633909777092 0.0
+vertex 0.149213932298912 -0.581149896677179 0.0
+endloop
+endfacet
+facet normal -0.309016994374947 0.951056516295154 3.53858270586217e-017
+outer loop
+vertex 0.185410196624967 -0.570633909777092 0.0
+vertex 0.149213932298913 -0.581149896677179 1.0
+vertex 0.185410196624968 -0.570633909777092 1.0
+endloop
+endfacet
+facet normal -0.309016994374947 0.951056516295154 3.53858270586217e-017
+outer loop
+vertex 0.185410196624968 -0.570633909777092 1.0
+vertex 0.220874731610806 -0.557865891532951 0.0
+vertex 0.185410196624967 -0.570633909777092 0.0
+endloop
+endfacet
+facet normal -0.368124552684677 0.929776485888252 2.05027161503381e-017
+outer loop
+vertex 0.220874731610806 -0.557865891532951 0.0
+vertex 0.185410196624968 -0.570633909777092 1.0
+vertex 0.220874731610806 -0.557865891532951 1.0
+endloop
+endfacet
+facet normal -0.368124552684677 0.929776485888252 2.05027161503381e-017
+outer loop
+vertex 0.220874731610806 -0.557865891532951 1.0
+vertex 0.255467574939042 -0.542896231479612 0.0
+vertex 0.220874731610806 -0.557865891532951 0.0
+endloop
+endfacet
+facet normal -0.425779291565071 0.90482705246602 2.26416619931303e-017
+outer loop
+vertex 0.255467574939042 -0.542896231479612 0.0
+vertex 0.220874731610806 -0.557865891532951 1.0
+vertex 0.255467574939043 -0.542896231479612 1.0
+endloop
+endfacet
+facet normal -0.425779291565071 0.90482705246602 2.26416619931303e-017
+outer loop
+vertex 0.255467574939043 -0.542896231479612 1.0
+vertex 0.289052204461028 -0.525784008026319 0.0
+vertex 0.255467574939042 -0.542896231479612 0.0
+endloop
+endfacet
+facet normal -0.481753674101714 0.876306680043864 4.19008329548557e-017
+outer loop
+vertex 0.289052204461028 -0.525784008026319 0.0
+vertex 0.255467574939043 -0.542896231479612 1.0
+vertex 0.289052204461028 -0.525784008026319 1.0
+endloop
+endfacet
+facet normal -0.481753674101714 0.876306680043864 4.19008329548557e-017
+outer loop
+vertex 0.289052204461028 -0.525784008026319 1.0
+vertex 0.321496076987396 -0.50659675530121 0.0
+vertex 0.289052204461028 -0.525784008026319 0.0
+endloop
+endfacet
+facet normal -0.535826794978995 0.844327925502016 7.56462510203057e-017
+outer loop
+vertex 0.321496076987396 -0.50659675530121 0.0
+vertex 0.289052204461028 -0.525784008026319 1.0
+vertex 0.321496076987397 -0.50659675530121 1.0
+endloop
+endfacet
+facet normal -0.535826794978995 0.844327925502016 7.56462510203057e-017
+outer loop
+vertex 0.321496076987397 -0.50659675530121 1.0
+vertex 0.352671151375482 -0.485410196624969 0.0
+vertex 0.321496076987396 -0.50659675530121 0.0
+endloop
+endfacet
+facet normal -0.58778525229247 0.809016994374949 8.86375405743009e-017
+outer loop
+vertex 0.352671151375482 -0.485410196624969 0.0
+vertex 0.321496076987397 -0.50659675530121 1.0
+vertex 0.352671151375483 -0.485410196624969 1.0
+endloop
+endfacet
+facet normal -0.58778525229247 0.809016994374949 8.86375405743009e-017
+outer loop
+vertex 0.352671151375483 -0.485410196624969 1.0
+vertex 0.382454393849212 -0.462307945665475 0.0
+vertex 0.352671151375482 -0.485410196624969 0.0
+endloop
+endfacet
+facet normal -0.637423989748687 0.770513242775791 3.90236599006114e-017
+outer loop
+vertex 0.382454393849212 -0.462307945665475 0.0
+vertex 0.352671151375483 -0.485410196624969 1.0
+vertex 0.382454393849212 -0.462307945665475 1.0
+endloop
+endfacet
+facet normal -0.637423989748687 0.770513242775791 3.90236599006114e-017
+outer loop
+vertex 0.382454393849212 -0.462307945665475 1.0
+vertex 0.410728263557211 -0.437381176452849 0.0
+vertex 0.382454393849212 -0.462307945665475 0.0
+endloop
+endfacet
+facet normal -0.684547105928686 0.728968627421414 3.20864843150405e-017
+outer loop
+vertex 0.410728263557211 -0.437381176452849 0.0
+vertex 0.382454393849212 -0.462307945665475 1.0
+vertex 0.410728263557212 -0.437381176452848 1.0
+endloop
+endfacet
+facet normal -0.684547105928686 0.728968627421414 3.20864843150406e-017
+outer loop
+vertex 0.410728263557212 -0.437381176452848 1.0
+vertex 0.437381176452845 -0.410728263557215 0.0
+vertex 0.410728263557211 -0.437381176452849 0.0
+endloop
+endfacet
+facet normal -0.728968627421409 0.684547105928692 5.18759055597923e-017
+outer loop
+vertex 0.437381176452845 -0.410728263557215 0.0
+vertex 0.410728263557212 -0.437381176452848 1.0
+vertex 0.437381176452845 -0.410728263557215 1.0
+endloop
+endfacet
+facet normal -0.728968627421409 0.684547105928692 5.18759055597923e-017
+outer loop
+vertex 0.437381176452845 -0.410728263557215 1.0
+vertex 0.462307945665472 -0.382454393849216 0.0
+vertex 0.437381176452845 -0.410728263557215 0.0
+endloop
+endfacet
+facet normal -0.770513242775787 0.637423989748693 3.80065242957615e-018
+outer loop
+vertex 0.462307945665472 -0.382454393849216 0.0
+vertex 0.437381176452845 -0.410728263557215 1.0
+vertex 0.462307945665472 -0.382454393849216 1.0
+endloop
+endfacet
+facet normal -0.770513242775787 0.637423989748693 3.80065242957613e-018
+outer loop
+vertex 0.462307945665472 -0.382454393849216 1.0
+vertex 0.485410196624967 -0.352671151375486 0.0
+vertex 0.462307945665472 -0.382454393849216 0.0
+endloop
+endfacet
+facet normal -0.809016994374944 0.587785252292477 -1.2429544269877e-017
+outer loop
+vertex 0.485410196624967 -0.352671151375486 0.0
+vertex 0.462307945665472 -0.382454393849216 1.0
+vertex 0.485410196624967 -0.352671151375486 1.0
+endloop
+endfacet
+facet normal -0.809016994374944 0.587785252292477 -1.2429544269877e-017
+outer loop
+vertex 0.485410196624967 -0.352671151375486 1.0
+vertex 0.506596755301207 -0.321496076987401 0.0
+vertex 0.485410196624967 -0.352671151375486 0.0
+endloop
+endfacet
+facet normal -0.844327925502012 0.535826794979001 2.83643219685375e-017
+outer loop
+vertex 0.506596755301207 -0.321496076987401 0.0
+vertex 0.485410196624967 -0.352671151375486 1.0
+vertex 0.506596755301207 -0.3214960769874 1.0
+endloop
+endfacet
+facet normal -0.844327925502012 0.535826794979001 2.83643219685375e-017
+outer loop
+vertex 0.506596755301207 -0.3214960769874 1.0
+vertex 0.525784008026316 -0.289052204461032 0.0
+vertex 0.506596755301207 -0.321496076987401 0.0
+endloop
+endfacet
+facet normal -0.876306680043861 0.48175367410172 3.70564682065321e-017
+outer loop
+vertex 0.525784008026316 -0.289052204461032 0.0
+vertex 0.506596755301207 -0.3214960769874 1.0
+vertex 0.525784008026317 -0.289052204461032 1.0
+endloop
+endfacet
+facet normal -0.876306680043861 0.48175367410172 3.7056468206532e-017
+outer loop
+vertex 0.525784008026317 -0.289052204461032 1.0
+vertex 0.54289623147961 -0.255467574939047 0.0
+vertex 0.525784008026316 -0.289052204461032 0.0
+endloop
+endfacet
+facet normal -0.904827052466017 0.425779291565078 3.55267711680835e-017
+outer loop
+vertex 0.54289623147961 -0.255467574939047 0.0
+vertex 0.525784008026317 -0.289052204461032 1.0
+vertex 0.54289623147961 -0.255467574939047 1.0
+endloop
+endfacet
+facet normal -0.904827052466017 0.425779291565077 3.55267711680835e-017
+outer loop
+vertex 0.54289623147961 -0.255467574939047 1.0
+vertex 0.557865891532949 -0.22087473161081 0.0
+vertex 0.54289623147961 -0.255467574939047 0.0
+endloop
+endfacet
+facet normal -0.929776485888249 0.368124552684684 5.54120439392865e-017
+outer loop
+vertex 0.557865891532949 -0.22087473161081 0.0
+vertex 0.54289623147961 -0.255467574939047 1.0
+vertex 0.55786589153295 -0.22087473161081 1.0
+endloop
+endfacet
+facet normal -0.929776485888249 0.368124552684684 5.54120439392865e-017
+outer loop
+vertex 0.55786589153295 -0.22087473161081 1.0
+vertex 0.570633909777091 -0.185410196624972 0.0
+vertex 0.557865891532949 -0.22087473161081 0.0
+endloop
+endfacet
+facet normal -0.951056516295152 0.309016994374954 6.08049534389171e-017
+outer loop
+vertex 0.570633909777091 -0.185410196624972 0.0
+vertex 0.55786589153295 -0.22087473161081 1.0
+vertex 0.570633909777091 -0.185410196624972 1.0
+endloop
+endfacet
+facet normal -0.951056516295152 0.309016994374954 6.08049534389171e-017
+outer loop
+vertex 0.570633909777091 -0.185410196624972 1.0
+vertex 0.581149896677177 -0.149213932298917 0.0
+vertex 0.570633909777091 -0.185410196624972 0.0
+endloop
+endfacet
+facet normal -0.96858316112863 0.24868988716486 4.92842806697688e-017
+outer loop
+vertex 0.581149896677177 -0.149213932298917 0.0
+vertex 0.570633909777091 -0.185410196624972 1.0
+vertex 0.581149896677178 -0.149213932298917 1.0
+endloop
+endfacet
+facet normal -0.96858316112863 0.24868988716486 4.92842806697688e-017
+outer loop
+vertex 0.581149896677178 -0.149213932298917 1.0
+vertex 0.589372350437212 -0.112428788751439 0.0
+vertex 0.581149896677177 -0.149213932298917 0.0
+endloop
+endfacet
+facet normal -0.982287250728687 0.187381314585732 3.23211427266583e-017
+outer loop
+vertex 0.589372350437212 -0.112428788751439 0.0
+vertex 0.581149896677178 -0.149213932298917 1.0
+vertex 0.589372350437212 -0.112428788751439 1.0
+endloop
+endfacet
+facet normal -0.982287250728687 0.187381314585732 3.23211427266583e-017
+outer loop
+vertex 0.589372350437212 -0.112428788751439 1.0
+vertex 0.595268820788686 -0.0751999401385873 0.0
+vertex 0.589372350437212 -0.112428788751439 0.0
+endloop
+endfacet
+facet normal -0.992114701314477 0.125333233564313 1.25864819182493e-017
+outer loop
+vertex 0.595268820788686 -0.0751999401385873 0.0
+vertex 0.589372350437212 -0.112428788751439 1.0
+vertex 0.595268820788686 -0.0751999401385869 1.0
+endloop
+endfacet
+facet normal -0.992114701314477 0.125333233564313 1.25864819182493e-017
+outer loop
+vertex 0.595268820788686 -0.0751999401385869 1.0
+vertex 0.598816037056963 -0.0376743117175931 0.0
+vertex 0.595268820788686 -0.0751999401385873 0.0
+endloop
+endfacet
+facet normal -0.998026728428271 0.0627905195293219 -5.38834619956861e-018
+outer loop
+vertex 0.598816037056963 -0.0376743117175931 0.0
+vertex 0.595268820788686 -0.0751999401385869 1.0
+vertex 0.598816037056963 -0.0376743117175926 1.0
+endloop
+endfacet
+facet normal -0.998026728428271 0.0627905195293219 -5.38834619956861e-018
+outer loop
+vertex 0.598816037056963 -0.0376743117175926 1.0
+vertex 0.6 -5.27091391366863e-015 0.0
+vertex 0.598816037056963 -0.0376743117175931 0.0
+endloop
+endfacet
+facet normal -1.0 8.19839115295825e-015 -8.58678371318199e-020
+outer loop
+vertex 0.6 -5.27091391366863e-015 0.0
+vertex 0.598816037056963 -0.0376743117175926 1.0
+vertex 0.6 -4.82478640373429e-015 1.0
+endloop
+endfacet
+facet normal -1.0 8.18071268146939e-015 -8.5867837131811e-020
+outer loop
+vertex 0.6 -4.82478640373429e-015 1.0
+vertex 0.598816037056963 0.0376743117175826 0.0
+vertex 0.6 -5.27091391366863e-015 0.0
+endloop
+endfacet
+facet normal -0.998026728428272 -0.062790519529306 7.04324421992328e-017
+outer loop
+vertex 0.598816037056963 0.0376743117175826 0.0
+vertex 0.6 -4.82478640373429e-015 1.0
+vertex 0.598816037056963 0.037674311717583 1.0
+endloop
+endfacet
+facet normal -0.998026728428272 -0.0627905195293061 7.04324421992328e-017
+outer loop
+vertex 0.598816037056963 0.037674311717583 1.0
+vertex 0.595268820788687 0.0751999401385825 0.0
+vertex 0.598816037056963 0.0376743117175826 0.0
+endloop
+endfacet
+facet normal -0.992114701314478 -0.125333233564298 8.59253320205408e-017
+outer loop
+vertex 0.595268820788687 0.0751999401385825 0.0
+vertex 0.598816037056963 0.037674311717583 1.0
+vertex 0.595268820788687 0.0751999401385773 1.0
+endloop
+endfacet
+facet normal -0.982287250728689 -0.187381314585721 -9.13718452387872e-018
+outer loop
+vertex 0.589372350437214 0.112428788751429 1.0
+vertex 0.595268820788687 0.0751999401385825 0.0
+vertex 0.595268820788687 0.0751999401385773 1.0
+endloop
+endfacet
+facet normal -0.992114701314478 -0.125333233564298 8.59253320205408e-017
+outer loop
+vertex 0.595268820788687 0.0751999401385825 0.0
+vertex 0.589372350437214 0.112428788751429 1.0
+vertex 0.589372350437213 0.112428788751435 0.0
+endloop
+endfacet
+endsolid test
