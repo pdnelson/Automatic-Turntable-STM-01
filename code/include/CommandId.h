@@ -18,7 +18,8 @@ enum CommandId {
     HomeClutch =        13,
     SetClutch =         14,
     CalibrationMaint =  15,
-    ScanRecord =        16
+    ScanRecord =        16,
+    AlignRecordSensor = 17
 };
 
 #endif

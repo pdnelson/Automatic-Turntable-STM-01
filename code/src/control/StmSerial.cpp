@@ -19,6 +19,7 @@
 #include <EncoderPollSpeed.h>
 #include <SubCommandId.h>
 #include <CmdScanRecord.h>
+#include <CmdAlignRecordSensor.h>
 
 StmSerial::StmSerial(TurntableState* state) {
     this->state = state;
@@ -77,6 +78,7 @@ void StmSerial::readSerialData(Stream& stream) {
                 case ExternalCommand::ActionPlayAtTrackIndex:   state->recordProfile.playAtTrackIndex(stream.read());   break;
                 case ExternalCommand::ActionCalibrationMaint:   state->beginMaintCalibrationRoutine();                  break;
                 case ExternalCommand::ActionScanRecord:         processScanRecord();                                    break;
+                case ExternalCommand::ActionAlignRecordSensor:  processAlignRecordSensor();                             break;
                 
                 // Set Commands
                 case ExternalCommand::SetSpeed:                 state->updateSpeed((TurntableSpeed)stream.read());      break;
@@ -115,6 +117,8 @@ void StmSerial::readSerialData(Stream& stream) {
                 case ExternalCommand::GetRecordSensorTab:       processGetRecordSensorTab(stream);                      break;
                 case ExternalCommand::GetRecordProfile:         processGetRecordProfile(stream);                        break;
                 case ExternalCommand::GetRecordProfileBounds:   processGetRecordProfileBounds(stream);                  break;
+                case ExternalCommand::GetLastAlignment:         processGetLastAlignment(stream);                        break;
+                case ExternalCommand::GetAlignmentResult:       processGetAlignmentResult(stream);                      break;
             }
         }
     }
@@ -171,6 +175,10 @@ void StmSerial::processGoToPositionV(Stream& stream) {
 
 void StmSerial::processScanRecord() {
     state->currentCommand = std::make_unique<CmdScanRecord>(state);
+}
+
+void StmSerial::processAlignRecordSensor() {
+    state->currentCommand = std::make_unique<CmdAlignRecordSensor>(state);
 }
 
 void StmSerial::processMoveNStepsV(Stream& stream) {
@@ -574,6 +582,44 @@ void StmSerial::processGetRecordProfileBounds(Stream& stream) {
     data[2] = scanEnd & 0x00FF;
     data[3] = (scanEnd >> 8) & 0x00FF;
     
+    stream.write(data, dataSize);
+}
+
+void StmSerial::processGetLastAlignment(Stream& stream) {
+    uint16_t dataSize = (ALIGNMENT_POINT_COUNT * 2) + 2;
+    byte data[dataSize];
+
+    data[0] = SERIAL_ADVANCED_START_KEY;
+
+    uint16_t dataIndex = 1;
+    uint16_t alignmentIndex = 0;
+
+    while(ALIGNMENT_POINT_COUNT > alignmentIndex) {
+        data[dataIndex] = state->calibration.lastAlignment[alignmentIndex] & 0x00FF;
+        data[dataIndex + 1] = (state->calibration.lastAlignment[alignmentIndex] >> 8) & 0x00FF;
+
+       alignmentIndex++;
+        dataIndex += 2;
+    }
+
+    data[dataSize - 1] = SERIAL_ADVANCED_END_KEY;
+
+    stream.write(data, dataSize);
+}
+
+void StmSerial::processGetAlignmentResult(Stream& stream) {
+    uint16_t dataSize = 6;
+    byte data[dataSize];
+
+    data[0] = state->calibration.maxAlignmentIntensityStart & 0x00FF;
+    data[1] = (state->calibration.maxAlignmentIntensityStart >> 8) & 0x00FF;
+
+    data[2] = state->calibration.maxAlignmentIntensityEnd & 0x00FF;
+    data[3] = (state->calibration.maxAlignmentIntensityEnd >> 8) & 0x00FF;
+
+    data[4] = state->calibration.verticalUpperLimit & 0x00FF;
+    data[5] = (state->calibration.verticalUpperLimit >> 8) & 0x00FF;
+
     stream.write(data, dataSize);
 }
 

@@ -43,6 +43,7 @@ class StmSerial {
         void processStepHorizontally(Stream& stream);
         void processGoToPositionH(Stream& stream);
         void processGoToPositionV(Stream& stream);
+        void processAlignRecordSensor();
         void processScanRecord();
         void processSetCustomSpeed(Stream& stream);
         void processSetAzEncoderZero(Stream& stream);
@@ -63,6 +64,8 @@ class StmSerial {
         void processGetRecordSensorTab(Stream& stream);
         void processGetRecordProfile(Stream& stream);
         void processGetRecordProfileBounds(Stream& stream);
+        void processGetLastAlignment(Stream& stream);
+        void processGetAlignmentResult(Stream& stream);
         void clearCommand();
 
         int16_t readInt16(Stream& stream);

@@ -5,7 +5,7 @@
 #include <BasePersistence.h>
 
 CalibrationValues::CalibrationValues() : BasePersistence() {
-    // Do nothing (For now...)
+    clearLastAlignment();
 }
 
 void CalibrationValues::load() {
@@ -34,4 +34,55 @@ void CalibrationValues::persist() {
     writeTwoByteValueIfChanged(EEPROM_10_IN_START_ADDR, in10);
     writeTwoByteValueIfChanged(EEPROM_12_IN_START_ADDR, in12);
     writeTwoByteValueIfChanged(EEPROM_RECORD_SCAN_END_ADDR, scanEndPosition);
+}
+
+void CalibrationValues::clearLastAlignment() {
+    for(int i = 0; i < ALIGNMENT_POINT_COUNT; i++) {
+        lastAlignment[i] = 0;
+        lastAlignmentPollCount[i] = 0;
+    }
+    maxAlignmentIntensityEnd = 0;
+    maxAlignmentIntensityStart = 0;
+}
+
+void CalibrationValues::averageLastAlignment() {
+    // yeah I know this is copy-pasted from RecordProfile::averageProfile. Sue me! This was easier than
+    // figuring out how to make a static method and pass an array as a parameter. Or maybe that isn't that hard.
+    // I don't know, I didn't research it at all, but this works, so it's staying for now (or forever).
+    for(uint16_t i = 0; i < ALIGNMENT_POINT_COUNT; i++) {
+        if(lastAlignmentPollCount[i] == 0) {
+            // Position 0 needs to look ahead to the first collected data point
+            if(i == 0) {
+                uint16_t lookAheadCounter = 0;
+                while(lastAlignmentPollCount[lookAheadCounter] == 0) {
+                    lookAheadCounter++;
+                }
+
+                lastAlignment[0] = lastAlignment[lookAheadCounter] / lastAlignmentPollCount[lookAheadCounter];
+            } else {
+                lastAlignment[i] = lastAlignment[i - 1];
+            }
+        } else {
+            lastAlignment[i] = lastAlignment[i] / lastAlignmentPollCount[i];
+        }
+    }
+}
+
+void CalibrationValues::setUpperLimitBasedOnAlignment() {
+    uint16_t i = 0;
+
+    while(maxAlignmentIntensityEnd == 0 && i < 1024) {
+        if(maxAlignmentIntensityStart == 0 && lastAlignment[i] == 1023) {
+            maxAlignmentIntensityStart = i;
+        } else if(maxAlignmentIntensityStart != 0 && lastAlignment[i] < 1023) {
+            maxAlignmentIntensityEnd = i - 1;
+        }
+
+        i++;
+    }
+
+    if(maxAlignmentIntensityStart > 0 && maxAlignmentIntensityEnd > maxAlignmentIntensityStart) {
+        uint16_t maximumIntensityAlignmentHeight = maxAlignmentIntensityEnd - maxAlignmentIntensityStart;
+        verticalUpperLimit = maxAlignmentIntensityEnd - (maximumIntensityAlignmentHeight / 2);
+    }
 }

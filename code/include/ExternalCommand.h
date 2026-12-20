@@ -20,6 +20,7 @@ enum ExternalCommand {
     ActionPlayAtTrackIndex = 13,
     ActionCalibrationMaint = 14,
     ActionScanRecord = 15,
+    ActionAlignRecordSensor = 16,
 
     // Data/setting set commands (31-100)
     SetSpeed = 31,
@@ -57,7 +58,9 @@ enum ExternalCommand {
     GetProfilePlaylist = 113,
     GetRecordSensorTab = 114,
     GetRecordProfile = 115,
-    GetRecordProfileBounds = 116
+    GetRecordProfileBounds = 116,
+    GetLastAlignment = 117,
+    GetAlignmentResult = 118
 };
 
 #endif
