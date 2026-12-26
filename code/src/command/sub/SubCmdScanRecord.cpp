@@ -35,8 +35,6 @@ CommandResult SubCmdScanRecord::doExecute() {
 void SubCmdScanRecord::doUninitialize() {
     baseUninitialize();
     state->recordProfile.averageProfile();
-    //state->recordProfile.findLargestVariance();
-    state->recordProfile.filterNoisePeaks();
     state->outputShift.setValue(StmShiftPin::LedHeadshellIR, false);
 }
 

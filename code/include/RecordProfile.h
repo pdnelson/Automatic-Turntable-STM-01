@@ -75,8 +75,6 @@ class RecordProfile {
 
         void collectRawDataPoint();
         void averageProfile();
-        void findLargestVariance();
-        void filterNoisePeaks();
 
         int8_t currentPlaylistIndex = -1;
 
