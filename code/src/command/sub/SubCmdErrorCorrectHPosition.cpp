@@ -36,8 +36,8 @@ CommandResult SubCmdErrorCorrectHPosition::doExecute() {
     }
 
     if(
-        (direction == AzimuthDirection::Clockwise && state->azEncoder.getNormalizedPosition() >= destinationEncoderPosition) ||
-        (direction == AzimuthDirection::CounterClockwise && state->azEncoder.getNormalizedPosition() <= destinationEncoderPosition)
+        (direction == AzimuthDirection::Clockwise && state->azEncoder.getNormalizedPosition() >= (destinationEncoderPosition - encoderTolerance)) ||
+        (direction == AzimuthDirection::CounterClockwise && state->azEncoder.getNormalizedPosition() <= (destinationEncoderPosition + encoderTolerance))
     ) {
         return CommandResult::Success;
     } else {
