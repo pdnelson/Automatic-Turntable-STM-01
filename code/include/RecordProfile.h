@@ -75,6 +75,8 @@ class RecordProfile {
 
         void collectRawDataPoint();
         void averageProfile();
+        void findLargestVariance();
+        void filterNoisePeaks();
 
         int8_t currentPlaylistIndex = -1;
 
@@ -96,6 +98,7 @@ class RecordProfile {
 
         uint16_t profilePollCount[PROFILE_MAX_SIZE];
         uint32_t profile[PROFILE_MAX_SIZE];
+        uint16_t largestVariance = 0;
 
         bool autoReturn = true;
     

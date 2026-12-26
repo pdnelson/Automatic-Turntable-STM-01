@@ -27,6 +27,8 @@ void RecordProfile::clearProfile() {
     }
     normalizedProfileSize = 0;
 
+    largestVariance = 0;
+
     clearPlaylist();
 }
 
@@ -247,6 +249,52 @@ void RecordProfile::averageProfile() {
             }
         } else {
             profile[i] = profile[i] / profilePollCount[i];
+        }
+    }
+}
+
+void RecordProfile::findLargestVariance() {
+    uint16_t firstVariance = 0;
+
+    uint16_t profileRange = state->calibration.scanEndPosition - state->calibration.home;
+    for(uint16_t i = 0; i < (profileRange - 1); i++) {
+        if(profile[i + 1] > profile[i]) {
+            uint16_t difference = profile[i + 1] - profile[i];
+            if(difference > firstVariance) {
+                firstVariance = difference;
+            }
+        }
+    }
+
+    for(uint16_t i = 0; i < (profileRange - 1); i++) {
+        if(profile[i + 1] > profile[i]) {
+            uint16_t difference = profile[i + 1] - profile[i];
+            if(difference > largestVariance && difference < firstVariance) {
+                largestVariance = difference;
+            }
+        }
+    }
+}
+
+void RecordProfile::filterNoisePeaks() {
+    uint16_t profileRange = state->calibration.scanEndPosition - state->calibration.home;
+
+    // peaks that are 1 tick width
+    for(uint16_t i = 1; i < (profileRange - 1); i++) {
+        if(profile[i] > profile[i - 1] && profile[i] > profile[i + 1]) {
+            uint16_t lowerDifference = profile[i] - profile[i - 1];
+            uint16_t upperDifference = profile[i] - profile[i + 1];
+
+            if(lowerDifference >= 1 && upperDifference >= 1) {
+                profile[i] = profile[i] - (lowerDifference / 1.6);
+            }
+        } else if(profile[i] < profile[i - 1] && profile[i] < profile[i + 1]) {
+            uint16_t lowerDifference = profile[i - 1] - profile[i];
+            uint16_t upperDifference = profile[i + 1] - profile[i];
+
+            if(lowerDifference >= 5 && upperDifference >= 5) {
+                profile[i] = profile[i] + (lowerDifference / 1.6);
+            }
         }
     }
 }
