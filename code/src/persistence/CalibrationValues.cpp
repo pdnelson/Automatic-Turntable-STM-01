@@ -78,6 +78,12 @@ void CalibrationValues::setUpperLimitBasedOnAlignment() {
             maxAlignmentIntensityEnd = i - 1;
         }
 
+        // If the start and end got set, and they are less than 10 away from each other, zero them out and continue
+        if(maxAlignmentIntensityEnd != 0 && maxAlignmentIntensityStart != 0 && (maxAlignmentIntensityEnd - maxAlignmentIntensityStart) < 20) {
+            maxAlignmentIntensityStart = 0;
+            maxAlignmentIntensityEnd = 0;
+        }
+
         i++;
     }
 
