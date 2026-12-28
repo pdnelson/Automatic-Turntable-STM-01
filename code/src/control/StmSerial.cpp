@@ -20,6 +20,7 @@
 #include <SubCommandId.h>
 #include <CmdScanRecord.h>
 #include <CmdAlignRecordSensor.h>
+#include <LaserStatus.h>
 
 StmSerial::StmSerial(TurntableState* state) {
     this->state = state;
@@ -636,7 +637,7 @@ void StmSerial::clearCommand() {
     state->outputShift.setValue(StmShiftPin::LedPlayStatus, false);
     state->outputShift.setValue(StmShiftPin::LedPlayStatus, false);
     state->outputShift.setValue(StmShiftPin::AudioCutOff, true);
-    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, false);
+    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, LaserStatus::LaserOff);
     state->verticalStepper.releaseMotorCurrent();
     state->horizontalStepper.sleep();
     state->azEncoder.setPollSpeed(EncoderPollSpeed::PollHErrorCorrect);

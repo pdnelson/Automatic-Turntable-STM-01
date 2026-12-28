@@ -19,16 +19,6 @@ StmShift::StmShift(uint8_t sda, uint8_t scl) {
     Wire2.write(BANK_B_MODE);
     Wire2.write(OUTPUT_MODE);
     Wire2.endTransmission();
-
-    Wire2.beginTransmission(SHIFT_START_ADDR);
-    Wire2.write(BANK_A_WRITE);
-    Wire2.write(CLEAR_BANK);
-    Wire2.endTransmission();
-
-    Wire2.beginTransmission(SHIFT_START_ADDR);
-    Wire2.write(BANK_B_WRITE);
-    Wire2.write(CLEAR_BANK);
-    Wire2.endTransmission();
 }
 
 void StmShift::monitor() {

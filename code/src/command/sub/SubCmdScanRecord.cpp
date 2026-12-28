@@ -5,6 +5,7 @@
 #include <SubCommandId.h>
 #include <AzimuthDirection.h>
 #include <CommandResult.h>
+#include <LaserStatus.h>
 
 SubCmdScanRecord::SubCmdScanRecord(TurntableState* state, float speed) : BaseHorizontalMovementSubCommand(state, speed) {
 }
@@ -12,7 +13,7 @@ SubCmdScanRecord::SubCmdScanRecord(TurntableState* state, float speed) : BaseHor
 void SubCmdScanRecord::doInitialize() {
     state->horizontalStepper.setDirection(AzimuthDirection::Clockwise);
     state->horizontalStepper.setSpeed(speed);
-    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, true);
+    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, LaserStatus::LaserOn);
 }
 
 CommandResult SubCmdScanRecord::doExecute() {
@@ -35,7 +36,7 @@ CommandResult SubCmdScanRecord::doExecute() {
 void SubCmdScanRecord::doUninitialize() {
     baseUninitialize();
     state->recordProfile.averageProfile();
-    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, false);
+    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, LaserStatus::LaserOff);
 }
 
 SubCommandId SubCmdScanRecord::getSubCommandId() {

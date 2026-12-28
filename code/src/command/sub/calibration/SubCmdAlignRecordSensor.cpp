@@ -3,6 +3,7 @@
 #include <TurntableState.h>
 #include <SubCommandId.h>
 #include <CalibrationValues.h>
+#include <LaserStatus.h>
 
 SubCmdAlignRecordSensor::SubCmdAlignRecordSensor(TurntableState* state) : BaseLiftSubCommand(state, 0, 2, false) {
 }
@@ -15,7 +16,7 @@ void SubCmdAlignRecordSensor::doInitialize() {
     baseInitialize();
     state->verticalStepper.setDirection(VerticalDirection::Up);
     state->calibration.clearLastAlignment();
-    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, true);
+    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, LaserStatus::LaserOn);
 }
 
 CommandResult SubCmdAlignRecordSensor::doExecute() {
@@ -40,7 +41,7 @@ CommandResult SubCmdAlignRecordSensor::doExecute() {
 }
 
 void SubCmdAlignRecordSensor::doUninitialize() {
-    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, false);
+    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, LaserStatus::LaserOff);
     state->calibration.averageLastAlignment();
     state->calibration.setUpperLimitBasedOnAlignment();
     state->calibration.persist();

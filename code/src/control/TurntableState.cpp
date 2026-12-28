@@ -24,6 +24,7 @@
 #include <CmdMaintCalibration.h>
 #include <CmdSetAzClutch.h>
 #include <CmdHomeAzClutch.h>
+#include <LaserStatus.h>
 
 TurntableState::TurntableState() : 
     outputShift(Pin::ReservedI2CSda, Pin::ReservedI2CScl),
@@ -47,6 +48,9 @@ TurntableState::TurntableState() :
 
     // Turn on the power LED
     outputShift.setValue(StmShiftPin::LedPower, true);
+
+    // Turn off the laser LED
+    outputShift.setValue(StmShiftPin::LedHeadshellLaser, LaserStatus::LaserOff);
 
     settings.load();
 
