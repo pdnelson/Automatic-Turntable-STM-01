@@ -98,6 +98,7 @@ void StmSerial::readSerialData(Stream& stream) {
                 case ExternalCommand::SetPositionAtProfileIndex:processSetPositionAtProfileIndex(stream);               break;
                 case ExternalCommand::SetToggleAutoReturn:      processSetToggleAutoReturn();                           break;
                 case ExternalCommand::SetCalibrationValues:     processSetCalibrationValues(stream);                    break;
+                case ExternalCommand::SetToggleLaser:           processSetToggleLaser();
 
                 // Get Commands
                 case ExternalCommand::GetHorizontalEncoderPos:  processGetHorizontalEncoderPos(stream);                 break;
@@ -251,6 +252,10 @@ void StmSerial::processSetCalibrationValues(Stream& stream) {
     state->calibration.persist();
 }
 
+void StmSerial::processSetToggleLaser() {
+    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, !state->outputShift.getValue(StmShiftPin::LedHeadshellLaser));
+}
+
 void StmSerial::processGetHorizontalEncoderPos(Stream& stream) {
     uint16_t horizontalPosition = state->azEncoder.getNormalizedPosition();
 
@@ -384,7 +389,7 @@ void StmSerial::processGetAdvancedSuiteData(Stream& stream) {
     data[24] = (photoDiodeValue >> 8) & 0x00FF;
 
     // Headshell LED status
-    data[25] = state->outputShift.getValue(StmShiftPin::LedHeadshellIR);
+    data[25] = state->outputShift.getValue(StmShiftPin::LedHeadshellLaser);
 
     data[26] = SERIAL_ADVANCED_END_KEY;
 
@@ -528,7 +533,7 @@ void StmSerial::processGetRecordSensorTab(Stream& stream) {
     data[2] = (photoDiodeValue >> 8) & 0x00FF;
 
     // Headshell LED status
-    data[3] = state->outputShift.getValue(StmShiftPin::LedHeadshellIR);
+    data[3] = state->outputShift.getValue(StmShiftPin::LedHeadshellLaser);
 
     // Current H Position
     uint16_t horizontalPosition = state->azEncoder.getNormalizedPosition();
@@ -631,7 +636,7 @@ void StmSerial::clearCommand() {
     state->outputShift.setValue(StmShiftPin::LedPlayStatus, false);
     state->outputShift.setValue(StmShiftPin::LedPlayStatus, false);
     state->outputShift.setValue(StmShiftPin::AudioCutOff, true);
-    state->outputShift.setValue(StmShiftPin::LedHeadshellIR, false);
+    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, false);
     state->verticalStepper.releaseMotorCurrent();
     state->horizontalStepper.sleep();
     state->azEncoder.setPollSpeed(EncoderPollSpeed::PollHErrorCorrect);

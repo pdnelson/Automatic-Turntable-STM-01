@@ -15,6 +15,7 @@ void SubCmdAlignRecordSensor::doInitialize() {
     baseInitialize();
     state->verticalStepper.setDirection(VerticalDirection::Up);
     state->calibration.clearLastAlignment();
+    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, true);
 }
 
 CommandResult SubCmdAlignRecordSensor::doExecute() {
@@ -39,6 +40,7 @@ CommandResult SubCmdAlignRecordSensor::doExecute() {
 }
 
 void SubCmdAlignRecordSensor::doUninitialize() {
+    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, false);
     state->calibration.averageLastAlignment();
     state->calibration.setUpperLimitBasedOnAlignment();
     state->calibration.persist();

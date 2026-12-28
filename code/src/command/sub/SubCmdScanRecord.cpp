@@ -12,7 +12,7 @@ SubCmdScanRecord::SubCmdScanRecord(TurntableState* state, float speed) : BaseHor
 void SubCmdScanRecord::doInitialize() {
     state->horizontalStepper.setDirection(AzimuthDirection::Clockwise);
     state->horizontalStepper.setSpeed(speed);
-    state->outputShift.setValue(StmShiftPin::LedHeadshellIR, true);
+    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, true);
 }
 
 CommandResult SubCmdScanRecord::doExecute() {
@@ -35,7 +35,7 @@ CommandResult SubCmdScanRecord::doExecute() {
 void SubCmdScanRecord::doUninitialize() {
     baseUninitialize();
     state->recordProfile.averageProfile();
-    state->outputShift.setValue(StmShiftPin::LedHeadshellIR, false);
+    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, false);
 }
 
 SubCommandId SubCmdScanRecord::getSubCommandId() {

@@ -51,6 +51,7 @@ class StmSerial {
         void processSetPositionAtProfileIndex(Stream& stream);
         void processSetToggleAutoReturn();
         void processSetCalibrationValues(Stream& stream);
+        void processSetToggleLaser();
         void processGetHorizontalEncoderPos(Stream& stream);
         void processGetVerticalEncoderPos(Stream& stream);
         byte processGetCurrentCommand();

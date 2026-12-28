@@ -5,7 +5,7 @@ enum StmShiftPin {
 
     // Bank A
     AudioCutOff = 3,
-    LedHeadshellIR = 4,
+    LedHeadshellLaser = 4,
     LedPower = 5,
     LedPlayStatus = 6,
     LedPauseStatus = 7,

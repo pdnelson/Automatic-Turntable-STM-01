@@ -40,6 +40,7 @@ enum ExternalCommand {
     SetPositionAtProfileIndex = 46,
     SetToggleAutoReturn = 47,
     SetCalibrationValues = 48,
+    SetToggleLaser = 49,
 
     // Data retrieval commands (100+)
     GetVerticalEncoderPos = 100,
