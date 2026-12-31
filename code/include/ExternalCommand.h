@@ -41,6 +41,7 @@ enum ExternalCommand {
     SetToggleAutoReturn = 47,
     SetCalibrationValues = 48,
     SetToggleLaser = 49,
+    SetToggleSensorSensitivity = 50,
 
     // Data retrieval commands (100+)
     GetVerticalEncoderPos = 100,

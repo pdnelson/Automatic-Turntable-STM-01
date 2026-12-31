@@ -1,4 +1,5 @@
 #include <Arduino.h>
+#include <StmShiftPin.h>
 
 #ifndef STMSERIAL_H
 #define STMSERIAL_H
@@ -51,7 +52,7 @@ class StmSerial {
         void processSetPositionAtProfileIndex(Stream& stream);
         void processSetToggleAutoReturn();
         void processSetCalibrationValues(Stream& stream);
-        void processSetToggleLaser();
+        void toggleShiftPin(StmShiftPin pin);
         void processGetHorizontalEncoderPos(Stream& stream);
         void processGetVerticalEncoderPos(Stream& stream);
         byte processGetCurrentCommand();

@@ -61,66 +61,67 @@ void StmSerial::readSerialData(Stream& stream) {
 
             switch(incomingCommand) {
                 // Misc.
-                case ExternalCommand::ConnectionTest:           stream.write(SERIAL_COMMAND_CONNECTION_SUCCESS);        break;
+                case ExternalCommand::ConnectionTest:               stream.write(SERIAL_COMMAND_CONNECTION_SUCCESS);        break;
                 
                 // Action Commands
-                case ExternalCommand::ActionPauseUnPause:       state->pauseOrUnPause();                                break;
-                case ExternalCommand::ActionMoveNStepsH:        processProtoPlay(stream);                               break;
-                case ExternalCommand::ActionToggleClutch:       processToggleClutch();                                  break;
-                case ExternalCommand::ActionStepHorizontally:   processStepHorizontally(stream);                        break;
-                case ExternalCommand::ActionGoToPositionH:      processGoToPositionH(stream);                           break;
-                case ExternalCommand::ActionPlayOrReturn:       state->playOrReturn();                                  break;
-                case ExternalCommand::ActionCalibrateFirst:     state->beginFirstCalibrationRoutine();                  break;
-                case ExternalCommand::ActionGoToPositionV:      processGoToPositionV(stream);                           break;
-                case ExternalCommand::ActionMoveNStepsV:        processMoveNStepsV(stream);                             break;
-                case ExternalCommand::ActionHomeClutch:         state->homeHorizontalClutch();                          break;
-                case ExternalCommand::ActionSkipForward:        state->recordProfile.skipForward();                     break;
-                case ExternalCommand::ActionSkipBackward:       state->recordProfile.skipBackward();                    break;
-                case ExternalCommand::ActionPlayAtTrackIndex:   state->recordProfile.playAtTrackIndex(stream.read());   break;
-                case ExternalCommand::ActionCalibrationMaint:   state->beginMaintCalibrationRoutine();                  break;
-                case ExternalCommand::ActionScanRecord:         processScanRecord();                                    break;
-                case ExternalCommand::ActionAlignRecordSensor:  processAlignRecordSensor();                             break;
+                case ExternalCommand::ActionPauseUnPause:           state->pauseOrUnPause();                                break;
+                case ExternalCommand::ActionMoveNStepsH:            processProtoPlay(stream);                               break;
+                case ExternalCommand::ActionToggleClutch:           processToggleClutch();                                  break;
+                case ExternalCommand::ActionStepHorizontally:       processStepHorizontally(stream);                        break;
+                case ExternalCommand::ActionGoToPositionH:          processGoToPositionH(stream);                           break;
+                case ExternalCommand::ActionPlayOrReturn:           state->playOrReturn();                                  break;
+                case ExternalCommand::ActionCalibrateFirst:         state->beginFirstCalibrationRoutine();                  break;
+                case ExternalCommand::ActionGoToPositionV:          processGoToPositionV(stream);                           break;
+                case ExternalCommand::ActionMoveNStepsV:            processMoveNStepsV(stream);                             break;
+                case ExternalCommand::ActionHomeClutch:             state->homeHorizontalClutch();                          break;
+                case ExternalCommand::ActionSkipForward:            state->recordProfile.skipForward();                     break;
+                case ExternalCommand::ActionSkipBackward:           state->recordProfile.skipBackward();                    break;
+                case ExternalCommand::ActionPlayAtTrackIndex:       state->recordProfile.playAtTrackIndex(stream.read());   break;
+                case ExternalCommand::ActionCalibrationMaint:       state->beginMaintCalibrationRoutine();                  break;
+                case ExternalCommand::ActionScanRecord:             processScanRecord();                                    break;
+                case ExternalCommand::ActionAlignRecordSensor:      processAlignRecordSensor();                             break;
                 
                 // Set Commands
-                case ExternalCommand::SetSpeed:                 state->updateSpeed((TurntableSpeed)stream.read());      break;
-                case ExternalCommand::SetRotateSpeed:           state->rotateSpeed();                                   break;
-                case ExternalCommand::SetCustomSpeed:           processSetCustomSpeed(stream);                          break;
-                case ExternalCommand::SetSize:                  state->updateSize((RecordSize)stream.read());           break;
-                case ExternalCommand::SetRotateSize:            state->rotateSize();                                    break;
-                case ExternalCommand::SetClearActionCommand:    clearCommand();                                         break;
-                case ExternalCommand::SetSaveSettings:          state->saveSettings();                                  break;
-                case ExternalCommand::SetClearPlaylist:         state->recordProfile.clearPlaylist();                   break;
-                case ExternalCommand::SetClearProfile:          state->recordProfile.clearProfile();                    break;
-                case ExternalCommand::SetAddTrackAtPosition:    state->recordProfile.addProfileTrackAtPosition();       break;
-                case ExternalCommand::SetAddProfileToPlaylist:  state->recordProfile.addProfileToPlaylist();            break;
-                case ExternalCommand::SetOverwriteRecordProfile:processSetOverwriteRecordProfile(stream);               break;
-                case ExternalCommand::SetAddToPlaylist:         state->recordProfile.addToPlaylist(stream.read());      break;
-                case ExternalCommand::SetRemovePlaylistTrack:   state->recordProfile.removePlaylistTrack(stream.read());break;
-                case ExternalCommand::SetPositionAtProfileIndex:processSetPositionAtProfileIndex(stream);               break;
-                case ExternalCommand::SetToggleAutoReturn:      processSetToggleAutoReturn();                           break;
-                case ExternalCommand::SetCalibrationValues:     processSetCalibrationValues(stream);                    break;
-                case ExternalCommand::SetToggleLaser:           processSetToggleLaser();
+                case ExternalCommand::SetSpeed:                     state->updateSpeed((TurntableSpeed)stream.read());      break;
+                case ExternalCommand::SetRotateSpeed:               state->rotateSpeed();                                   break;
+                case ExternalCommand::SetCustomSpeed:               processSetCustomSpeed(stream);                          break;
+                case ExternalCommand::SetSize:                      state->updateSize((RecordSize)stream.read());           break;
+                case ExternalCommand::SetRotateSize:                state->rotateSize();                                    break;
+                case ExternalCommand::SetClearActionCommand:        clearCommand();                                         break;
+                case ExternalCommand::SetSaveSettings:              state->saveSettings();                                  break;
+                case ExternalCommand::SetClearPlaylist:             state->recordProfile.clearPlaylist();                   break;
+                case ExternalCommand::SetClearProfile:              state->recordProfile.clearProfile();                    break;
+                case ExternalCommand::SetAddTrackAtPosition:        state->recordProfile.addProfileTrackAtPosition();       break;
+                case ExternalCommand::SetAddProfileToPlaylist:      state->recordProfile.addProfileToPlaylist();            break;
+                case ExternalCommand::SetOverwriteRecordProfile:    processSetOverwriteRecordProfile(stream);               break;
+                case ExternalCommand::SetAddToPlaylist:             state->recordProfile.addToPlaylist(stream.read());      break;
+                case ExternalCommand::SetRemovePlaylistTrack:       state->recordProfile.removePlaylistTrack(stream.read());break;
+                case ExternalCommand::SetPositionAtProfileIndex:    processSetPositionAtProfileIndex(stream);               break;
+                case ExternalCommand::SetToggleAutoReturn:          processSetToggleAutoReturn();                           break;
+                case ExternalCommand::SetCalibrationValues:         processSetCalibrationValues(stream);                    break;
+                case ExternalCommand::SetToggleLaser:               toggleShiftPin(StmShiftPin::LedHeadshellLaser);         break;
+                case ExternalCommand::SetToggleSensorSensitivity:   toggleShiftPin(StmShiftPin::SensorSensitivity);         break;
 
                 // Get Commands
-                case ExternalCommand::GetHorizontalEncoderPos:  processGetHorizontalEncoderPos(stream);                 break;
-                case ExternalCommand::GetVerticalEncoderPos:    processGetVerticalEncoderPos(stream);                   break;
-                case ExternalCommand::GetLiftStatus:            stream.write(state->getLiftStatus());                   break;
-                case ExternalCommand::GetHomeStatus:            stream.write(state->getHomeStatus());                   break;
-                case ExternalCommand::GetCurrentCommand:        stream.write(processGetCurrentCommand());               break;
-                case ExternalCommand::GetCurrentSubCommand:     stream.write(processGetCurrentSubCommand());            break;
-                case ExternalCommand::GetCommandStatus:         stream.write(processGetCommandStatus());                break;
-                case ExternalCommand::GetUpTime:                processGetUpTime(stream);                               break;
-                case ExternalCommand::GetSpeedSetting:          stream.write(state->selectedSpeed);                     break;
-                case ExternalCommand::GetSpeedTarget:           processGetSpeedTarget(stream);                          break;
-                case ExternalCommand::GetSizeSetting:           stream.write(state->settings.size);                     break;
-                case ExternalCommand::GetAdvancedSuiteData:     processGetAdvancedSuiteData(stream);                    break;
-                case ExternalCommand::GetCalibrationValues:     processGetCalibrationValues(stream);                    break;
-                case ExternalCommand::GetProfilePlaylist:       processGetProfilePlaylist(stream);                      break;
-                case ExternalCommand::GetRecordSensorTab:       processGetRecordSensorTab(stream);                      break;
-                case ExternalCommand::GetRecordProfile:         processGetRecordProfile(stream);                        break;
-                case ExternalCommand::GetRecordProfileBounds:   processGetRecordProfileBounds(stream);                  break;
-                case ExternalCommand::GetLastAlignment:         processGetLastAlignment(stream);                        break;
-                case ExternalCommand::GetAlignmentResult:       processGetAlignmentResult(stream);                      break;
+                case ExternalCommand::GetHorizontalEncoderPos:      processGetHorizontalEncoderPos(stream);                 break;
+                case ExternalCommand::GetVerticalEncoderPos:        processGetVerticalEncoderPos(stream);                   break;
+                case ExternalCommand::GetLiftStatus:                stream.write(state->getLiftStatus());                   break;
+                case ExternalCommand::GetHomeStatus:                stream.write(state->getHomeStatus());                   break;
+                case ExternalCommand::GetCurrentCommand:            stream.write(processGetCurrentCommand());               break;
+                case ExternalCommand::GetCurrentSubCommand:         stream.write(processGetCurrentSubCommand());            break;
+                case ExternalCommand::GetCommandStatus:             stream.write(processGetCommandStatus());                break;
+                case ExternalCommand::GetUpTime:                    processGetUpTime(stream);                               break;
+                case ExternalCommand::GetSpeedSetting:              stream.write(state->selectedSpeed);                     break;
+                case ExternalCommand::GetSpeedTarget:               processGetSpeedTarget(stream);                          break;
+                case ExternalCommand::GetSizeSetting:               stream.write(state->settings.size);                     break;
+                case ExternalCommand::GetAdvancedSuiteData:         processGetAdvancedSuiteData(stream);                    break;
+                case ExternalCommand::GetCalibrationValues:         processGetCalibrationValues(stream);                    break;
+                case ExternalCommand::GetProfilePlaylist:           processGetProfilePlaylist(stream);                      break;
+                case ExternalCommand::GetRecordSensorTab:           processGetRecordSensorTab(stream);                      break;
+                case ExternalCommand::GetRecordProfile:             processGetRecordProfile(stream);                        break;
+                case ExternalCommand::GetRecordProfileBounds:       processGetRecordProfileBounds(stream);                  break;
+                case ExternalCommand::GetLastAlignment:             processGetLastAlignment(stream);                        break;
+                case ExternalCommand::GetAlignmentResult:           processGetAlignmentResult(stream);                      break;
             }
         }
     }
@@ -253,8 +254,8 @@ void StmSerial::processSetCalibrationValues(Stream& stream) {
     state->calibration.persist();
 }
 
-void StmSerial::processSetToggleLaser() {
-    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, !state->outputShift.getValue(StmShiftPin::LedHeadshellLaser));
+void StmSerial::toggleShiftPin(StmShiftPin pin) {
+    state->outputShift.setValue(pin, !state->outputShift.getValue(pin));
 }
 
 void StmSerial::processGetHorizontalEncoderPos(Stream& stream) {
@@ -326,7 +327,7 @@ void StmSerial::processGetSpeedTarget(Stream& stream) {
 }
 
 void StmSerial::processGetAdvancedSuiteData(Stream& stream) {
-    uint8_t dataSize = 27;
+    uint8_t dataSize = 28;
     byte data[dataSize];
 
     data[0] = SERIAL_ADVANCED_START_KEY;
@@ -392,7 +393,9 @@ void StmSerial::processGetAdvancedSuiteData(Stream& stream) {
     // Headshell LED status
     data[25] = state->outputShift.getValue(StmShiftPin::LedHeadshellLaser);
 
-    data[26] = SERIAL_ADVANCED_END_KEY;
+    data[26] = state->outputShift.getValue(StmShiftPin::SensorSensitivity);
+
+    data[27] = SERIAL_ADVANCED_END_KEY;
 
     stream.write(data, dataSize);
 }
@@ -523,7 +526,7 @@ void StmSerial::processGetProfilePlaylist(Stream& stream) {
 }
 
 void StmSerial::processGetRecordSensorTab(Stream& stream) {
-    uint8_t dataSize = 7;
+    uint8_t dataSize = 8;
     byte data[dataSize];
 
     data[0] = SERIAL_ADVANCED_START_KEY;
@@ -540,6 +543,8 @@ void StmSerial::processGetRecordSensorTab(Stream& stream) {
     uint16_t horizontalPosition = state->azEncoder.getNormalizedPosition();
     data[4] = horizontalPosition & 0x00FF;
     data[5] = (horizontalPosition >> 8) & 0x00FF;
+
+    data[6] = state->outputShift.getValue(StmShiftPin::SensorSensitivity);
 
     data[dataSize - 1] = SERIAL_ADVANCED_END_KEY;
 

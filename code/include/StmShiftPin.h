@@ -4,6 +4,7 @@
 enum StmShiftPin {
 
     // Bank A
+    SensorSensitivity = 2,
     AudioCutOff = 3,
     LedHeadshellLaser = 4,
     LedPower = 5,
