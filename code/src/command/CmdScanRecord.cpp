@@ -15,7 +15,7 @@ CmdScanRecord::CmdScanRecord(TurntableState* state) : BaseTurntableCommand(state
 
     // If it's homed, we can scan immediately
     if(state->getHomeStatus() == HomeStatus::Homed) {
-        subCommands = std::make_shared<SubCmdGoToPositionVAndSetClutch>(state, state->calibration.verticalUpperLimit, LIFT_UP_SPEED, false, ClutchStatus::Engaged, true)
+        subCommands = std::make_shared<SubCmdGoToPositionVAndSetClutch>(state, state->calibration.verticalUpperLimit, LIFT_UP_SPEED, false, ClutchStatus::Engaged, false)
             ->next(std::make_shared<SubCmdSetEncoderPollSpeed>(state, EncoderPollSpeed::PollHErrorCorrect))
             ->next(std::make_shared<SubCmdScanRecord>(state, SCAN_SPEED, false))
             ->next(std::make_shared<SubCmdScanRecord>(state, SCAN_SPEED, true))
@@ -25,7 +25,7 @@ CmdScanRecord::CmdScanRecord(TurntableState* state) : BaseTurntableCommand(state
     // Otherwise, we have to home the tonearm first
     else {
         // homing
-        subCommands = std::make_shared<SubCmdGoToPositionVAndSetClutch>(state, state->calibration.verticalUpperLimit, LIFT_UP_SPEED, false, ClutchStatus::Engaged, true)
+        subCommands = std::make_shared<SubCmdGoToPositionVAndSetClutch>(state, state->calibration.verticalUpperLimit, LIFT_UP_SPEED, false, ClutchStatus::Engaged, false)
             ->next(std::make_shared<SubCmdSetEncoderPollSpeed>(state, EncoderPollSpeed::PollHMovementStandard))
             ->next(std::make_shared<SubCmdGoToPositionH>(state, state->calibration.home, 0, SPEED_AUTOMATIC))
             ->next(std::make_shared<SubCmdSetEncoderPollSpeed>(state, EncoderPollSpeed::PollHErrorCorrect))
