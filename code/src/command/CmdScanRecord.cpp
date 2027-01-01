@@ -17,7 +17,8 @@ CmdScanRecord::CmdScanRecord(TurntableState* state) : BaseTurntableCommand(state
     if(state->getHomeStatus() == HomeStatus::Homed) {
         subCommands = std::make_shared<SubCmdGoToPositionVAndSetClutch>(state, state->calibration.verticalUpperLimit, LIFT_UP_SPEED, false, ClutchStatus::Engaged, true)
             ->next(std::make_shared<SubCmdSetEncoderPollSpeed>(state, EncoderPollSpeed::PollHErrorCorrect))
-            ->next(std::make_shared<SubCmdScanRecord>(state, SCAN_SPEED))
+            ->next(std::make_shared<SubCmdScanRecord>(state, SCAN_SPEED, false))
+            ->next(std::make_shared<SubCmdScanRecord>(state, SCAN_SPEED, true))
             ->next(std::make_shared<SubCmdSetEncoderPollSpeed>(state, EncoderPollSpeed::PollNormal));
     } 
     
@@ -31,7 +32,8 @@ CmdScanRecord::CmdScanRecord(TurntableState* state) : BaseTurntableCommand(state
             ->next(std::make_shared<SubCmdErrorCorrectHPosition>(state, state->calibration.home, 0, 2))
 
             // scanning
-            ->next(std::make_shared<SubCmdScanRecord>(state, SCAN_SPEED))
+            ->next(std::make_shared<SubCmdScanRecord>(state, SCAN_SPEED, false))
+            ->next(std::make_shared<SubCmdScanRecord>(state, SCAN_SPEED, true))
             ->next(std::make_shared<SubCmdSetEncoderPollSpeed>(state, EncoderPollSpeed::PollNormal));
     }
 
@@ -46,6 +48,7 @@ void CmdScanRecord::doInitialize() {
     state->outputShift.setValue(StmShiftPin::LedPlayStatus, true);
     state->outputShift.setValue(StmShiftPin::AudioCutOff, true);
     state->recordProfile.clearProfile();
+    state->recordProfile.needsScannedWithLowerSensitivity = false;
 }
 
 void CmdScanRecord::doUninitialize() {

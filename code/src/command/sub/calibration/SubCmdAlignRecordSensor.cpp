@@ -4,6 +4,7 @@
 #include <SubCommandId.h>
 #include <CalibrationValues.h>
 #include <LaserStatus.h>
+#include <SensorSensitivitySetting.h>
 
 SubCmdAlignRecordSensor::SubCmdAlignRecordSensor(TurntableState* state) : BaseLiftSubCommand(state, 0, 2, false) {
 }
@@ -17,6 +18,7 @@ void SubCmdAlignRecordSensor::doInitialize() {
     state->verticalStepper.setDirection(VerticalDirection::Up);
     state->calibration.clearLastAlignment();
     state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, LaserStatus::LaserOn);
+    state->outputShift.setValue(StmShiftPin::SensorSensitivity, SensorSensitivitySetting::SensitivityNormal);
 }
 
 CommandResult SubCmdAlignRecordSensor::doExecute() {

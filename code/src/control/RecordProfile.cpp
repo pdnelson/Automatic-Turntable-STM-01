@@ -27,8 +27,6 @@ void RecordProfile::clearProfile() {
     }
     normalizedProfileSize = 0;
 
-    largestVariance = 0;
-
     clearPlaylist();
 }
 
@@ -250,6 +248,24 @@ void RecordProfile::averageProfile() {
         } else {
             profile[i] = profile[i] / profilePollCount[i];
         }
+    }
+}
+
+void RecordProfile::calculateIfNeedsScannedWithLowerIntensity() {
+    uint16_t i = 0;
+    uint16_t profileRange = state->calibration.scanEndPosition - state->calibration.home;
+    uint16_t saturatedPointCount = 0;
+
+    while(saturatedPointCount < SATURATED_DATA_POINT_LIMIT && i < profileRange) {
+        if(profile[i] == 1023) {
+            saturatedPointCount++;
+        }
+
+        i++;
+    }
+
+    if(saturatedPointCount == SATURATED_DATA_POINT_LIMIT) {
+        needsScannedWithLowerSensitivity = true;
     }
 }
 

@@ -6,14 +6,32 @@
 #include <AzimuthDirection.h>
 #include <CommandResult.h>
 #include <LaserStatus.h>
+#include <SensorSensitivitySetting.h>
 
-SubCmdScanRecord::SubCmdScanRecord(TurntableState* state, float speed) : BaseHorizontalMovementSubCommand(state, speed) {
+SubCmdScanRecord::SubCmdScanRecord(TurntableState* state, float speed, bool alternateSensitivityFirstRun) : BaseHorizontalMovementSubCommand(state, speed) {
+    this->alternateSensitivityFirstRun = alternateSensitivityFirstRun;
 }
 
 void SubCmdScanRecord::doInitialize() {
-    state->horizontalStepper.setDirection(AzimuthDirection::Clockwise);
-    state->horizontalStepper.setSpeed(speed);
-    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, LaserStatus::LaserOn);
+    // If we need to do a second run with different intensity, set up to do that
+    if(!alternateSensitivityFirstRun || (alternateSensitivityFirstRun && state->recordProfile.needsScannedWithLowerSensitivity)) {
+        // If the tonearm is within 50 encoder ticks from home, then scan to the center
+        bool scanToCenter = (state->azEncoder.getNormalizedPosition() - 50) < state->calibration.home;
+
+        direction = scanToCenter ? AzimuthDirection::Clockwise : AzimuthDirection::CounterClockwise;
+        state->horizontalStepper.setDirection(direction);
+        state->horizontalStepper.setSpeed(speed);
+        destinationPosition = scanToCenter ? state->calibration.scanEndPosition : state->calibration.home;
+
+        state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, LaserStatus::LaserOn);
+        state->outputShift.setValue(StmShiftPin::SensorSensitivity, state->recordProfile.needsScannedWithLowerSensitivity ? SensorSensitivitySetting::SensitivityLow : SensorSensitivitySetting::SensitivityNormal);
+    } 
+    
+    // Otherwise, no-op
+    else {
+        skippedScan = true;
+        result = CommandResult::Success;
+    }
 }
 
 CommandResult SubCmdScanRecord::doExecute() {
@@ -26,7 +44,10 @@ CommandResult SubCmdScanRecord::doExecute() {
         lastDataPointCollectedMicros = state->clockMicros;
     }
 
-    if(state->azEncoder.getNormalizedPosition() >= state->calibration.scanEndPosition) {
+    if(
+        (direction == AzimuthDirection::Clockwise && state->azEncoder.getNormalizedPosition() >= destinationPosition) ||
+        (direction == AzimuthDirection::CounterClockwise && state->azEncoder.getNormalizedPosition() <= destinationPosition)
+    ) {
         return CommandResult::Success;
     } else {
         return CommandResult::Running; 
@@ -35,8 +56,17 @@ CommandResult SubCmdScanRecord::doExecute() {
 
 void SubCmdScanRecord::doUninitialize() {
     baseUninitialize();
-    state->recordProfile.averageProfile();
-    state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, LaserStatus::LaserOff);
+    if(!skippedScan) {
+        state->recordProfile.averageProfile();
+        state->recordProfile.calculateIfNeedsScannedWithLowerIntensity();
+
+        // Only shut the laser off if we're done scanning. If we need to scan at a lower intensity, leave it on so it doesn't flash
+        if(!state->recordProfile.needsScannedWithLowerSensitivity || alternateSensitivityFirstRun) {
+            state->outputShift.setValue(StmShiftPin::LedHeadshellLaser, LaserStatus::LaserOff);
+        } else {
+            state->recordProfile.clearProfile();
+        }
+    }
 }
 
 SubCommandId SubCmdScanRecord::getSubCommandId() {

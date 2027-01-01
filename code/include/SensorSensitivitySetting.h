@@ -2,8 +2,8 @@
 #define SENSORSENSITIVITYSETTING_H
 
 enum SensorSensitivitySetting {
-    Normal = 0,
-    Low = 1
+    SensitivityNormal = 0,
+    SensitivityLow = 1
 };
 
 #endif

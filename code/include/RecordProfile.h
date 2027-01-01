@@ -10,6 +10,9 @@
 #define AUTO_PICKUP_THRESHOLD 0
 #define AUTO_PICKUP_TIME_THRESHOLD_MICROS 300000
 
+// The number of saturated data points before determining that we need to scan the record at a lower intensity
+#define SATURATED_DATA_POINT_LIMIT 25
+
 class TurntableState;
 
 class RecordProfile {
@@ -75,6 +78,7 @@ class RecordProfile {
 
         void collectRawDataPoint();
         void averageProfile();
+        void calculateIfNeedsScannedWithLowerIntensity();
 
         int8_t currentPlaylistIndex = -1;
 
@@ -96,7 +100,7 @@ class RecordProfile {
 
         uint16_t profilePollCount[PROFILE_MAX_SIZE];
         uint32_t profile[PROFILE_MAX_SIZE];
-        uint16_t largestVariance = 0;
+        bool needsScannedWithLowerSensitivity = false;
 
         bool autoReturn = true;
     
