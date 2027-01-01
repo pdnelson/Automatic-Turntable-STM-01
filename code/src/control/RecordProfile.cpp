@@ -252,20 +252,13 @@ void RecordProfile::averageProfile() {
 }
 
 void RecordProfile::calculateIfNeedsScannedWithLowerIntensity() {
-    uint16_t i = 0;
     uint16_t profileRange = state->calibration.scanEndPosition - state->calibration.home;
-    uint16_t saturatedPointCount = 0;
 
-    while(saturatedPointCount < SATURATED_DATA_POINT_LIMIT && i < profileRange) {
+    for(uint16_t i = 0; i < profileRange; i++) {
         if(profile[i] == 1023) {
-            saturatedPointCount++;
+            needsScannedWithLowerSensitivity = true;
+            return;
         }
-
-        i++;
-    }
-
-    if(saturatedPointCount == SATURATED_DATA_POINT_LIMIT) {
-        needsScannedWithLowerSensitivity = true;
     }
 }
 

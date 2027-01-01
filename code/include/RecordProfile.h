@@ -10,9 +10,6 @@
 #define AUTO_PICKUP_THRESHOLD 0
 #define AUTO_PICKUP_TIME_THRESHOLD_MICROS 300000
 
-// The number of saturated data points before determining that we need to scan the record at a lower intensity
-#define SATURATED_DATA_POINT_LIMIT 25
-
 class TurntableState;
 
 class RecordProfile {
