@@ -10,6 +10,7 @@
 #include <SubCmdErrorCorrectHPosition.h>
 #include <SubCmdDelay.h>
 #include <Constants.h>
+#include <SensorSensitivitySetting.h>
 
 CmdScanRecord::CmdScanRecord(TurntableState* state) : BaseTurntableCommand(state) {
 
@@ -54,4 +55,5 @@ void CmdScanRecord::doInitialize() {
 void CmdScanRecord::doUninitialize() {
     state->outputShift.setValue(StmShiftPin::LedPlayStatus, false);
     state->outputShift.setValue(StmShiftPin::AudioCutOff, false);
+    state->outputShift.setValue(StmShiftPin::SensorSensitivity, SensorSensitivitySetting::SensitivityNormal);
 }

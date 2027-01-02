@@ -9,6 +9,7 @@
 #include <Constants.h>
 #include <SubCmdSetAzClutch.h>
 #include <ClutchStatus.h>
+#include <SubCmdGoToPositionVAndSetClutch.h>
 
 CmdUnPause::CmdUnPause(TurntableState* state) : BaseTurntableCommand(state) {
     uint16_t currentPosition = state->azEncoder.getNormalizedPosition();
@@ -21,8 +22,7 @@ CmdUnPause::CmdUnPause(TurntableState* state) : BaseTurntableCommand(state) {
     }
     
     subCommands = std::make_shared<SubCmdSetAzClutch>(state, ClutchStatus::Engaged)
-        ->next(std::make_shared<SubCmdGoToPositionV>(state, state->calibration.verticalLowerLimit, speed, false))
-        ->next(std::make_shared<SubCmdSetAzClutch>(state, ClutchStatus::Disengaged));
+        ->next(std::make_shared<SubCmdGoToPositionVAndSetClutch>(state, state->calibration.verticalLowerLimit, speed, false, ClutchStatus::Disengaged, true));
 }
 
 CommandId CmdUnPause::getCommandId() {
